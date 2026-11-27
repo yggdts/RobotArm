@@ -1,0 +1,256 @@
+[0.000000] (-) TimerEvent: {}
+[0.000816] (-) JobUnselected: {'identifier': 'dofbot_info'}
+[0.001568] (dofbot_moveit) JobQueued: {'identifier': 'dofbot_moveit', 'dependencies': OrderedDict([('dofbot_info', '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info')])}
+[0.002043] (dofbot_moveit) JobStarted: {'identifier': 'dofbot_moveit'}
+[0.041525] (dofbot_moveit) JobProgress: {'identifier': 'dofbot_moveit', 'progress': 'cmake'}
+[0.043862] (dofbot_moveit) JobProgress: {'identifier': 'dofbot_moveit', 'progress': 'build'}
+[0.046119] (dofbot_moveit) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_moveit', '--', '-j3', '-l3'], 'cwd': '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_moveit', 'env': OrderedDict([('CONDA_PROMPT_MODIFIER', '(ros-arm-env)'), ('USER', 'root'), ('SSH_CLIENT', '192.168.137.101 59563 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/root'), ('CONDA_SHLVL', '1'), ('OLDPWD', '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/0/bus'), ('_CE_M', ''), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'root'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm'), ('XDG_SESSION_ID', '1'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/root/miniconda3/envs/ros-arm-env/bin:/root/miniconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/0'), ('DISPLAY', 'localhost:10.0'), ('LANG', 'C.UTF-8'), ('AMENT_PREFIX_PATH', '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/root/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('CONDA_DEFAULT_ENV', 'ros-arm-env'), ('PWD', '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_moveit'), ('CONDA_EXE', '/root/miniconda3/bin/conda'), ('SSH_CONNECTION', '192.168.137.101 59563 192.168.137.100 22'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('CONDA_PREFIX', '/root/miniconda3/envs/ros-arm-env'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info:/opt/ros/humble')]), 'shell': False}
+[0.099250] (-) TimerEvent: {}
+[0.172535] (dofbot_moveit) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/dofbot_server.dir/src/dofbot_server.cpp.o\x1b[0m\n'}
+[0.199400] (-) TimerEvent: {}
+[0.300053] (-) TimerEvent: {}
+[0.400696] (-) TimerEvent: {}
+[0.501327] (-) TimerEvent: {}
+[0.601949] (-) TimerEvent: {}
+[0.702573] (-) TimerEvent: {}
+[0.803314] (-) TimerEvent: {}
+[0.903941] (-) TimerEvent: {}
+[1.004589] (-) TimerEvent: {}
+[1.105262] (-) TimerEvent: {}
+[1.205915] (-) TimerEvent: {}
+[1.306559] (-) TimerEvent: {}
+[1.407319] (-) TimerEvent: {}
+[1.507847] (-) TimerEvent: {}
+[1.608310] (-) TimerEvent: {}
+[1.708873] (-) TimerEvent: {}
+[1.809491] (-) TimerEvent: {}
+[1.910125] (-) TimerEvent: {}
+[2.010763] (-) TimerEvent: {}
+[2.111544] (-) TimerEvent: {}
+[2.212199] (-) TimerEvent: {}
+[2.312848] (-) TimerEvent: {}
+[2.413473] (-) TimerEvent: {}
+[2.514105] (-) TimerEvent: {}
+[2.614713] (-) TimerEvent: {}
+[2.715419] (-) TimerEvent: {}
+[2.816029] (-) TimerEvent: {}
+[2.916653] (-) TimerEvent: {}
+[3.017263] (-) TimerEvent: {}
+[3.117887] (-) TimerEvent: {}
+[3.218514] (-) TimerEvent: {}
+[3.319253] (-) TimerEvent: {}
+[3.419884] (-) TimerEvent: {}
+[3.520501] (-) TimerEvent: {}
+[3.621114] (-) TimerEvent: {}
+[3.721740] (-) TimerEvent: {}
+[3.822346] (-) TimerEvent: {}
+[3.923044] (-) TimerEvent: {}
+[4.023659] (-) TimerEvent: {}
+[4.124272] (-) TimerEvent: {}
+[4.224946] (-) TimerEvent: {}
+[4.325554] (-) TimerEvent: {}
+[4.426158] (-) TimerEvent: {}
+[4.526772] (-) TimerEvent: {}
+[4.627576] (-) TimerEvent: {}
+[4.728226] (-) TimerEvent: {}
+[4.828872] (-) TimerEvent: {}
+[4.929513] (-) TimerEvent: {}
+[5.030141] (-) TimerEvent: {}
+[5.130762] (-) TimerEvent: {}
+[5.231533] (-) TimerEvent: {}
+[5.332173] (-) TimerEvent: {}
+[5.432793] (-) TimerEvent: {}
+[5.533430] (-) TimerEvent: {}
+[5.634051] (-) TimerEvent: {}
+[5.734673] (-) TimerEvent: {}
+[5.835382] (-) TimerEvent: {}
+[5.935993] (-) TimerEvent: {}
+[6.036612] (-) TimerEvent: {}
+[6.137230] (-) TimerEvent: {}
+[6.237862] (-) TimerEvent: {}
+[6.338498] (-) TimerEvent: {}
+[6.439246] (-) TimerEvent: {}
+[6.539867] (-) TimerEvent: {}
+[6.640476] (-) TimerEvent: {}
+[6.741090] (-) TimerEvent: {}
+[6.841705] (-) TimerEvent: {}
+[6.942329] (-) TimerEvent: {}
+[7.043040] (-) TimerEvent: {}
+[7.143681] (-) TimerEvent: {}
+[7.244351] (-) TimerEvent: {}
+[7.344989] (-) TimerEvent: {}
+[7.445606] (-) TimerEvent: {}
+[7.546230] (-) TimerEvent: {}
+[7.646858] (-) TimerEvent: {}
+[7.747594] (-) TimerEvent: {}
+[7.848235] (-) TimerEvent: {}
+[7.948872] (-) TimerEvent: {}
+[8.049513] (-) TimerEvent: {}
+[8.150137] (-) TimerEvent: {}
+[8.250778] (-) TimerEvent: {}
+[8.351539] (-) TimerEvent: {}
+[8.452161] (-) TimerEvent: {}
+[8.552800] (-) TimerEvent: {}
+[8.653414] (-) TimerEvent: {}
+[8.754047] (-) TimerEvent: {}
+[8.854680] (-) TimerEvent: {}
+[8.955410] (-) TimerEvent: {}
+[9.056028] (-) TimerEvent: {}
+[9.156646] (-) TimerEvent: {}
+[9.257263] (-) TimerEvent: {}
+[9.357903] (-) TimerEvent: {}
+[9.458557] (-) TimerEvent: {}
+[9.559284] (-) TimerEvent: {}
+[9.659993] (-) TimerEvent: {}
+[9.760647] (-) TimerEvent: {}
+[9.861272] (-) TimerEvent: {}
+[9.961886] (-) TimerEvent: {}
+[10.062497] (-) TimerEvent: {}
+[10.163252] (-) TimerEvent: {}
+[10.263846] (-) TimerEvent: {}
+[10.364461] (-) TimerEvent: {}
+[10.465071] (-) TimerEvent: {}
+[10.565684] (-) TimerEvent: {}
+[10.666311] (-) TimerEvent: {}
+[10.767050] (-) TimerEvent: {}
+[10.867688] (-) TimerEvent: {}
+[10.968317] (-) TimerEvent: {}
+[11.068935] (-) TimerEvent: {}
+[11.169562] (-) TimerEvent: {}
+[11.270197] (-) TimerEvent: {}
+[11.370844] (-) TimerEvent: {}
+[11.471590] (-) TimerEvent: {}
+[11.572236] (-) TimerEvent: {}
+[11.672868] (-) TimerEvent: {}
+[11.773494] (-) TimerEvent: {}
+[11.874116] (-) TimerEvent: {}
+[11.974725] (-) TimerEvent: {}
+[12.075449] (-) TimerEvent: {}
+[12.176080] (-) TimerEvent: {}
+[12.276695] (-) TimerEvent: {}
+[12.377332] (-) TimerEvent: {}
+[12.477940] (-) TimerEvent: {}
+[12.578550] (-) TimerEvent: {}
+[12.679283] (-) TimerEvent: {}
+[12.779908] (-) TimerEvent: {}
+[12.880522] (-) TimerEvent: {}
+[12.981117] (-) TimerEvent: {}
+[13.081729] (-) TimerEvent: {}
+[13.182338] (-) TimerEvent: {}
+[13.283024] (-) TimerEvent: {}
+[13.383633] (-) TimerEvent: {}
+[13.484234] (-) TimerEvent: {}
+[13.584842] (-) TimerEvent: {}
+[13.685481] (-) TimerEvent: {}
+[13.786113] (-) TimerEvent: {}
+[13.886731] (-) TimerEvent: {}
+[13.987453] (-) TimerEvent: {}
+[14.088073] (-) TimerEvent: {}
+[14.188699] (-) TimerEvent: {}
+[14.289330] (-) TimerEvent: {}
+[14.389959] (-) TimerEvent: {}
+[14.490616] (-) TimerEvent: {}
+[14.591368] (-) TimerEvent: {}
+[14.692061] (-) TimerEvent: {}
+[14.792707] (-) TimerEvent: {}
+[14.893347] (-) TimerEvent: {}
+[14.959912] (dofbot_moveit) StderrLine: {'line': b'\x1b[01m\x1b[K/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_moveit/src/dofbot_server.cpp:31:45:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KKinematics\x1b[m\x1b[K\xe2\x80\x99 is not a member of \xe2\x80\x98\x1b[01m\x1b[Kdofbot_info::srv\x1b[m\x1b[K\xe2\x80\x99; did you mean \xe2\x80\x98\x1b[01m\x1b[KKinemarics\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[14.960821] (dofbot_moveit) StderrLine: {'line': b'   31 |     const std::shared_ptr<dofbot_info::srv::\x1b[01;31m\x1b[KKinematics\x1b[m\x1b[K::Request> request,\n'}
+[14.961126] (dofbot_moveit) StderrLine: {'line': b'      |                                             \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[14.961382] (dofbot_moveit) StderrLine: {'line': b'      |                                             \x1b[32m\x1b[KKinemarics\x1b[m\x1b[K\n'}
+[14.961654] (dofbot_moveit) StderrLine: {'line': b'\x1b[01m\x1b[K/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_moveit/src/dofbot_server.cpp:31:64:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[14.961893] (dofbot_moveit) StderrLine: {'line': b'   31 |     const std::shared_ptr<dofbot_info::srv::Kinematics::Request\x1b[01;31m\x1b[K>\x1b[m\x1b[K request,\n'}
+[14.962132] (dofbot_moveit) StderrLine: {'line': b'      |                                                                \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[14.962363] (dofbot_moveit) StderrLine: {'line': b'\x1b[01m\x1b[K/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_moveit/src/dofbot_server.cpp:31:45:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KKinematics\x1b[m\x1b[K\xe2\x80\x99 is not a member of \xe2\x80\x98\x1b[01m\x1b[Kdofbot_info::srv\x1b[m\x1b[K\xe2\x80\x99; did you mean \xe2\x80\x98\x1b[01m\x1b[KKinemarics\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[14.962604] (dofbot_moveit) StderrLine: {'line': b'   31 |     const std::shared_ptr<dofbot_info::srv::\x1b[01;31m\x1b[KKinematics\x1b[m\x1b[K::Request> request,\n'}
+[14.962826] (dofbot_moveit) StderrLine: {'line': b'      |                                             \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[14.963227] (dofbot_moveit) StderrLine: {'line': b'      |                                             \x1b[32m\x1b[KKinemarics\x1b[m\x1b[K\n'}
+[14.963472] (dofbot_moveit) StderrLine: {'line': b'\x1b[01m\x1b[K/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_moveit/src/dofbot_server.cpp:31:64:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[14.963702] (dofbot_moveit) StderrLine: {'line': b'   31 |     const std::shared_ptr<dofbot_info::srv::Kinematics::Request\x1b[01;31m\x1b[K>\x1b[m\x1b[K request,\n'}
+[14.963925] (dofbot_moveit) StderrLine: {'line': b'      |                                                                \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[14.964144] (dofbot_moveit) StderrLine: {'line': b'\x1b[01m\x1b[K/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_moveit/src/dofbot_server.cpp:31:45:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KKinematics\x1b[m\x1b[K\xe2\x80\x99 is not a member of \xe2\x80\x98\x1b[01m\x1b[Kdofbot_info::srv\x1b[m\x1b[K\xe2\x80\x99; did you mean \xe2\x80\x98\x1b[01m\x1b[KKinemarics\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[14.964376] (dofbot_moveit) StderrLine: {'line': b'   31 |     const std::shared_ptr<dofbot_info::srv::\x1b[01;31m\x1b[KKinematics\x1b[m\x1b[K::Request> request,\n'}
+[14.964593] (dofbot_moveit) StderrLine: {'line': b'      |                                             \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[14.964808] (dofbot_moveit) StderrLine: {'line': b'      |                                             \x1b[32m\x1b[KKinemarics\x1b[m\x1b[K\n'}
+[14.965023] (dofbot_moveit) StderrLine: {'line': b'\x1b[01m\x1b[K/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_moveit/src/dofbot_server.cpp:31:64:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[14.965243] (dofbot_moveit) StderrLine: {'line': b'   31 |     const std::shared_ptr<dofbot_info::srv::Kinematics::Request\x1b[01;31m\x1b[K>\x1b[m\x1b[K request,\n'}
+[14.965459] (dofbot_moveit) StderrLine: {'line': b'      |                                                                \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[14.965673] (dofbot_moveit) StderrLine: {'line': b'\x1b[01m\x1b[K/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_moveit/src/dofbot_server.cpp:31:11:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid template-id\n'}
+[14.965892] (dofbot_moveit) StderrLine: {'line': b'   31 |     const \x1b[01;31m\x1b[Kstd\x1b[m\x1b[K::shared_ptr<dofbot_info::srv::Kinematics::Request> request,\n'}
+[14.966105] (dofbot_moveit) StderrLine: {'line': b'      |           \x1b[01;31m\x1b[K^~~\x1b[m\x1b[K\n'}
+[14.966321] (dofbot_moveit) StderrLine: {'line': b'\x1b[01m\x1b[K/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_moveit/src/dofbot_server.cpp:31:45:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KKinematics\x1b[m\x1b[K\xe2\x80\x99 is not a member of \xe2\x80\x98\x1b[01m\x1b[Kdofbot_info::srv\x1b[m\x1b[K\xe2\x80\x99; did you mean \xe2\x80\x98\x1b[01m\x1b[KKinemarics\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[14.966603] (dofbot_moveit) StderrLine: {'line': b'   31 |     const std::shared_ptr<dofbot_info::srv::\x1b[01;31m\x1b[KKinematics\x1b[m\x1b[K::Request> request,\n'}
+[14.966831] (dofbot_moveit) StderrLine: {'line': b'      |                                             \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[14.967212] (dofbot_moveit) StderrLine: {'line': b'      |                                             \x1b[32m\x1b[KKinemarics\x1b[m\x1b[K\n'}
+[14.967447] (dofbot_moveit) StderrLine: {'line': b'\x1b[01m\x1b[K/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_moveit/src/dofbot_server.cpp:31:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected primary-expression before \xe2\x80\x98\x1b[01m\x1b[Kconst\x1b[m\x1b[K\xe2\x80\x99\n'}
+[14.967674] (dofbot_moveit) StderrLine: {'line': b'   31 |     \x1b[01;31m\x1b[Kconst\x1b[m\x1b[K std::shared_ptr<dofbot_info::srv::Kinematics::Request> request,\n'}
+[14.967890] (dofbot_moveit) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~\x1b[m\x1b[K\n'}
+[14.968104] (dofbot_moveit) StderrLine: {'line': b'\x1b[01m\x1b[K/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_moveit/src/dofbot_server.cpp:32:39:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KKinematics\x1b[m\x1b[K\xe2\x80\x99 is not a member of \xe2\x80\x98\x1b[01m\x1b[Kdofbot_info::srv\x1b[m\x1b[K\xe2\x80\x99; did you mean \xe2\x80\x98\x1b[01m\x1b[KKinemarics\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[14.968351] (dofbot_moveit) StderrLine: {'line': b'   32 |     std::shared_ptr<dofbot_info::srv::\x1b[01;31m\x1b[KKinematics\x1b[m\x1b[K::Response> response)\n'}
+[14.968597] (dofbot_moveit) StderrLine: {'line': b'      |                                       \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[14.968849] (dofbot_moveit) StderrLine: {'line': b'      |                                       \x1b[32m\x1b[KKinemarics\x1b[m\x1b[K\n'}
+[14.969071] (dofbot_moveit) StderrLine: {'line': b'\x1b[01m\x1b[K/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_moveit/src/dofbot_server.cpp:32:59:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[14.969293] (dofbot_moveit) StderrLine: {'line': b'   32 |     std::shared_ptr<dofbot_info::srv::Kinematics::Response\x1b[01;31m\x1b[K>\x1b[m\x1b[K response)\n'}
+[14.969509] (dofbot_moveit) StderrLine: {'line': b'      |                                                           \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[14.969723] (dofbot_moveit) StderrLine: {'line': b'\x1b[01m\x1b[K/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_moveit/src/dofbot_server.cpp:32:69:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpression list treated as compound expression in initializer [\x1b[01;31m\x1b[K-fpermissive\x1b[m\x1b[K]\n'}
+[14.969950] (dofbot_moveit) StderrLine: {'line': b'   32 |     std::shared_ptr<dofbot_info::srv::Kinematics::Response> response\x1b[01;31m\x1b[K)\x1b[m\x1b[K\n'}
+[14.970166] (dofbot_moveit) StderrLine: {'line': b'      |                                                                     \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[14.974179] (dofbot_moveit) StderrLine: {'line': b'\x1b[01m\x1b[K/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_moveit/src/dofbot_server.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kint main(int, char**)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[14.974615] (dofbot_moveit) StderrLine: {'line': b'\x1b[01m\x1b[K/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_moveit/src/dofbot_server.cpp:216:39:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KKinematics\x1b[m\x1b[K\xe2\x80\x99 is not a member of \xe2\x80\x98\x1b[01m\x1b[Kdofbot_info::srv\x1b[m\x1b[K\xe2\x80\x99; did you mean \xe2\x80\x98\x1b[01m\x1b[KKinemarics\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[14.975031] (dofbot_moveit) StderrLine: {'line': b'  216 |     rclcpp::Service<dofbot_info::srv::\x1b[01;31m\x1b[KKinematics\x1b[m\x1b[K>::SharedPtr trial_service_ =\n'}
+[14.975301] (dofbot_moveit) StderrLine: {'line': b'      |                                       \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[14.975532] (dofbot_moveit) StderrLine: {'line': b'      |                                       \x1b[32m\x1b[KKinemarics\x1b[m\x1b[K\n'}
+[14.975755] (dofbot_moveit) StderrLine: {'line': b'\x1b[01m\x1b[K/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_moveit/src/dofbot_server.cpp:216:49:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[14.975980] (dofbot_moveit) StderrLine: {'line': b'  216 |     rclcpp::Service<dofbot_info::srv::Kinematics\x1b[01;31m\x1b[K>\x1b[m\x1b[K::SharedPtr trial_service_ =\n'}
+[14.976202] (dofbot_moveit) StderrLine: {'line': b'      |                                                 \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[14.976419] (dofbot_moveit) StderrLine: {'line': b'\x1b[01m\x1b[K/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_moveit/src/dofbot_server.cpp:216:62:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected initializer before \xe2\x80\x98\x1b[01m\x1b[Ktrial_service_\x1b[m\x1b[K\xe2\x80\x99\n'}
+[14.976643] (dofbot_moveit) StderrLine: {'line': b'  216 |     rclcpp::Service<dofbot_info::srv::Kinematics>::SharedPtr \x1b[01;31m\x1b[Ktrial_service_\x1b[m\x1b[K =\n'}
+[14.976864] (dofbot_moveit) StderrLine: {'line': b'      |                                                              \x1b[01;31m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[14.993441] (-) TimerEvent: {}
+[15.093978] (-) TimerEvent: {}
+[15.194587] (-) TimerEvent: {}
+[15.295321] (-) TimerEvent: {}
+[15.395929] (-) TimerEvent: {}
+[15.496541] (-) TimerEvent: {}
+[15.597131] (-) TimerEvent: {}
+[15.697752] (-) TimerEvent: {}
+[15.798380] (-) TimerEvent: {}
+[15.899205] (-) TimerEvent: {}
+[15.999802] (-) TimerEvent: {}
+[16.100415] (-) TimerEvent: {}
+[16.201043] (-) TimerEvent: {}
+[16.301675] (-) TimerEvent: {}
+[16.402307] (-) TimerEvent: {}
+[16.503028] (-) TimerEvent: {}
+[16.603649] (-) TimerEvent: {}
+[16.704297] (-) TimerEvent: {}
+[16.804931] (-) TimerEvent: {}
+[16.905564] (-) TimerEvent: {}
+[17.006190] (-) TimerEvent: {}
+[17.106825] (-) TimerEvent: {}
+[17.207576] (-) TimerEvent: {}
+[17.308211] (-) TimerEvent: {}
+[17.408832] (-) TimerEvent: {}
+[17.509481] (-) TimerEvent: {}
+[17.610130] (-) TimerEvent: {}
+[17.710766] (-) TimerEvent: {}
+[17.811483] (-) TimerEvent: {}
+[17.912089] (-) TimerEvent: {}
+[18.012696] (-) TimerEvent: {}
+[18.113305] (-) TimerEvent: {}
+[18.213910] (-) TimerEvent: {}
+[18.314519] (-) TimerEvent: {}
+[18.415395] (-) TimerEvent: {}
+[18.516011] (-) TimerEvent: {}
+[18.616625] (-) TimerEvent: {}
+[18.717231] (-) TimerEvent: {}
+[18.817769] (-) TimerEvent: {}
+[18.918210] (-) TimerEvent: {}
+[19.018706] (-) TimerEvent: {}
+[19.068065] (dofbot_moveit) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/dofbot_server.dir/build.make:76: CMakeFiles/dofbot_server.dir/src/dofbot_server.cpp.o] Error 1\n'}
+[19.068688] (dofbot_moveit) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/dofbot_server.dir/all] Error 2\n'}
+[19.069060] (dofbot_moveit) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[19.073800] (dofbot_moveit) CommandEnded: {'returncode': 2}
+[19.118928] (-) TimerEvent: {}
+[19.169000] (dofbot_moveit) JobEnded: {'identifier': 'dofbot_moveit', 'rc': 2}
+[19.180131] (-) EventReactorShutdown: {}

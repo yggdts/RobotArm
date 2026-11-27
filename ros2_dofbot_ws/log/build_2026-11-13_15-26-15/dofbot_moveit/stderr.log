@@ -1,0 +1,55 @@
+[01m[K/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_moveit/src/dofbot_server.cpp:31:45:[m[K [01;31m[Kerror: [m[K‘[01m[KKinematics[m[K’ is not a member of ‘[01m[Kdofbot_info::srv[m[K’; did you mean ‘[01m[KKinemarics[m[K’?
+   31 |     const std::shared_ptr<dofbot_info::srv::[01;31m[KKinematics[m[K::Request> request,
+      |                                             [01;31m[K^~~~~~~~~~[m[K
+      |                                             [32m[KKinemarics[m[K
+[01m[K/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_moveit/src/dofbot_server.cpp:31:64:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   31 |     const std::shared_ptr<dofbot_info::srv::Kinematics::Request[01;31m[K>[m[K request,
+      |                                                                [01;31m[K^[m[K
+[01m[K/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_moveit/src/dofbot_server.cpp:31:45:[m[K [01;31m[Kerror: [m[K‘[01m[KKinematics[m[K’ is not a member of ‘[01m[Kdofbot_info::srv[m[K’; did you mean ‘[01m[KKinemarics[m[K’?
+   31 |     const std::shared_ptr<dofbot_info::srv::[01;31m[KKinematics[m[K::Request> request,
+      |                                             [01;31m[K^~~~~~~~~~[m[K
+      |                                             [32m[KKinemarics[m[K
+[01m[K/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_moveit/src/dofbot_server.cpp:31:64:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   31 |     const std::shared_ptr<dofbot_info::srv::Kinematics::Request[01;31m[K>[m[K request,
+      |                                                                [01;31m[K^[m[K
+[01m[K/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_moveit/src/dofbot_server.cpp:31:45:[m[K [01;31m[Kerror: [m[K‘[01m[KKinematics[m[K’ is not a member of ‘[01m[Kdofbot_info::srv[m[K’; did you mean ‘[01m[KKinemarics[m[K’?
+   31 |     const std::shared_ptr<dofbot_info::srv::[01;31m[KKinematics[m[K::Request> request,
+      |                                             [01;31m[K^~~~~~~~~~[m[K
+      |                                             [32m[KKinemarics[m[K
+[01m[K/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_moveit/src/dofbot_server.cpp:31:64:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   31 |     const std::shared_ptr<dofbot_info::srv::Kinematics::Request[01;31m[K>[m[K request,
+      |                                                                [01;31m[K^[m[K
+[01m[K/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_moveit/src/dofbot_server.cpp:31:11:[m[K [01;31m[Kerror: [m[Kinvalid template-id
+   31 |     const [01;31m[Kstd[m[K::shared_ptr<dofbot_info::srv::Kinematics::Request> request,
+      |           [01;31m[K^~~[m[K
+[01m[K/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_moveit/src/dofbot_server.cpp:31:45:[m[K [01;31m[Kerror: [m[K‘[01m[KKinematics[m[K’ is not a member of ‘[01m[Kdofbot_info::srv[m[K’; did you mean ‘[01m[KKinemarics[m[K’?
+   31 |     const std::shared_ptr<dofbot_info::srv::[01;31m[KKinematics[m[K::Request> request,
+      |                                             [01;31m[K^~~~~~~~~~[m[K
+      |                                             [32m[KKinemarics[m[K
+[01m[K/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_moveit/src/dofbot_server.cpp:31:5:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kconst[m[K’
+   31 |     [01;31m[Kconst[m[K std::shared_ptr<dofbot_info::srv::Kinematics::Request> request,
+      |     [01;31m[K^~~~~[m[K
+[01m[K/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_moveit/src/dofbot_server.cpp:32:39:[m[K [01;31m[Kerror: [m[K‘[01m[KKinematics[m[K’ is not a member of ‘[01m[Kdofbot_info::srv[m[K’; did you mean ‘[01m[KKinemarics[m[K’?
+   32 |     std::shared_ptr<dofbot_info::srv::[01;31m[KKinematics[m[K::Response> response)
+      |                                       [01;31m[K^~~~~~~~~~[m[K
+      |                                       [32m[KKinemarics[m[K
+[01m[K/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_moveit/src/dofbot_server.cpp:32:59:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   32 |     std::shared_ptr<dofbot_info::srv::Kinematics::Response[01;31m[K>[m[K response)
+      |                                                           [01;31m[K^[m[K
+[01m[K/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_moveit/src/dofbot_server.cpp:32:69:[m[K [01;31m[Kerror: [m[Kexpression list treated as compound expression in initializer [[01;31m[K-fpermissive[m[K]
+   32 |     std::shared_ptr<dofbot_info::srv::Kinematics::Response> response[01;31m[K)[m[K
+      |                                                                     [01;31m[K^[m[K
+[01m[K/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_moveit/src/dofbot_server.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[01m[K/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_moveit/src/dofbot_server.cpp:216:39:[m[K [01;31m[Kerror: [m[K‘[01m[KKinematics[m[K’ is not a member of ‘[01m[Kdofbot_info::srv[m[K’; did you mean ‘[01m[KKinemarics[m[K’?
+  216 |     rclcpp::Service<dofbot_info::srv::[01;31m[KKinematics[m[K>::SharedPtr trial_service_ =
+      |                                       [01;31m[K^~~~~~~~~~[m[K
+      |                                       [32m[KKinemarics[m[K
+[01m[K/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_moveit/src/dofbot_server.cpp:216:49:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  216 |     rclcpp::Service<dofbot_info::srv::Kinematics[01;31m[K>[m[K::SharedPtr trial_service_ =
+      |                                                 [01;31m[K^[m[K
+[01m[K/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_moveit/src/dofbot_server.cpp:216:62:[m[K [01;31m[Kerror: [m[Kexpected initializer before ‘[01m[Ktrial_service_[m[K’
+  216 |     rclcpp::Service<dofbot_info::srv::Kinematics>::SharedPtr [01;31m[Ktrial_service_[m[K =
+      |                                                              [01;31m[K^~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/dofbot_server.dir/build.make:76: CMakeFiles/dofbot_server.dir/src/dofbot_server.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/dofbot_server.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

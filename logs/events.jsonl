@@ -1,0 +1,88 @@
+{"time": "2026-11-27T16:24:01+00:00", "event": "SYSTEM", "message": "Controller created", "mode": "REAL"}
+{"time": "2026-11-27T16:24:08+00:00", "event": "API", "message": "Listening at http://127.0.0.1:8765/api/status"}
+{"time": "2026-11-27T16:24:08+00:00", "event": "SYSTEM", "message": "READY"}
+{"time": "2026-11-27T16:24:54+00:00", "event": "VOICE", "message": "Heard: <empty>"}
+{"time": "2026-11-27T16:24:57+00:00", "event": "VOICE", "message": "Heard: <empty>"}
+{"time": "2026-11-27T16:25:00+00:00", "event": "VOICE", "message": "Heard: <empty>"}
+{"time": "2026-11-27T16:25:07+00:00", "event": "VOICE", "message": "Heard: <empty>"}
+{"time": "2026-11-27T16:25:10+00:00", "event": "VOICE", "message": "Heard: <empty>"}
+{"time": "2026-11-27T16:25:15+00:00", "event": "VOICE", "message": "Heard: <empty>"}
+{"time": "2026-11-27T16:25:23+00:00", "event": "VOICE", "message": "Heard: <empty>"}
+{"time": "2026-11-27T16:25:27+00:00", "event": "COMMAND", "message": "SORT_RED via keyboard"}
+{"time": "2026-11-27T16:25:27+00:00", "event": "KEY", "message": "Key 2: Accepted"}
+{"time": "2026-11-27T16:25:27+00:00", "event": "TASK", "message": "Round started", "round_id": "20261127-162527-719", "intent": "SORT_RED", "source": "keyboard"}
+{"time": "2026-11-27T16:25:30+00:00", "event": "VISION", "message": "Targets found: [('Red', (-0.00875, 0.2756))]"}
+{"time": "2026-11-27T16:25:46+00:00", "event": "GRASP", "message": "Red: target_timeout", "round_id": "20261127-162527-719"}
+{"time": "2026-11-27T16:25:46+00:00", "event": "TASK", "message": "Round finished: Red: target timeout", "round_id": "20261127-162527-719"}
+{"time": "2026-11-27T16:25:54+00:00", "event": "VOICE", "message": "Heard: <empty>"}
+{"time": "2026-11-27T16:26:01+00:00", "event": "COMMAND", "message": "SORT_GREEN via keyboard"}
+{"time": "2026-11-27T16:26:01+00:00", "event": "KEY", "message": "Key 4: Accepted"}
+{"time": "2026-11-27T16:26:01+00:00", "event": "TASK", "message": "Round started", "round_id": "20261127-162601-667", "intent": "SORT_GREEN", "source": "keyboard"}
+{"time": "2026-11-27T16:26:03+00:00", "event": "VISION", "message": "Targets found: [('Green', (0.0005, 0.28413))]"}
+{"time": "2026-11-27T16:26:05+00:00", "event": "VISION", "message": "Stable target: Green (0.00014285714285714287, 0.28413428571428573)"}
+{"time": "2026-11-27T16:26:05+00:00", "event": "GRASP", "message": "Green: motion_started", "round_id": "20261127-162601-667"}
+{"time": "2026-11-27T16:26:13+00:00", "event": "GRASP", "message": "Green: motion_returned_unverified", "round_id": "20261127-162601-667"}
+{"time": "2026-11-27T16:26:13+00:00", "event": "TASK", "message": "Round finished: Green: motion returned", "round_id": "20261127-162601-667"}
+{"time": "2026-11-27T16:26:17+00:00", "event": "CONTROL", "message": "Exit requested"}
+{"time": "2026-11-27T16:26:17+00:00", "event": "CONTROL", "message": "New tasks paused; running servo motion NOT interrupted"}
+{"time": "2026-11-27T16:26:17+00:00", "event": "SYSTEM", "message": "Stopped"}
+{"time": "2026-11-27T16:34:56+00:00", "event": "SYSTEM", "message": "Controller created", "mode": "REAL"}
+{"time": "2026-11-27T16:35:03+00:00", "event": "API", "message": "Listening at http://127.0.0.1:8765/api/status"}
+{"time": "2026-11-27T16:35:03+00:00", "event": "SYSTEM", "message": "READY"}
+{"time": "2026-11-27T16:35:33+00:00", "event": "VOICE", "message": "Heard: <empty>"}
+{"time": "2026-11-27T16:36:04+00:00", "event": "VOICE", "message": "Heard: <empty>"}
+{"time": "2026-11-27T16:36:07+00:00", "event": "VOICE", "message": "Heard: <empty>"}
+{"time": "2026-11-27T16:36:10+00:00", "event": "VOICE", "message": "Heard: 绿色"}
+{"time": "2026-11-27T16:36:13+00:00", "event": "VOICE", "message": "Heard: 绿色"}
+{"time": "2026-11-27T16:36:16+00:00", "event": "VOICE", "message": "Heard: 绿色"}
+{"time": "2026-11-27T16:36:28+00:00", "event": "CONTROL", "message": "Exit requested"}
+{"time": "2026-11-27T16:36:28+00:00", "event": "CONTROL", "message": "New tasks paused; running servo motion NOT interrupted"}
+{"time": "2026-11-27T16:36:28+00:00", "event": "SYSTEM", "message": "Stopped"}
+{"time": "2026-11-27T16:40:56+00:00", "event": "SYSTEM", "message": "Controller created", "mode": "REAL"}
+{"time": "2026-11-27T16:41:04+00:00", "event": "API", "message": "Listening at http://127.0.0.1:8765/api/status"}
+{"time": "2026-11-27T16:41:04+00:00", "event": "SYSTEM", "message": "READY"}
+{"time": "2026-11-27T16:41:31+00:00", "event": "VOICE", "message": "Heard: 绿色"}
+{"time": "2026-11-27T16:41:31+00:00", "event": "COMMAND", "message": "SORT_GREEN via voice"}
+{"time": "2026-11-27T16:41:31+00:00", "event": "VOICE", "message": "SORT_GREEN: Accepted"}
+{"time": "2026-11-27T16:41:31+00:00", "event": "TASK", "message": "Round started", "round_id": "20261127-164131-508", "intent": "SORT_GREEN", "source": "voice"}
+{"time": "2026-11-27T16:41:34+00:00", "event": "VISION", "message": "Targets found: [('Green', (0.0, 0.27747))]"}
+{"time": "2026-11-27T16:41:36+00:00", "event": "VISION", "message": "Stable target: Green (-7.142857142857143e-05, 0.2768557142857143)"}
+{"time": "2026-11-27T16:41:36+00:00", "event": "GRASP", "message": "Green: motion_started", "round_id": "20261127-164131-508"}
+{"time": "2026-11-27T16:41:44+00:00", "event": "GRASP", "message": "Green: motion_returned_unverified", "round_id": "20261127-164131-508"}
+{"time": "2026-11-27T16:41:44+00:00", "event": "TASK", "message": "Round finished: Green: motion returned", "round_id": "20261127-164131-508"}
+{"time": "2026-11-27T16:41:48+00:00", "event": "COMMAND", "message": "SORT_GREEN via keyboard"}
+{"time": "2026-11-27T16:41:48+00:00", "event": "KEY", "message": "Key 4: Accepted"}
+{"time": "2026-11-27T16:41:48+00:00", "event": "TASK", "message": "Round started", "round_id": "20261127-164148-451", "intent": "SORT_GREEN", "source": "keyboard"}
+{"time": "2026-11-27T16:41:51+00:00", "event": "VISION", "message": "Targets found: [('Green', (-0.0005, 0.27693))]"}
+{"time": "2026-11-27T16:41:52+00:00", "event": "VISION", "message": "Stable target: Green (-7.142857142857143e-05, 0.27663)"}
+{"time": "2026-11-27T16:41:52+00:00", "event": "GRASP", "message": "Green: motion_started", "round_id": "20261127-164148-451"}
+{"time": "2026-11-27T16:42:00+00:00", "event": "GRASP", "message": "Green: motion_returned_unverified", "round_id": "20261127-164148-451"}
+{"time": "2026-11-27T16:42:00+00:00", "event": "TASK", "message": "Round finished: Green: motion returned", "round_id": "20261127-164148-451"}
+{"time": "2026-11-27T16:42:08+00:00", "event": "VOICE", "message": "Heard: <empty>"}
+{"time": "2026-11-27T16:42:08+00:00", "event": "VOICE", "message": "Ignored: "}
+{"time": "2026-11-27T16:42:18+00:00", "event": "VOICE", "message": "Heard: 黄色"}
+{"time": "2026-11-27T16:42:18+00:00", "event": "COMMAND", "message": "SORT_YELLOW via voice"}
+{"time": "2026-11-27T16:42:18+00:00", "event": "VOICE", "message": "SORT_YELLOW: Accepted"}
+{"time": "2026-11-27T16:42:18+00:00", "event": "TASK", "message": "Round started", "round_id": "20261127-164218-423", "intent": "SORT_YELLOW", "source": "voice"}
+{"time": "2026-11-27T16:42:20+00:00", "event": "VISION", "message": "Targets found: [('Yellow', (-0.00425, 0.2772))]"}
+{"time": "2026-11-27T16:42:22+00:00", "event": "VISION", "message": "Stable target: Yellow (-0.004571428571428572, 0.27720000000000006)"}
+{"time": "2026-11-27T16:42:22+00:00", "event": "GRASP", "message": "Yellow: motion_started", "round_id": "20261127-164218-423"}
+{"time": "2026-11-27T16:42:30+00:00", "event": "GRASP", "message": "Yellow: motion_returned_unverified", "round_id": "20261127-164218-423"}
+{"time": "2026-11-27T16:42:30+00:00", "event": "TASK", "message": "Round finished: Yellow: motion returned", "round_id": "20261127-164218-423"}
+{"time": "2026-11-27T16:42:34+00:00", "event": "VOICE", "message": "Heard: <empty>"}
+{"time": "2026-11-27T16:42:34+00:00", "event": "VOICE", "message": "Ignored: "}
+{"time": "2026-11-27T16:42:39+00:00", "event": "VOICE", "message": "Heard: <empty>"}
+{"time": "2026-11-27T16:42:39+00:00", "event": "VOICE", "message": "Ignored: "}
+{"time": "2026-11-27T16:42:39+00:00", "event": "COMMAND", "message": "SORT_YELLOW via keyboard"}
+{"time": "2026-11-27T16:42:39+00:00", "event": "KEY", "message": "Key 5: Accepted"}
+{"time": "2026-11-27T16:42:39+00:00", "event": "TASK", "message": "Round started", "round_id": "20261127-164239-548", "intent": "SORT_YELLOW", "source": "keyboard"}
+{"time": "2026-11-27T16:42:42+00:00", "event": "VISION", "message": "Targets found: [('Yellow', (-0.00575, 0.28093))]"}
+{"time": "2026-11-27T16:42:44+00:00", "event": "VISION", "message": "Stable target: Yellow (-0.005178571428571428, 0.28085714285714286)"}
+{"time": "2026-11-27T16:42:44+00:00", "event": "GRASP", "message": "Yellow: motion_started", "round_id": "20261127-164239-548"}
+{"time": "2026-11-27T16:42:52+00:00", "event": "GRASP", "message": "Yellow: motion_returned_unverified", "round_id": "20261127-164239-548"}
+{"time": "2026-11-27T16:42:52+00:00", "event": "TASK", "message": "Round finished: Yellow: motion returned", "round_id": "20261127-164239-548"}
+{"time": "2026-11-27T16:42:57+00:00", "event": "VOICE", "message": "Heard: <empty>"}
+{"time": "2026-11-27T16:42:57+00:00", "event": "VOICE", "message": "Ignored: "}
+{"time": "2026-11-27T16:42:57+00:00", "event": "CONTROL", "message": "Exit requested"}
+{"time": "2026-11-27T16:42:57+00:00", "event": "CONTROL", "message": "New tasks paused; running servo motion NOT interrupted"}
+{"time": "2026-11-27T16:42:57+00:00", "event": "SYSTEM", "message": "Stopped"}

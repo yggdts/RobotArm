@@ -1,0 +1,70 @@
+[0.000000] (-) TimerEvent: {}
+[0.000839] (-) JobUnselected: {'identifier': 'dofbot_info'}
+[0.000966] (-) JobUnselected: {'identifier': 'dofbot_moveit'}
+[0.001740] (dofbot_garbage_yolov5) JobQueued: {'identifier': 'dofbot_garbage_yolov5', 'dependencies': OrderedDict()}
+[0.001832] (dofbot_garbage_yolov5) JobStarted: {'identifier': 'dofbot_garbage_yolov5'}
+[0.099171] (-) TimerEvent: {}
+[0.199738] (-) TimerEvent: {}
+[0.300269] (-) TimerEvent: {}
+[0.400820] (-) TimerEvent: {}
+[0.501340] (-) TimerEvent: {}
+[0.601879] (-) TimerEvent: {}
+[0.702410] (-) TimerEvent: {}
+[0.802890] (-) TimerEvent: {}
+[0.903394] (-) TimerEvent: {}
+[1.003958] (-) TimerEvent: {}
+[1.104548] (-) TimerEvent: {}
+[1.205155] (-) TimerEvent: {}
+[1.305705] (-) TimerEvent: {}
+[1.406248] (-) TimerEvent: {}
+[1.506797] (-) TimerEvent: {}
+[1.607326] (-) TimerEvent: {}
+[1.707853] (-) TimerEvent: {}
+[1.808347] (-) TimerEvent: {}
+[1.908854] (-) TimerEvent: {}
+[2.009399] (-) TimerEvent: {}
+[2.109927] (-) TimerEvent: {}
+[2.210461] (-) TimerEvent: {}
+[2.311150] (-) TimerEvent: {}
+[2.388813] (dofbot_garbage_yolov5) Command: {'cmd': ['/usr/bin/python3', 'setup.py', 'develop', '--editable', '--build-directory', '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_garbage_yolov5/build', '--no-deps', 'install_data'], 'cwd': '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_garbage_yolov5', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'CONDA_PROMPT_MODIFIER': '(ros-arm-env)', 'USER': 'root', 'SSH_CLIENT': '192.168.137.101 49421 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/local/Ascend/ascend-toolkit/latest/lib64:/usr/local/Ascend/ascend-toolkit/latest/lib64/plugin/opskernel:/usr/local/Ascend/ascend-toolkit/latest/lib64/plugin/nnengine:/usr/lib64:/var/davinci/driver/lib64:', 'MOTD_SHOWN': 'pam', 'HOME': '/root', 'CONDA_SHLVL': '2', 'OLDPWD': '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_garbage_yolov5/dofbot_garbage_yolov5', 'SSH_TTY': '/dev/pts/0', 'ROS_PYTHON_VERSION': '3', 'ASCEND_TOOLKIT_HOME': '/usr/local/Ascend/ascend-toolkit/latest', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/0/bus', '_CE_M': '', 'COLCON_PREFIX_PATH': '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'root', 'ASCEND_OPP_PATH': '/usr/local/Ascend/ascend-toolkit/latest/opp', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm', 'XDG_SESSION_ID': '1', '_CE_CONDA': '', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/local/Ascend/ascend-toolkit/latest/bin:/usr/local/Ascend/ascend-toolkit/latest/compiler/ccec_compiler/bin:/opt/compiler/toolchain/bin:/root/miniconda3/envs/ros-arm-env/bin:/root/miniconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:.:/usr/local/share/swig/4.1.1', 'XDG_RUNTIME_DIR': '/run/user/0', 'DISPLAY': 'localhost:10.0', 'LANG': 'C.UTF-8', 'CONDA_PREFIX_1': '/root/miniconda3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'AMENT_PREFIX_PATH': '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit:/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info:/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_garbage_yolov5:/opt/ros/humble', 'CONDA_PYTHON_EXE': '/root/miniconda3/bin/python', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'CONDA_DEFAULT_ENV': 'ros-arm-env', 'TOOLCHAIN_HOME': '/usr/local/Ascend/ascend-toolkit/latest/toolkit', 'ASCEND_AICPU_PATH': '/usr/local/Ascend/ascend-toolkit/latest', 'PWD': '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_garbage_yolov5', 'CONDA_EXE': '/root/miniconda3/bin/conda', 'SSH_CONNECTION': '192.168.137.101 49421 192.168.137.100 22', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_garbage_yolov5/prefix_override:/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_garbage_yolov5/lib/python3.10/site-packages:/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages:/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_garbage_yolov5:/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_garbage_yolov5/lib/python3.10/site-packages:/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_garbage_yolov5:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages:/usr/local/Ascend/ascend-toolkit/latest/python/site-packages:/usr/local/Ascend/ascend-toolkit/latest/opp/built-in/op_impl/ai_core/tbe:', 'ASCEND_HOME_PATH': '/usr/local/Ascend/ascend-toolkit/latest', 'CONDA_PREFIX': '/root/miniconda3/envs/ros-arm-env', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit:/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info'}, 'shell': False}
+[2.411252] (-) TimerEvent: {}
+[2.511810] (-) TimerEvent: {}
+[2.612370] (-) TimerEvent: {}
+[2.712972] (-) TimerEvent: {}
+[2.813520] (-) TimerEvent: {}
+[2.914022] (-) TimerEvent: {}
+[3.014544] (-) TimerEvent: {}
+[3.115073] (-) TimerEvent: {}
+[3.215644] (-) TimerEvent: {}
+[3.316190] (-) TimerEvent: {}
+[3.353889] (dofbot_garbage_yolov5) StdoutLine: {'line': b'running develop\n'}
+[3.354921] (dofbot_garbage_yolov5) StderrLine: {'line': b'/usr/lib/python3/dist-packages/setuptools/command/easy_install.py:158: EasyInstallDeprecationWarning: easy_install command is deprecated. Use build and pip and other standards-based tools.\n'}
+[3.355372] (dofbot_garbage_yolov5) StderrLine: {'line': b'  warnings.warn(\n'}
+[3.360003] (dofbot_garbage_yolov5) StderrLine: {'line': b'/usr/lib/python3/dist-packages/setuptools/command/install.py:34: SetuptoolsDeprecationWarning: setup.py install is deprecated. Use build and pip and other standards-based tools.\n'}
+[3.360314] (dofbot_garbage_yolov5) StderrLine: {'line': b'  warnings.warn(\n'}
+[3.416285] (-) TimerEvent: {}
+[3.516878] (-) TimerEvent: {}
+[3.584893] (dofbot_garbage_yolov5) StderrLine: {'line': b'/usr/lib/python3/dist-packages/pkg_resources/__init__.py:116: PkgResourcesDeprecationWarning: 1.1build1 is an invalid version and will not be supported in a future release\n'}
+[3.585383] (dofbot_garbage_yolov5) StderrLine: {'line': b'  warnings.warn(\n'}
+[3.616968] (-) TimerEvent: {}
+[3.717424] (-) TimerEvent: {}
+[3.817927] (-) TimerEvent: {}
+[3.918412] (-) TimerEvent: {}
+[3.997521] (dofbot_garbage_yolov5) StdoutLine: {'line': b'running egg_info\n'}
+[3.998085] (dofbot_garbage_yolov5) StdoutLine: {'line': b'writing dofbot_garbage_yolov5.egg-info/PKG-INFO\n'}
+[3.998865] (dofbot_garbage_yolov5) StdoutLine: {'line': b'writing dependency_links to dofbot_garbage_yolov5.egg-info/dependency_links.txt\n'}
+[3.999320] (dofbot_garbage_yolov5) StdoutLine: {'line': b'writing entry points to dofbot_garbage_yolov5.egg-info/entry_points.txt\n'}
+[3.999757] (dofbot_garbage_yolov5) StdoutLine: {'line': b'writing requirements to dofbot_garbage_yolov5.egg-info/requires.txt\n'}
+[4.000084] (dofbot_garbage_yolov5) StdoutLine: {'line': b'writing top-level names to dofbot_garbage_yolov5.egg-info/top_level.txt\n'}
+[4.006534] (dofbot_garbage_yolov5) StdoutLine: {'line': b"reading manifest file 'dofbot_garbage_yolov5.egg-info/SOURCES.txt'\n"}
+[4.009250] (dofbot_garbage_yolov5) StdoutLine: {'line': b"writing manifest file 'dofbot_garbage_yolov5.egg-info/SOURCES.txt'\n"}
+[4.013946] (dofbot_garbage_yolov5) StdoutLine: {'line': b'running build_ext\n'}
+[4.014701] (dofbot_garbage_yolov5) StdoutLine: {'line': b'Creating /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_garbage_yolov5/lib/python3.10/site-packages/dofbot-garbage-yolov5.egg-link (link to .)\n'}
+[4.017621] (dofbot_garbage_yolov5) StdoutLine: {'line': b'\n'}
+[4.017943] (dofbot_garbage_yolov5) StdoutLine: {'line': b'Installed /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_garbage_yolov5\n'}
+[4.018198] (dofbot_garbage_yolov5) StdoutLine: {'line': b'running install_data\n'}
+[4.018431] (-) TimerEvent: {}
+[4.118881] (-) TimerEvent: {}
+[4.143332] (dofbot_garbage_yolov5) CommandEnded: {'returncode': 0}
+[4.208518] (dofbot_garbage_yolov5) JobEnded: {'identifier': 'dofbot_garbage_yolov5', 'rc': 0}
+[4.210842] (-) EventReactorShutdown: {}

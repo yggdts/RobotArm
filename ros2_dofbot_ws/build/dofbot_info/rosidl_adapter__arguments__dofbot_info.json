@@ -1,0 +1,6 @@
+{
+  "package_name": "dofbot_info",
+  "non_idl_tuples": [
+    "/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_info:srv/Kinemarics.srv"
+  ]
+}

@@ -1,0 +1,14 @@
+running develop
+running egg_info
+writing dofbot_garbage_yolov5.egg-info/PKG-INFO
+writing dependency_links to dofbot_garbage_yolov5.egg-info/dependency_links.txt
+writing entry points to dofbot_garbage_yolov5.egg-info/entry_points.txt
+writing requirements to dofbot_garbage_yolov5.egg-info/requires.txt
+writing top-level names to dofbot_garbage_yolov5.egg-info/top_level.txt
+reading manifest file 'dofbot_garbage_yolov5.egg-info/SOURCES.txt'
+writing manifest file 'dofbot_garbage_yolov5.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_garbage_yolov5/lib/python3.10/site-packages/dofbot-garbage-yolov5.egg-link (link to .)
+
+Installed /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_garbage_yolov5
+running install_data

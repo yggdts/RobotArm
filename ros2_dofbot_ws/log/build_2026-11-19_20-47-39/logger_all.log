@@ -1,0 +1,157 @@
+[7.392s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install', '--packages-select', 'dofbot_garbage_yolov5']
+[7.392s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=3, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['dofbot_garbage_yolov5'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0xe7fff0f53760>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0xe7fff1807490>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0xe7fff1807490>>)
+[8.488s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[8.488s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[8.488s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[8.488s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[8.489s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[8.489s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[8.489s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws'
+[8.489s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[8.490s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[8.490s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[8.490s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[8.490s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[8.490s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[8.491s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[8.491s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[8.491s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[8.554s] DEBUG:colcon.colcon_core.package_identification:Failed to parse potential ROS package manifest in'.': Error(s) in package './package.xml':
+The manifest contains invalid XML:
+XML or text declaration not at start of entity: line 2, column 0
+[8.555s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[8.555s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[8.555s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[8.555s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[8.556s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[8.556s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[8.556s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[8.557s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[8.557s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[8.557s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[8.558s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[8.558s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[8.558s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[8.559s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[8.559s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[8.559s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[8.559s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[8.560s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[8.560s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[8.560s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[8.560s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[8.560s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[8.560s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[8.561s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[8.561s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[8.561s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[8.561s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[8.561s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[8.562s] Level 1:colcon.colcon_core.package_identification:_identify(src/dofbot_garbage_yolov5) by extensions ['ignore', 'ignore_ament_install']
+[8.562s] Level 1:colcon.colcon_core.package_identification:_identify(src/dofbot_garbage_yolov5) by extension 'ignore'
+[8.562s] Level 1:colcon.colcon_core.package_identification:_identify(src/dofbot_garbage_yolov5) by extension 'ignore_ament_install'
+[8.563s] Level 1:colcon.colcon_core.package_identification:_identify(src/dofbot_garbage_yolov5) by extensions ['colcon_pkg']
+[8.563s] Level 1:colcon.colcon_core.package_identification:_identify(src/dofbot_garbage_yolov5) by extension 'colcon_pkg'
+[8.563s] Level 1:colcon.colcon_core.package_identification:_identify(src/dofbot_garbage_yolov5) by extensions ['colcon_meta']
+[8.563s] Level 1:colcon.colcon_core.package_identification:_identify(src/dofbot_garbage_yolov5) by extension 'colcon_meta'
+[8.563s] Level 1:colcon.colcon_core.package_identification:_identify(src/dofbot_garbage_yolov5) by extensions ['ros']
+[8.563s] Level 1:colcon.colcon_core.package_identification:_identify(src/dofbot_garbage_yolov5) by extension 'ros'
+[8.576s] DEBUG:colcon.colcon_core.package_identification:Package 'src/dofbot_garbage_yolov5' with type 'ros.ament_python' and name 'dofbot_garbage_yolov5'
+[8.576s] Level 1:colcon.colcon_core.package_identification:_identify(src/dofbot_info) by extensions ['ignore', 'ignore_ament_install']
+[8.576s] Level 1:colcon.colcon_core.package_identification:_identify(src/dofbot_info) by extension 'ignore'
+[8.577s] Level 1:colcon.colcon_core.package_identification:_identify(src/dofbot_info) by extension 'ignore_ament_install'
+[8.577s] Level 1:colcon.colcon_core.package_identification:_identify(src/dofbot_info) by extensions ['colcon_pkg']
+[8.577s] Level 1:colcon.colcon_core.package_identification:_identify(src/dofbot_info) by extension 'colcon_pkg'
+[8.577s] Level 1:colcon.colcon_core.package_identification:_identify(src/dofbot_info) by extensions ['colcon_meta']
+[8.578s] Level 1:colcon.colcon_core.package_identification:_identify(src/dofbot_info) by extension 'colcon_meta'
+[8.578s] Level 1:colcon.colcon_core.package_identification:_identify(src/dofbot_info) by extensions ['ros']
+[8.578s] Level 1:colcon.colcon_core.package_identification:_identify(src/dofbot_info) by extension 'ros'
+[8.580s] DEBUG:colcon.colcon_core.package_identification:Package 'src/dofbot_info' with type 'ros.ament_cmake' and name 'dofbot_info'
+[8.580s] Level 1:colcon.colcon_core.package_identification:_identify(src/dofbot_moveit) by extensions ['ignore', 'ignore_ament_install']
+[8.580s] Level 1:colcon.colcon_core.package_identification:_identify(src/dofbot_moveit) by extension 'ignore'
+[8.581s] Level 1:colcon.colcon_core.package_identification:_identify(src/dofbot_moveit) by extension 'ignore_ament_install'
+[8.581s] Level 1:colcon.colcon_core.package_identification:_identify(src/dofbot_moveit) by extensions ['colcon_pkg']
+[8.581s] Level 1:colcon.colcon_core.package_identification:_identify(src/dofbot_moveit) by extension 'colcon_pkg'
+[8.581s] Level 1:colcon.colcon_core.package_identification:_identify(src/dofbot_moveit) by extensions ['colcon_meta']
+[8.581s] Level 1:colcon.colcon_core.package_identification:_identify(src/dofbot_moveit) by extension 'colcon_meta'
+[8.582s] Level 1:colcon.colcon_core.package_identification:_identify(src/dofbot_moveit) by extensions ['ros']
+[8.582s] Level 1:colcon.colcon_core.package_identification:_identify(src/dofbot_moveit) by extension 'ros'
+[8.585s] DEBUG:colcon.colcon_core.package_identification:Package 'src/dofbot_moveit' with type 'ros.ament_cmake' and name 'dofbot_moveit'
+[8.585s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[8.585s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[8.585s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[8.585s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[8.585s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[9.152s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'dofbot_info' in 'src/dofbot_info'
+[9.152s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'dofbot_moveit' in 'src/dofbot_moveit'
+[9.161s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[9.161s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[9.229s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 273 installed packages in /opt/ros/humble
+[9.235s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[9.502s] Level 5:colcon.colcon_core.verb:set package 'dofbot_garbage_yolov5' build argument 'cmake_args' from command line to 'None'
+[9.503s] Level 5:colcon.colcon_core.verb:set package 'dofbot_garbage_yolov5' build argument 'cmake_target' from command line to 'None'
+[9.503s] Level 5:colcon.colcon_core.verb:set package 'dofbot_garbage_yolov5' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[9.503s] Level 5:colcon.colcon_core.verb:set package 'dofbot_garbage_yolov5' build argument 'cmake_clean_cache' from command line to 'False'
+[9.503s] Level 5:colcon.colcon_core.verb:set package 'dofbot_garbage_yolov5' build argument 'cmake_clean_first' from command line to 'False'
+[9.503s] Level 5:colcon.colcon_core.verb:set package 'dofbot_garbage_yolov5' build argument 'cmake_force_configure' from command line to 'False'
+[9.503s] Level 5:colcon.colcon_core.verb:set package 'dofbot_garbage_yolov5' build argument 'ament_cmake_args' from command line to 'None'
+[9.503s] Level 5:colcon.colcon_core.verb:set package 'dofbot_garbage_yolov5' build argument 'catkin_cmake_args' from command line to 'None'
+[9.503s] Level 5:colcon.colcon_core.verb:set package 'dofbot_garbage_yolov5' build argument 'catkin_skip_building_tests' from command line to 'False'
+[9.504s] DEBUG:colcon.colcon_core.verb:Building package 'dofbot_garbage_yolov5' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_garbage_yolov5', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_garbage_yolov5', 'merge_install': False, 'path': '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_garbage_yolov5', 'symlink_install': True, 'test_result_base': None}
+[9.506s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[9.518s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[9.519s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_garbage_yolov5' with build type 'ament_python'
+[9.520s] Level 1:colcon.colcon_core.shell:create_environment_hook('dofbot_garbage_yolov5', 'ament_prefix_path')
+[9.678s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[9.679s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_garbage_yolov5/share/dofbot_garbage_yolov5/hook/ament_prefix_path.ps1'
+[9.692s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_garbage_yolov5/share/dofbot_garbage_yolov5/hook/ament_prefix_path.dsv'
+[9.699s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_garbage_yolov5/share/dofbot_garbage_yolov5/hook/ament_prefix_path.sh'
+[9.711s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[9.711s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[10.748s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_garbage_yolov5'
+[10.753s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[10.753s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[19.199s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_garbage_yolov5': CONDA_PROMPT_MODIFIER=(ros-arm-env) PYTHONPATH=/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_garbage_yolov5/prefix_override:/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_garbage_yolov5/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py develop --editable --build-directory /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_garbage_yolov5/build --no-deps install_data
+[21.201s] Level 1:colcon.colcon_core.shell:create_environment_hook('dofbot_garbage_yolov5', 'pythonpath_develop')
+[21.207s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_garbage_yolov5/share/dofbot_garbage_yolov5/hook/pythonpath_develop.ps1'
+[21.207s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_garbage_yolov5' returned '0': CONDA_PROMPT_MODIFIER=(ros-arm-env) PYTHONPATH=/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_garbage_yolov5/prefix_override:/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_garbage_yolov5/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py develop --editable --build-directory /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_garbage_yolov5/build --no-deps install_data
+[21.209s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_garbage_yolov5/share/dofbot_garbage_yolov5/hook/pythonpath_develop.dsv'
+[21.210s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_garbage_yolov5/share/dofbot_garbage_yolov5/hook/pythonpath_develop.sh'
+[21.881s] Level 1:colcon.colcon_core.environment:checking '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_garbage_yolov5' for CMake module files
+[21.882s] Level 1:colcon.colcon_core.environment:checking '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_garbage_yolov5' for CMake config files
+[21.884s] Level 1:colcon.colcon_core.environment:checking '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_garbage_yolov5/lib'
+[21.885s] Level 1:colcon.colcon_core.environment:checking '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_garbage_yolov5/bin'
+[21.885s] Level 1:colcon.colcon_core.environment:checking '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_garbage_yolov5/lib/pkgconfig/dofbot_garbage_yolov5.pc'
+[21.886s] Level 1:colcon.colcon_core.environment:checking '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_garbage_yolov5/lib/python3.10/site-packages'
+[21.886s] Level 1:colcon.colcon_core.shell:create_environment_hook('dofbot_garbage_yolov5', 'pythonpath')
+[21.891s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_garbage_yolov5/share/dofbot_garbage_yolov5/hook/pythonpath.ps1'
+[21.893s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_garbage_yolov5/share/dofbot_garbage_yolov5/hook/pythonpath.dsv'
+[21.894s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_garbage_yolov5/share/dofbot_garbage_yolov5/hook/pythonpath.sh'
+[21.896s] Level 1:colcon.colcon_core.environment:checking '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_garbage_yolov5/bin'
+[21.896s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(dofbot_garbage_yolov5)
+[21.902s] INFO:colcon.colcon_core.shell:Creating package script '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_garbage_yolov5/share/dofbot_garbage_yolov5/package.ps1'
+[21.954s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_garbage_yolov5/share/dofbot_garbage_yolov5/package.dsv'
+[21.965s] INFO:colcon.colcon_core.shell:Creating package script '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_garbage_yolov5/share/dofbot_garbage_yolov5/package.sh'
+[21.992s] INFO:colcon.colcon_core.shell:Creating package script '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_garbage_yolov5/share/dofbot_garbage_yolov5/package.bash'
+[22.043s] INFO:colcon.colcon_core.shell:Creating package script '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_garbage_yolov5/share/dofbot_garbage_yolov5/package.zsh'
+[22.064s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_garbage_yolov5/share/colcon-core/packages/dofbot_garbage_yolov5)
+[22.065s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[22.066s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[22.066s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[22.066s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[22.189s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[22.190s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[22.190s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[22.190s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[22.324s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.Notifications was not provided by any .service files
+[22.324s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[22.330s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/local_setup.ps1'
+[22.349s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/_local_setup_util_ps1.py'
+[22.364s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/setup.ps1'
+[22.388s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/local_setup.sh'
+[22.407s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/_local_setup_util_sh.py'
+[22.409s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/setup.sh'
+[22.432s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/local_setup.bash'
+[22.435s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/setup.bash'
+[22.443s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/local_setup.zsh'
+[22.462s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/setup.zsh'

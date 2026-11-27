@@ -1,0 +1,372 @@
+[0.000000] (-) TimerEvent: {}
+[0.001354] (-) JobUnselected: {'identifier': 'dofbot_info'}
+[0.001852] (dofbot_moveit) JobQueued: {'identifier': 'dofbot_moveit', 'dependencies': OrderedDict([('dofbot_info', '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info')])}
+[0.003816] (dofbot_moveit) JobStarted: {'identifier': 'dofbot_moveit'}
+[0.040774] (dofbot_moveit) JobProgress: {'identifier': 'dofbot_moveit', 'progress': 'cmake'}
+[0.042929] (dofbot_moveit) JobProgress: {'identifier': 'dofbot_moveit', 'progress': 'build'}
+[0.045859] (dofbot_moveit) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_moveit', '--', '-j3', '-l3'], 'cwd': '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_moveit', 'env': OrderedDict([('CONDA_PROMPT_MODIFIER', '(ros-arm-env)'), ('USER', 'root'), ('SSH_CLIENT', '192.168.137.101 59563 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/root'), ('CONDA_SHLVL', '1'), ('OLDPWD', '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/0/bus'), ('_CE_M', ''), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'root'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm'), ('XDG_SESSION_ID', '1'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/root/miniconda3/envs/ros-arm-env/bin:/root/miniconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/0'), ('DISPLAY', 'localhost:10.0'), ('LANG', 'C.UTF-8'), ('AMENT_PREFIX_PATH', '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/root/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('CONDA_DEFAULT_ENV', 'ros-arm-env'), ('PWD', '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_moveit'), ('CONDA_EXE', '/root/miniconda3/bin/conda'), ('SSH_CONNECTION', '192.168.137.101 59563 192.168.137.100 22'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('CONDA_PREFIX', '/root/miniconda3/envs/ros-arm-env'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info:/opt/ros/humble')]), 'shell': False}
+[0.099092] (-) TimerEvent: {}
+[0.150631] (dofbot_moveit) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target dofbot_server\x1b[0m\n'}
+[0.199256] (-) TimerEvent: {}
+[0.202881] (dofbot_moveit) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/dofbot_server.dir/src/dofbot_server.cpp.o\x1b[0m\n'}
+[0.299420] (-) TimerEvent: {}
+[0.400082] (-) TimerEvent: {}
+[0.500717] (-) TimerEvent: {}
+[0.601318] (-) TimerEvent: {}
+[0.701926] (-) TimerEvent: {}
+[0.802495] (-) TimerEvent: {}
+[0.903129] (-) TimerEvent: {}
+[1.003729] (-) TimerEvent: {}
+[1.104327] (-) TimerEvent: {}
+[1.204931] (-) TimerEvent: {}
+[1.305503] (-) TimerEvent: {}
+[1.406089] (-) TimerEvent: {}
+[1.506700] (-) TimerEvent: {}
+[1.607244] (-) TimerEvent: {}
+[1.707796] (-) TimerEvent: {}
+[1.808353] (-) TimerEvent: {}
+[1.908921] (-) TimerEvent: {}
+[2.009486] (-) TimerEvent: {}
+[2.110048] (-) TimerEvent: {}
+[2.210587] (-) TimerEvent: {}
+[2.311182] (-) TimerEvent: {}
+[2.411740] (-) TimerEvent: {}
+[2.512295] (-) TimerEvent: {}
+[2.612838] (-) TimerEvent: {}
+[2.713366] (-) TimerEvent: {}
+[2.813880] (-) TimerEvent: {}
+[2.914385] (-) TimerEvent: {}
+[3.014940] (-) TimerEvent: {}
+[3.115480] (-) TimerEvent: {}
+[3.216013] (-) TimerEvent: {}
+[3.316563] (-) TimerEvent: {}
+[3.417122] (-) TimerEvent: {}
+[3.517672] (-) TimerEvent: {}
+[3.618260] (-) TimerEvent: {}
+[3.719007] (-) TimerEvent: {}
+[3.819637] (-) TimerEvent: {}
+[3.920241] (-) TimerEvent: {}
+[4.020833] (-) TimerEvent: {}
+[4.121428] (-) TimerEvent: {}
+[4.222032] (-) TimerEvent: {}
+[4.322639] (-) TimerEvent: {}
+[4.423221] (-) TimerEvent: {}
+[4.523810] (-) TimerEvent: {}
+[4.624398] (-) TimerEvent: {}
+[4.724948] (-) TimerEvent: {}
+[4.825504] (-) TimerEvent: {}
+[4.926048] (-) TimerEvent: {}
+[5.026620] (-) TimerEvent: {}
+[5.127210] (-) TimerEvent: {}
+[5.227786] (-) TimerEvent: {}
+[5.328397] (-) TimerEvent: {}
+[5.429032] (-) TimerEvent: {}
+[5.529618] (-) TimerEvent: {}
+[5.630176] (-) TimerEvent: {}
+[5.730716] (-) TimerEvent: {}
+[5.831308] (-) TimerEvent: {}
+[5.931905] (-) TimerEvent: {}
+[6.032482] (-) TimerEvent: {}
+[6.133070] (-) TimerEvent: {}
+[6.233639] (-) TimerEvent: {}
+[6.334197] (-) TimerEvent: {}
+[6.434792] (-) TimerEvent: {}
+[6.535362] (-) TimerEvent: {}
+[6.635960] (-) TimerEvent: {}
+[6.736604] (-) TimerEvent: {}
+[6.837226] (-) TimerEvent: {}
+[6.937825] (-) TimerEvent: {}
+[7.038382] (-) TimerEvent: {}
+[7.139003] (-) TimerEvent: {}
+[7.239598] (-) TimerEvent: {}
+[7.340162] (-) TimerEvent: {}
+[7.440728] (-) TimerEvent: {}
+[7.541324] (-) TimerEvent: {}
+[7.641888] (-) TimerEvent: {}
+[7.742433] (-) TimerEvent: {}
+[7.842998] (-) TimerEvent: {}
+[7.943561] (-) TimerEvent: {}
+[8.044138] (-) TimerEvent: {}
+[8.144726] (-) TimerEvent: {}
+[8.245293] (-) TimerEvent: {}
+[8.345836] (-) TimerEvent: {}
+[8.446376] (-) TimerEvent: {}
+[8.546954] (-) TimerEvent: {}
+[8.647495] (-) TimerEvent: {}
+[8.748067] (-) TimerEvent: {}
+[8.848611] (-) TimerEvent: {}
+[8.949164] (-) TimerEvent: {}
+[9.049733] (-) TimerEvent: {}
+[9.150305] (-) TimerEvent: {}
+[9.250877] (-) TimerEvent: {}
+[9.351427] (-) TimerEvent: {}
+[9.451981] (-) TimerEvent: {}
+[9.552490] (-) TimerEvent: {}
+[9.653079] (-) TimerEvent: {}
+[9.753670] (-) TimerEvent: {}
+[9.854235] (-) TimerEvent: {}
+[9.955044] (-) TimerEvent: {}
+[10.055592] (-) TimerEvent: {}
+[10.156157] (-) TimerEvent: {}
+[10.256735] (-) TimerEvent: {}
+[10.357325] (-) TimerEvent: {}
+[10.457966] (-) TimerEvent: {}
+[10.558563] (-) TimerEvent: {}
+[10.659137] (-) TimerEvent: {}
+[10.759698] (-) TimerEvent: {}
+[10.860269] (-) TimerEvent: {}
+[10.960845] (-) TimerEvent: {}
+[11.061410] (-) TimerEvent: {}
+[11.161934] (-) TimerEvent: {}
+[11.262479] (-) TimerEvent: {}
+[11.363077] (-) TimerEvent: {}
+[11.463638] (-) TimerEvent: {}
+[11.564200] (-) TimerEvent: {}
+[11.664761] (-) TimerEvent: {}
+[11.765320] (-) TimerEvent: {}
+[11.865878] (-) TimerEvent: {}
+[11.966446] (-) TimerEvent: {}
+[12.067021] (-) TimerEvent: {}
+[12.167562] (-) TimerEvent: {}
+[12.268124] (-) TimerEvent: {}
+[12.368713] (-) TimerEvent: {}
+[12.469295] (-) TimerEvent: {}
+[12.569847] (-) TimerEvent: {}
+[12.670433] (-) TimerEvent: {}
+[12.771081] (-) TimerEvent: {}
+[12.871651] (-) TimerEvent: {}
+[12.972274] (-) TimerEvent: {}
+[13.072889] (-) TimerEvent: {}
+[13.173448] (-) TimerEvent: {}
+[13.274017] (-) TimerEvent: {}
+[13.374583] (-) TimerEvent: {}
+[13.475194] (-) TimerEvent: {}
+[13.575747] (-) TimerEvent: {}
+[13.676255] (-) TimerEvent: {}
+[13.776749] (-) TimerEvent: {}
+[13.877241] (-) TimerEvent: {}
+[13.977775] (-) TimerEvent: {}
+[14.078339] (-) TimerEvent: {}
+[14.178886] (-) TimerEvent: {}
+[14.279397] (-) TimerEvent: {}
+[14.379911] (-) TimerEvent: {}
+[14.480413] (-) TimerEvent: {}
+[14.580932] (-) TimerEvent: {}
+[14.681544] (-) TimerEvent: {}
+[14.782123] (-) TimerEvent: {}
+[14.882693] (-) TimerEvent: {}
+[14.983282] (-) TimerEvent: {}
+[15.083855] (-) TimerEvent: {}
+[15.184393] (-) TimerEvent: {}
+[15.284903] (-) TimerEvent: {}
+[15.385427] (-) TimerEvent: {}
+[15.485926] (-) TimerEvent: {}
+[15.586451] (-) TimerEvent: {}
+[15.687101] (-) TimerEvent: {}
+[15.787628] (-) TimerEvent: {}
+[15.888160] (-) TimerEvent: {}
+[15.988789] (-) TimerEvent: {}
+[16.089419] (-) TimerEvent: {}
+[16.190030] (-) TimerEvent: {}
+[16.290675] (-) TimerEvent: {}
+[16.391284] (-) TimerEvent: {}
+[16.491909] (-) TimerEvent: {}
+[16.592496] (-) TimerEvent: {}
+[16.693053] (-) TimerEvent: {}
+[16.793603] (-) TimerEvent: {}
+[16.894154] (-) TimerEvent: {}
+[16.994720] (-) TimerEvent: {}
+[17.095303] (-) TimerEvent: {}
+[17.195905] (-) TimerEvent: {}
+[17.296468] (-) TimerEvent: {}
+[17.397032] (-) TimerEvent: {}
+[17.497592] (-) TimerEvent: {}
+[17.598144] (-) TimerEvent: {}
+[17.698703] (-) TimerEvent: {}
+[17.799262] (-) TimerEvent: {}
+[17.899826] (-) TimerEvent: {}
+[18.000404] (-) TimerEvent: {}
+[18.100981] (-) TimerEvent: {}
+[18.201533] (-) TimerEvent: {}
+[18.302082] (-) TimerEvent: {}
+[18.402677] (-) TimerEvent: {}
+[18.503212] (-) TimerEvent: {}
+[18.603792] (-) TimerEvent: {}
+[18.704404] (-) TimerEvent: {}
+[18.804959] (-) TimerEvent: {}
+[18.905559] (-) TimerEvent: {}
+[19.006241] (-) TimerEvent: {}
+[19.107023] (-) TimerEvent: {}
+[19.207688] (-) TimerEvent: {}
+[19.308346] (-) TimerEvent: {}
+[19.408942] (-) TimerEvent: {}
+[19.509398] (-) TimerEvent: {}
+[19.609837] (-) TimerEvent: {}
+[19.710307] (-) TimerEvent: {}
+[19.810924] (-) TimerEvent: {}
+[19.911518] (-) TimerEvent: {}
+[20.012135] (-) TimerEvent: {}
+[20.112756] (-) TimerEvent: {}
+[20.213368] (-) TimerEvent: {}
+[20.313971] (-) TimerEvent: {}
+[20.414595] (-) TimerEvent: {}
+[20.515318] (-) TimerEvent: {}
+[20.615934] (-) TimerEvent: {}
+[20.716559] (-) TimerEvent: {}
+[20.817185] (-) TimerEvent: {}
+[20.917805] (-) TimerEvent: {}
+[21.018438] (-) TimerEvent: {}
+[21.119175] (-) TimerEvent: {}
+[21.219794] (-) TimerEvent: {}
+[21.320420] (-) TimerEvent: {}
+[21.421039] (-) TimerEvent: {}
+[21.521662] (-) TimerEvent: {}
+[21.622305] (-) TimerEvent: {}
+[21.723034] (-) TimerEvent: {}
+[21.823528] (-) TimerEvent: {}
+[21.924003] (-) TimerEvent: {}
+[22.024446] (-) TimerEvent: {}
+[22.124911] (-) TimerEvent: {}
+[22.225399] (-) TimerEvent: {}
+[22.325852] (-) TimerEvent: {}
+[22.426381] (-) TimerEvent: {}
+[22.527022] (-) TimerEvent: {}
+[22.627560] (-) TimerEvent: {}
+[22.728097] (-) TimerEvent: {}
+[22.786565] (dofbot_moveit) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable dofbot_server\x1b[0m\n'}
+[22.828275] (-) TimerEvent: {}
+[22.928872] (-) TimerEvent: {}
+[23.029320] (-) TimerEvent: {}
+[23.129744] (-) TimerEvent: {}
+[23.230150] (-) TimerEvent: {}
+[23.330549] (-) TimerEvent: {}
+[23.430995] (-) TimerEvent: {}
+[23.531501] (-) TimerEvent: {}
+[23.631907] (-) TimerEvent: {}
+[23.732312] (-) TimerEvent: {}
+[23.832754] (-) TimerEvent: {}
+[23.933256] (-) TimerEvent: {}
+[24.033735] (-) TimerEvent: {}
+[24.134226] (-) TimerEvent: {}
+[24.234763] (-) TimerEvent: {}
+[24.335366] (-) TimerEvent: {}
+[24.435979] (-) TimerEvent: {}
+[24.536625] (-) TimerEvent: {}
+[24.637228] (-) TimerEvent: {}
+[24.737863] (-) TimerEvent: {}
+[24.838507] (-) TimerEvent: {}
+[24.939269] (-) TimerEvent: {}
+[25.039887] (-) TimerEvent: {}
+[25.140527] (-) TimerEvent: {}
+[25.241110] (-) TimerEvent: {}
+[25.341677] (-) TimerEvent: {}
+[25.442290] (-) TimerEvent: {}
+[25.542966] (-) TimerEvent: {}
+[25.643524] (-) TimerEvent: {}
+[25.744022] (-) TimerEvent: {}
+[25.844469] (-) TimerEvent: {}
+[25.944894] (-) TimerEvent: {}
+[26.045325] (-) TimerEvent: {}
+[26.145758] (-) TimerEvent: {}
+[26.246234] (-) TimerEvent: {}
+[26.346989] (-) TimerEvent: {}
+[26.405244] (dofbot_moveit) StdoutLine: {'line': b'[100%] Built target dofbot_server\n'}
+[26.432369] (dofbot_moveit) CommandEnded: {'returncode': 0}
+[26.447089] (-) TimerEvent: {}
+[26.482463] (dofbot_moveit) JobProgress: {'identifier': 'dofbot_moveit', 'progress': 'install'}
+[26.504745] (dofbot_moveit) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_moveit'], 'cwd': '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_moveit', 'env': OrderedDict([('CONDA_PROMPT_MODIFIER', '(ros-arm-env)'), ('USER', 'root'), ('SSH_CLIENT', '192.168.137.101 59563 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/root'), ('CONDA_SHLVL', '1'), ('OLDPWD', '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/0/bus'), ('_CE_M', ''), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'root'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm'), ('XDG_SESSION_ID', '1'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/root/miniconda3/envs/ros-arm-env/bin:/root/miniconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/0'), ('DISPLAY', 'localhost:10.0'), ('LANG', 'C.UTF-8'), ('AMENT_PREFIX_PATH', '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/root/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('CONDA_DEFAULT_ENV', 'ros-arm-env'), ('PWD', '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_moveit'), ('CONDA_EXE', '/root/miniconda3/bin/conda'), ('SSH_CONNECTION', '192.168.137.101 59563 192.168.137.100 22'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('CONDA_PREFIX', '/root/miniconda3/envs/ros-arm-env'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info:/opt/ros/humble')]), 'shell': False}
+[26.525490] (dofbot_moveit) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[26.526059] (dofbot_moveit) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/lib/dofbot_moveit/dofbot_server\n'}
+[26.528511] (dofbot_moveit) StdoutLine: {'line': b'-- Set runtime path of "/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/lib/dofbot_moveit/dofbot_server" to ""\n'}
+[26.528904] (dofbot_moveit) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/ament_index/resource_index/package_run_dependencies/dofbot_moveit\n'}
+[26.529393] (dofbot_moveit) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/ament_index/resource_index/parent_prefix_path/dofbot_moveit\n'}
+[26.529958] (dofbot_moveit) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/dofbot_moveit/environment/ament_prefix_path.sh\n'}
+[26.530271] (dofbot_moveit) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/dofbot_moveit/environment/ament_prefix_path.dsv\n'}
+[26.530597] (dofbot_moveit) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/dofbot_moveit/environment/path.sh\n'}
+[26.531063] (dofbot_moveit) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/dofbot_moveit/environment/path.dsv\n'}
+[26.531404] (dofbot_moveit) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/dofbot_moveit/local_setup.bash\n'}
+[26.531748] (dofbot_moveit) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/dofbot_moveit/local_setup.sh\n'}
+[26.532108] (dofbot_moveit) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/dofbot_moveit/local_setup.zsh\n'}
+[26.532466] (dofbot_moveit) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/dofbot_moveit/local_setup.dsv\n'}
+[26.532788] (dofbot_moveit) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/dofbot_moveit/package.dsv\n'}
+[26.533300] (dofbot_moveit) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/ament_index/resource_index/packages/dofbot_moveit\n'}
+[26.533721] (dofbot_moveit) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/dofbot_moveit/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[26.534063] (dofbot_moveit) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/dofbot_moveit/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[26.534406] (dofbot_moveit) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/dofbot_moveit/cmake/dofbot_moveitConfig.cmake\n'}
+[26.534778] (dofbot_moveit) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/dofbot_moveit/cmake/dofbot_moveitConfig-version.cmake\n'}
+[26.535139] (dofbot_moveit) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/dofbot_moveit/package.xml\n'}
+[26.535440] (dofbot_moveit) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/dofbot_moveit/launch\n'}
+[26.535731] (dofbot_moveit) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/dofbot_moveit/launch/dofbot_moveit.launch.py\n'}
+[26.536018] (dofbot_moveit) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/dofbot_moveit/rviz\n'}
+[26.536306] (dofbot_moveit) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/dofbot_moveit/rviz/urdf.rviz\n'}
+[26.536589] (dofbot_moveit) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/dofbot_moveit/urdf\n'}
+[26.536879] (dofbot_moveit) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/dofbot_moveit/urdf/dofbot.urdf\n'}
+[26.537192] (dofbot_moveit) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/dofbot_moveit/meshes\n'}
+[26.537443] (dofbot_moveit) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/dofbot_moveit/meshes/base_link.STL\n'}
+[26.547177] (-) TimerEvent: {}
+[26.647635] (-) TimerEvent: {}
+[26.748106] (-) TimerEvent: {}
+[26.848577] (-) TimerEvent: {}
+[26.862761] (dofbot_moveit) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/dofbot_moveit/meshes/link5.STL\n'}
+[26.948696] (-) TimerEvent: {}
+[27.049161] (-) TimerEvent: {}
+[27.149619] (-) TimerEvent: {}
+[27.250073] (-) TimerEvent: {}
+[27.310279] (dofbot_moveit) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/dofbot_moveit/meshes/link3.STL\n'}
+[27.350187] (-) TimerEvent: {}
+[27.450739] (-) TimerEvent: {}
+[27.551204] (-) TimerEvent: {}
+[27.651659] (-) TimerEvent: {}
+[27.752126] (-) TimerEvent: {}
+[27.852574] (-) TimerEvent: {}
+[27.953029] (-) TimerEvent: {}
+[28.053470] (-) TimerEvent: {}
+[28.153909] (-) TimerEvent: {}
+[28.158297] (dofbot_moveit) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/dofbot_moveit/meshes/link1.STL\n'}
+[28.254028] (-) TimerEvent: {}
+[28.354493] (-) TimerEvent: {}
+[28.454960] (-) TimerEvent: {}
+[28.555393] (-) TimerEvent: {}
+[28.655811] (-) TimerEvent: {}
+[28.756254] (-) TimerEvent: {}
+[28.856647] (-) TimerEvent: {}
+[28.957015] (-) TimerEvent: {}
+[29.057391] (-) TimerEvent: {}
+[29.157769] (-) TimerEvent: {}
+[29.258143] (-) TimerEvent: {}
+[29.358544] (-) TimerEvent: {}
+[29.459026] (-) TimerEvent: {}
+[29.524717] (dofbot_moveit) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/dofbot_moveit/meshes/link2.STL\n'}
+[29.559123] (-) TimerEvent: {}
+[29.659547] (-) TimerEvent: {}
+[29.759944] (-) TimerEvent: {}
+[29.860339] (-) TimerEvent: {}
+[29.986795] (-) TimerEvent: {}
+[30.087176] (-) TimerEvent: {}
+[30.187567] (-) TimerEvent: {}
+[30.287958] (-) TimerEvent: {}
+[30.388400] (-) TimerEvent: {}
+[30.434789] (dofbot_moveit) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/dofbot_moveit/meshes/link4.STL\n'}
+[30.488510] (-) TimerEvent: {}
+[30.588962] (-) TimerEvent: {}
+[30.689370] (-) TimerEvent: {}
+[30.789788] (-) TimerEvent: {}
+[30.890206] (-) TimerEvent: {}
+[30.990631] (-) TimerEvent: {}
+[31.091069] (-) TimerEvent: {}
+[31.191480] (-) TimerEvent: {}
+[31.291942] (-) TimerEvent: {}
+[31.392407] (-) TimerEvent: {}
+[31.492910] (-) TimerEvent: {}
+[31.593395] (-) TimerEvent: {}
+[31.693839] (-) TimerEvent: {}
+[31.794241] (-) TimerEvent: {}
+[31.894625] (-) TimerEvent: {}
+[31.994987] (-) TimerEvent: {}
+[32.095372] (-) TimerEvent: {}
+[32.195776] (-) TimerEvent: {}
+[32.223586] (dofbot_moveit) CommandEnded: {'returncode': 0}
+[32.296653] (-) TimerEvent: {}
+[32.400748] (-) TimerEvent: {}
+[32.409940] (dofbot_moveit) JobEnded: {'identifier': 'dofbot_moveit', 'rc': 0}
+[32.415660] (-) EventReactorShutdown: {}

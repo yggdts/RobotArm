@@ -1,0 +1,160 @@
+[0.000000] (-) TimerEvent: {}
+[0.001361] (-) JobUnselected: {'identifier': 'dofbot_info'}
+[0.001892] (-) JobUnselected: {'identifier': 'dofbot_moveit'}
+[0.003810] (dofbot_garbage_yolov5) JobQueued: {'identifier': 'dofbot_garbage_yolov5', 'dependencies': OrderedDict()}
+[0.003973] (dofbot_garbage_yolov5) JobStarted: {'identifier': 'dofbot_garbage_yolov5'}
+[0.099022] (-) TimerEvent: {}
+[0.199497] (-) TimerEvent: {}
+[0.300064] (-) TimerEvent: {}
+[0.400715] (-) TimerEvent: {}
+[0.501276] (-) TimerEvent: {}
+[0.601829] (-) TimerEvent: {}
+[0.702330] (-) TimerEvent: {}
+[0.802941] (-) TimerEvent: {}
+[0.903451] (-) TimerEvent: {}
+[1.003997] (-) TimerEvent: {}
+[1.104509] (-) TimerEvent: {}
+[1.205075] (-) TimerEvent: {}
+[1.305676] (-) TimerEvent: {}
+[1.406231] (-) TimerEvent: {}
+[1.506766] (-) TimerEvent: {}
+[1.607263] (-) TimerEvent: {}
+[1.707733] (-) TimerEvent: {}
+[1.808209] (-) TimerEvent: {}
+[1.908696] (-) TimerEvent: {}
+[2.009159] (-) TimerEvent: {}
+[2.109631] (-) TimerEvent: {}
+[2.210122] (-) TimerEvent: {}
+[2.310669] (-) TimerEvent: {}
+[2.411251] (-) TimerEvent: {}
+[2.511840] (-) TimerEvent: {}
+[2.612428] (-) TimerEvent: {}
+[2.712973] (-) TimerEvent: {}
+[2.813493] (-) TimerEvent: {}
+[2.914048] (-) TimerEvent: {}
+[3.014628] (-) TimerEvent: {}
+[3.115173] (-) TimerEvent: {}
+[3.215700] (-) TimerEvent: {}
+[3.316200] (-) TimerEvent: {}
+[3.416728] (-) TimerEvent: {}
+[3.517179] (-) TimerEvent: {}
+[3.617609] (-) TimerEvent: {}
+[3.718045] (-) TimerEvent: {}
+[3.818470] (-) TimerEvent: {}
+[3.918949] (-) TimerEvent: {}
+[4.019364] (-) TimerEvent: {}
+[4.119765] (-) TimerEvent: {}
+[4.220165] (-) TimerEvent: {}
+[4.320578] (-) TimerEvent: {}
+[4.420982] (-) TimerEvent: {}
+[4.521379] (-) TimerEvent: {}
+[4.621772] (-) TimerEvent: {}
+[4.722164] (-) TimerEvent: {}
+[4.822567] (-) TimerEvent: {}
+[4.923022] (-) TimerEvent: {}
+[5.023429] (-) TimerEvent: {}
+[5.123828] (-) TimerEvent: {}
+[5.224218] (-) TimerEvent: {}
+[5.324610] (-) TimerEvent: {}
+[5.447496] (-) TimerEvent: {}
+[5.547890] (-) TimerEvent: {}
+[5.648284] (-) TimerEvent: {}
+[5.748674] (-) TimerEvent: {}
+[5.849058] (-) TimerEvent: {}
+[5.949462] (-) TimerEvent: {}
+[6.049886] (-) TimerEvent: {}
+[6.150285] (-) TimerEvent: {}
+[6.250675] (-) TimerEvent: {}
+[6.351126] (-) TimerEvent: {}
+[6.451521] (-) TimerEvent: {}
+[6.551914] (-) TimerEvent: {}
+[6.652324] (-) TimerEvent: {}
+[6.752751] (-) TimerEvent: {}
+[6.853180] (-) TimerEvent: {}
+[6.953621] (-) TimerEvent: {}
+[7.054073] (-) TimerEvent: {}
+[7.154492] (-) TimerEvent: {}
+[7.255010] (-) TimerEvent: {}
+[7.355403] (-) TimerEvent: {}
+[7.455796] (-) TimerEvent: {}
+[7.556186] (-) TimerEvent: {}
+[7.656569] (-) TimerEvent: {}
+[7.756953] (-) TimerEvent: {}
+[7.857338] (-) TimerEvent: {}
+[7.957723] (-) TimerEvent: {}
+[8.058135] (-) TimerEvent: {}
+[8.158529] (-) TimerEvent: {}
+[8.259017] (-) TimerEvent: {}
+[8.359399] (-) TimerEvent: {}
+[8.459827] (-) TimerEvent: {}
+[8.560313] (-) TimerEvent: {}
+[8.660762] (-) TimerEvent: {}
+[8.761209] (-) TimerEvent: {}
+[8.861676] (-) TimerEvent: {}
+[8.962165] (-) TimerEvent: {}
+[9.062653] (-) TimerEvent: {}
+[9.163253] (-) TimerEvent: {}
+[9.263722] (-) TimerEvent: {}
+[9.364268] (-) TimerEvent: {}
+[9.464786] (-) TimerEvent: {}
+[9.565313] (-) TimerEvent: {}
+[9.665903] (-) TimerEvent: {}
+[9.678435] (dofbot_garbage_yolov5) Command: {'cmd': ['/usr/bin/python3', 'setup.py', 'develop', '--editable', '--build-directory', '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_garbage_yolov5/build', '--no-deps', 'install_data'], 'cwd': '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_garbage_yolov5', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'CONDA_PROMPT_MODIFIER': '(ros-arm-env)', 'USER': 'root', 'SSH_CLIENT': '192.168.137.101 49421 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/local/Ascend/ascend-toolkit/latest/lib64:/usr/local/Ascend/ascend-toolkit/latest/lib64/plugin/opskernel:/usr/local/Ascend/ascend-toolkit/latest/lib64/plugin/nnengine:/usr/lib64:/var/davinci/driver/lib64:', 'MOTD_SHOWN': 'pam', 'HOME': '/root', 'CONDA_SHLVL': '2', 'OLDPWD': '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src', 'SSH_TTY': '/dev/pts/0', 'ROS_PYTHON_VERSION': '3', 'ASCEND_TOOLKIT_HOME': '/usr/local/Ascend/ascend-toolkit/latest', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/0/bus', '_CE_M': '', 'ROS_DISTRO': 'humble', 'LOGNAME': 'root', 'ASCEND_OPP_PATH': '/usr/local/Ascend/ascend-toolkit/latest/opp', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm', 'XDG_SESSION_ID': '1', '_CE_CONDA': '', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/local/Ascend/ascend-toolkit/latest/bin:/usr/local/Ascend/ascend-toolkit/latest/compiler/ccec_compiler/bin:/opt/compiler/toolchain/bin:/root/miniconda3/envs/ros-arm-env/bin:/root/miniconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:.:/usr/local/share/swig/4.1.1', 'XDG_RUNTIME_DIR': '/run/user/0', 'DISPLAY': 'localhost:10.0', 'LANG': 'C.UTF-8', 'CONDA_PREFIX_1': '/root/miniconda3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'CONDA_PYTHON_EXE': '/root/miniconda3/bin/python', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'CONDA_DEFAULT_ENV': 'ros-arm-env', 'TOOLCHAIN_HOME': '/usr/local/Ascend/ascend-toolkit/latest/toolkit', 'ASCEND_AICPU_PATH': '/usr/local/Ascend/ascend-toolkit/latest', 'PWD': '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_garbage_yolov5', 'CONDA_EXE': '/root/miniconda3/bin/conda', 'SSH_CONNECTION': '192.168.137.101 49421 192.168.137.100 22', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_garbage_yolov5/prefix_override:/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_garbage_yolov5/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages:/usr/local/Ascend/ascend-toolkit/latest/python/site-packages:/usr/local/Ascend/ascend-toolkit/latest/opp/built-in/op_impl/ai_core/tbe:', 'ASCEND_HOME_PATH': '/usr/local/Ascend/ascend-toolkit/latest', 'CONDA_PREFIX': '/root/miniconda3/envs/ros-arm-env', 'COLCON': '1'}, 'shell': False}
+[9.766026] (-) TimerEvent: {}
+[9.866613] (-) TimerEvent: {}
+[9.967226] (-) TimerEvent: {}
+[10.067714] (-) TimerEvent: {}
+[10.168189] (-) TimerEvent: {}
+[10.268691] (-) TimerEvent: {}
+[10.369177] (-) TimerEvent: {}
+[10.469750] (-) TimerEvent: {}
+[10.570221] (-) TimerEvent: {}
+[10.670730] (-) TimerEvent: {}
+[10.690242] (dofbot_garbage_yolov5) StdoutLine: {'line': b'running develop\n'}
+[10.770777] (-) TimerEvent: {}
+[10.771369] (dofbot_garbage_yolov5) StderrLine: {'line': b'/usr/lib/python3/dist-packages/setuptools/command/easy_install.py:158: EasyInstallDeprecationWarning: easy_install command is deprecated. Use build and pip and other standards-based tools.\n'}
+[10.771884] (dofbot_garbage_yolov5) StderrLine: {'line': b'  warnings.warn(\n'}
+[10.792839] (dofbot_garbage_yolov5) StderrLine: {'line': b'/usr/lib/python3/dist-packages/setuptools/command/install.py:34: SetuptoolsDeprecationWarning: setup.py install is deprecated. Use build and pip and other standards-based tools.\n'}
+[10.793205] (dofbot_garbage_yolov5) StderrLine: {'line': b'  warnings.warn(\n'}
+[10.870884] (-) TimerEvent: {}
+[10.971400] (-) TimerEvent: {}
+[11.071955] (-) TimerEvent: {}
+[11.130556] (dofbot_garbage_yolov5) StderrLine: {'line': b'/usr/lib/python3/dist-packages/pkg_resources/__init__.py:116: PkgResourcesDeprecationWarning: 1.1build1 is an invalid version and will not be supported in a future release\n'}
+[11.131113] (dofbot_garbage_yolov5) StderrLine: {'line': b'  warnings.warn(\n'}
+[11.172047] (-) TimerEvent: {}
+[11.272509] (-) TimerEvent: {}
+[11.372992] (-) TimerEvent: {}
+[11.473467] (-) TimerEvent: {}
+[11.537291] (dofbot_garbage_yolov5) StdoutLine: {'line': b'running egg_info\n'}
+[11.537792] (dofbot_garbage_yolov5) StdoutLine: {'line': b'creating dofbot_garbage_yolov5.egg-info\n'}
+[11.538149] (dofbot_garbage_yolov5) StdoutLine: {'line': b'writing dofbot_garbage_yolov5.egg-info/PKG-INFO\n'}
+[11.538883] (dofbot_garbage_yolov5) StdoutLine: {'line': b'writing dependency_links to dofbot_garbage_yolov5.egg-info/dependency_links.txt\n'}
+[11.539322] (dofbot_garbage_yolov5) StdoutLine: {'line': b'writing entry points to dofbot_garbage_yolov5.egg-info/entry_points.txt\n'}
+[11.539662] (dofbot_garbage_yolov5) StdoutLine: {'line': b'writing requirements to dofbot_garbage_yolov5.egg-info/requires.txt\n'}
+[11.539973] (dofbot_garbage_yolov5) StdoutLine: {'line': b'writing top-level names to dofbot_garbage_yolov5.egg-info/top_level.txt\n'}
+[11.540490] (dofbot_garbage_yolov5) StdoutLine: {'line': b"writing manifest file 'dofbot_garbage_yolov5.egg-info/SOURCES.txt'\n"}
+[11.546168] (dofbot_garbage_yolov5) StdoutLine: {'line': b"reading manifest file 'dofbot_garbage_yolov5.egg-info/SOURCES.txt'\n"}
+[11.548314] (dofbot_garbage_yolov5) StdoutLine: {'line': b"writing manifest file 'dofbot_garbage_yolov5.egg-info/SOURCES.txt'\n"}
+[11.552961] (dofbot_garbage_yolov5) StdoutLine: {'line': b'running build_ext\n'}
+[11.553742] (dofbot_garbage_yolov5) StdoutLine: {'line': b'Creating /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_garbage_yolov5/lib/python3.10/site-packages/dofbot-garbage-yolov5.egg-link (link to .)\n'}
+[11.556556] (dofbot_garbage_yolov5) StdoutLine: {'line': b'\n'}
+[11.556892] (dofbot_garbage_yolov5) StdoutLine: {'line': b'Installed /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_garbage_yolov5\n'}
+[11.557197] (dofbot_garbage_yolov5) StdoutLine: {'line': b'running install_data\n'}
+[11.557520] (dofbot_garbage_yolov5) StdoutLine: {'line': b'creating /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_garbage_yolov5/share/ament_index\n'}
+[11.557817] (dofbot_garbage_yolov5) StdoutLine: {'line': b'creating /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_garbage_yolov5/share/ament_index/resource_index\n'}
+[11.558130] (dofbot_garbage_yolov5) StdoutLine: {'line': b'creating /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_garbage_yolov5/share/ament_index/resource_index/packages\n'}
+[11.558382] (dofbot_garbage_yolov5) StdoutLine: {'line': b'copying resource/dofbot_garbage_yolov5 -> /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_garbage_yolov5/share/ament_index/resource_index/packages\n'}
+[11.558622] (dofbot_garbage_yolov5) StdoutLine: {'line': b'copying package.xml -> /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_garbage_yolov5/share/dofbot_garbage_yolov5\n'}
+[11.573593] (-) TimerEvent: {}
+[11.674172] (-) TimerEvent: {}
+[11.683104] (dofbot_garbage_yolov5) CommandEnded: {'returncode': 0}
+[11.774281] (-) TimerEvent: {}
+[11.874828] (-) TimerEvent: {}
+[11.975306] (-) TimerEvent: {}
+[12.075725] (-) TimerEvent: {}
+[12.176130] (-) TimerEvent: {}
+[12.276570] (-) TimerEvent: {}
+[12.377792] (-) TimerEvent: {}
+[12.483637] (-) TimerEvent: {}
+[12.546885] (dofbot_garbage_yolov5) JobEnded: {'identifier': 'dofbot_garbage_yolov5', 'rc': 0}
+[12.548828] (-) EventReactorShutdown: {}

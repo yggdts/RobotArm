@@ -1,0 +1,232 @@
+[0.045s] Invoking command in '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_info': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(ros-arm-env) /usr/bin/cmake /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_info -DCMAKE_INSTALL_PREFIX=/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info
+[10.123s] -- The C compiler identification is GNU 12.1.0
+[16.804s] -- The CXX compiler identification is GNU 12.1.0
+[17.041s] -- Detecting C compiler ABI info
+[17.545s] -- Detecting C compiler ABI info - done
+[17.573s] -- Check for working C compiler: /usr/bin/cc - skipped
+[17.580s] -- Detecting C compile features
+[17.599s] -- Detecting C compile features - done
+[17.659s] -- Detecting CXX compiler ABI info
+[17.915s] -- Detecting CXX compiler ABI info - done
+[17.945s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[17.946s] -- Detecting CXX compile features
+[17.948s] -- Detecting CXX compile features - done
+[18.042s] -- Found ament_cmake: 1.3.4 (/opt/ros/humble/share/ament_cmake/cmake)
+[19.001s] -- Found Python3: /root/miniconda3/envs/ros-arm-env/bin/python3.10 (found version "3.10.11") found components: Interpreter 
+[20.307s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[20.363s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[20.490s] -- Found rosidl_adapter: 3.1.4 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[21.353s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[23.847s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[24.870s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[25.827s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[25.935s] -- Found PythonInterp: /root/miniconda3/envs/ros-arm-env/bin/python3 (found suitable version "3.10.11", minimum required is "3.6") 
+[25.946s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[26.076s] -- Found PythonLibs: /root/miniconda3/envs/ros-arm-env/lib/libpython3.10.so (found suitable version "3.10.11", minimum required is "3.5") 
+[26.076s] -- Using PYTHON_EXECUTABLE: /root/miniconda3/envs/ros-arm-env/bin/python3
+[26.077s] -- Using PYTHON_INCLUDE_DIRS: /root/miniconda3/envs/ros-arm-env/include/python3.10
+[26.077s] -- Using PYTHON_LIBRARIES: /root/miniconda3/envs/ros-arm-env/lib/libpython3.10.so
+[26.160s] -- Found PythonExtra: .so  
+[30.404s] -- Using numpy include directory: /root/miniconda3/envs/ros-arm-env/lib/python3.10/site-packages/numpy/core/include
+[30.475s] -- Found ament_lint_auto: 0.12.6 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[31.524s] -- Added test 'lint_cmake' to check CMake code style
+[31.566s] -- Added test 'xmllint' to check XML markup files
+[31.602s] -- Configuring done
+[31.742s] -- Generating done
+[31.750s] -- Build files have been written to: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_info
+[31.770s] Invoked command in '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_info' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(ros-arm-env) /usr/bin/cmake /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_info -DCMAKE_INSTALL_PREFIX=/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info
+[31.775s] Invoking command in '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_info': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(ros-arm-env) /usr/bin/cmake --build /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_info -- -j3 -l3
+[31.898s] [  3%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[34.031s] [  3%] Built target dofbot_info__cpp
+[34.098s] [  3%] Built target ament_cmake_python_copy_dofbot_info
+[34.122s] [  6%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[35.800s] [  9%] [32mBuilding CXX object CMakeFiles/dofbot_info__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/dofbot_info/srv/detail/dds_fastrtps/kinemarics__type_support.cpp.o[0m
+[41.502s] [ 12%] [32m[1mLinking CXX shared library libdofbot_info__rosidl_typesupport_fastrtps_cpp.so[0m
+[41.759s] [ 12%] Built target dofbot_info__rosidl_typesupport_fastrtps_cpp
+[41.783s] [ 16%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[43.345s] [ 19%] [32mBuilding CXX object CMakeFiles/dofbot_info__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/dofbot_info/srv/detail/kinemarics__type_support.cpp.o[0m
+[45.069s] [ 22%] [32m[1mLinking CXX shared library libdofbot_info__rosidl_typesupport_introspection_cpp.so[0m
+[45.262s] [ 22%] Built target dofbot_info__rosidl_typesupport_introspection_cpp
+[45.286s] [ 25%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[46.695s] [ 29%] [32mBuilding CXX object CMakeFiles/dofbot_info__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/dofbot_info/srv/kinemarics__type_support.cpp.o[0m
+[48.000s] [ 32%] [32m[1mLinking CXX shared library libdofbot_info__rosidl_typesupport_cpp.so[0m
+[48.103s] [ 32%] Built target dofbot_info__rosidl_typesupport_cpp
+[49.984s] running egg_info
+[49.986s] creating dofbot_info.egg-info
+[49.987s] writing dofbot_info.egg-info/PKG-INFO
+[49.988s] writing dependency_links to dofbot_info.egg-info/dependency_links.txt
+[49.989s] writing top-level names to dofbot_info.egg-info/top_level.txt
+[49.989s] writing manifest file 'dofbot_info.egg-info/SOURCES.txt'
+[50.053s] reading manifest file 'dofbot_info.egg-info/SOURCES.txt'
+[50.055s] writing manifest file 'dofbot_info.egg-info/SOURCES.txt'
+[50.172s] [ 32%] Built target ament_cmake_python_build_dofbot_info_egg
+[50.196s] [ 35%] [34m[1mGenerating C code for ROS interfaces[0m
+[52.011s] [ 38%] [32mBuilding C object CMakeFiles/dofbot_info__rosidl_generator_c.dir/rosidl_generator_c/dofbot_info/srv/detail/kinemarics__functions.c.o[0m
+[52.571s] [ 41%] [32m[1mLinking C shared library libdofbot_info__rosidl_generator_c.so[0m
+[52.665s] [ 41%] Built target dofbot_info__rosidl_generator_c
+[52.689s] [ 45%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[54.314s] [ 48%] [32mBuilding CXX object CMakeFiles/dofbot_info__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/dofbot_info/srv/detail/kinemarics__type_support_c.cpp.o[0m
+[55.977s] [ 51%] [32m[1mLinking CXX shared library libdofbot_info__rosidl_typesupport_fastrtps_c.so[0m
+[56.205s] [ 51%] Built target dofbot_info__rosidl_typesupport_fastrtps_c
+[56.230s] [ 54%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[57.626s] [ 58%] [32mBuilding CXX object CMakeFiles/dofbot_info__rosidl_typesupport_c.dir/rosidl_typesupport_c/dofbot_info/srv/kinemarics__type_support.cpp.o[0m
+[57.761s] [ 61%] [32m[1mLinking CXX shared library libdofbot_info__rosidl_typesupport_c.so[0m
+[57.864s] [ 61%] Built target dofbot_info__rosidl_typesupport_c
+[57.889s] [ 64%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[59.432s] [ 67%] [32mBuilding C object CMakeFiles/dofbot_info__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/dofbot_info/srv/detail/kinemarics__type_support.c.o[0m
+[59.634s] [ 70%] [32m[1mLinking C shared library libdofbot_info__rosidl_typesupport_introspection_c.so[0m
+[59.707s] [ 70%] Built target dofbot_info__rosidl_typesupport_introspection_c
+[59.755s] [ 70%] Built target dofbot_info
+[59.803s] [ 74%] [34m[1mGenerating Python code for ROS interfaces[0m
+[62.491s] [ 74%] Built target dofbot_info__py
+[62.540s] [ 77%] [32mBuilding C object CMakeFiles/dofbot_info__rosidl_generator_py.dir/rosidl_generator_py/dofbot_info/srv/_kinemarics_s.c.o[0m
+[64.627s] [ 80%] [32m[1mLinking C shared library rosidl_generator_py/dofbot_info/libdofbot_info__rosidl_generator_py.so[0m
+[64.854s] [ 80%] Built target dofbot_info__rosidl_generator_py
+[64.936s] [ 83%] [32mBuilding C object CMakeFiles/dofbot_info__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/dofbot_info/_dofbot_info_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[65.327s] [ 87%] [32m[1mLinking C shared library rosidl_generator_py/dofbot_info/dofbot_info_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so[0m
+[65.416s] [ 87%] Built target dofbot_info__rosidl_typesupport_fastrtps_c__pyext
+[65.464s] [ 90%] [32mBuilding C object CMakeFiles/dofbot_info__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/dofbot_info/_dofbot_info_s.ep.rosidl_typesupport_c.c.o[0m
+[65.821s] [ 93%] [32m[1mLinking C shared library rosidl_generator_py/dofbot_info/dofbot_info_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so[0m
+[65.905s] [ 93%] Built target dofbot_info__rosidl_typesupport_c__pyext
+[65.953s] [ 96%] [32mBuilding C object CMakeFiles/dofbot_info__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/dofbot_info/_dofbot_info_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[66.314s] [100%] [32m[1mLinking C shared library rosidl_generator_py/dofbot_info/dofbot_info_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so[0m
+[66.400s] [100%] Built target dofbot_info__rosidl_typesupport_introspection_c__pyext
+[66.429s] Invoked command in '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_info' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(ros-arm-env) /usr/bin/cmake --build /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_info -- -j3 -l3
+[66.563s] Invoking command in '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_info': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(ros-arm-env) /usr/bin/cmake --install /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_info
+[66.584s] -- Install configuration: ""
+[66.584s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/ament_index/resource_index/rosidl_interfaces/dofbot_info
+[66.585s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info
+[66.585s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/srv
+[66.585s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/srv/detail
+[66.586s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/srv/detail/kinemarics__struct.h
+[66.586s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/srv/detail/kinemarics__functions.c
+[66.586s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/srv/detail/kinemarics__functions.h
+[66.587s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/srv/detail/kinemarics__type_support.h
+[66.587s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/srv/kinemarics.h
+[66.587s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/msg
+[66.588s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/msg/rosidl_generator_c__visibility_control.h
+[66.588s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/environment/library_path.sh
+[66.588s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/environment/library_path.dsv
+[66.589s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/libdofbot_info__rosidl_generator_c.so
+[66.589s] -- Set runtime path of "/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/libdofbot_info__rosidl_generator_c.so" to ""
+[66.590s] -- Up-to-date: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info
+[66.590s] -- Up-to-date: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/srv
+[66.590s] -- Up-to-date: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/srv/detail
+[66.590s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/srv/detail/kinemarics__rosidl_typesupport_fastrtps_c.h
+[66.591s] -- Up-to-date: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/msg
+[66.591s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[66.592s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/libdofbot_info__rosidl_typesupport_fastrtps_c.so
+[66.592s] -- Set runtime path of "/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/libdofbot_info__rosidl_typesupport_fastrtps_c.so" to ""
+[66.592s] -- Up-to-date: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info
+[66.593s] -- Up-to-date: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/srv
+[66.593s] -- Up-to-date: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/srv/detail
+[66.593s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/srv/detail/kinemarics__type_support.c
+[66.593s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/srv/detail/kinemarics__rosidl_typesupport_introspection_c.h
+[66.594s] -- Up-to-date: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/msg
+[66.594s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[66.594s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/libdofbot_info__rosidl_typesupport_introspection_c.so
+[66.595s] -- Set runtime path of "/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/libdofbot_info__rosidl_typesupport_introspection_c.so" to ""
+[66.595s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/libdofbot_info__rosidl_typesupport_c.so
+[66.595s] -- Set runtime path of "/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/libdofbot_info__rosidl_typesupport_c.so" to ""
+[66.596s] -- Up-to-date: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info
+[66.596s] -- Up-to-date: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/srv
+[66.596s] -- Up-to-date: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/srv/detail
+[66.597s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/srv/detail/kinemarics__builder.hpp
+[66.597s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/srv/detail/kinemarics__traits.hpp
+[66.597s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/srv/detail/kinemarics__struct.hpp
+[66.598s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/srv/kinemarics.hpp
+[66.598s] -- Up-to-date: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info
+[66.598s] -- Up-to-date: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/srv
+[66.598s] -- Up-to-date: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/srv/detail
+[66.599s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/srv/detail/dds_fastrtps
+[66.599s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/srv/detail/kinemarics__rosidl_typesupport_fastrtps_cpp.hpp
+[66.599s] -- Up-to-date: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/msg
+[66.600s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[66.600s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/libdofbot_info__rosidl_typesupport_fastrtps_cpp.so
+[66.600s] -- Set runtime path of "/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/libdofbot_info__rosidl_typesupport_fastrtps_cpp.so" to ""
+[66.600s] -- Up-to-date: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info
+[66.601s] -- Up-to-date: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/srv
+[66.601s] -- Up-to-date: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/srv/detail
+[66.601s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/srv/detail/kinemarics__type_support.cpp
+[66.601s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/srv/detail/kinemarics__rosidl_typesupport_introspection_cpp.hpp
+[66.602s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/libdofbot_info__rosidl_typesupport_introspection_cpp.so
+[66.602s] -- Set runtime path of "/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/libdofbot_info__rosidl_typesupport_introspection_cpp.so" to ""
+[66.602s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/libdofbot_info__rosidl_typesupport_cpp.so
+[66.602s] -- Set runtime path of "/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/libdofbot_info__rosidl_typesupport_cpp.so" to ""
+[66.603s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/environment/pythonpath.sh
+[66.603s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/environment/pythonpath.dsv
+[66.603s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info-0.0.0-py3.10.egg-info
+[66.604s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info-0.0.0-py3.10.egg-info/top_level.txt
+[66.604s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info-0.0.0-py3.10.egg-info/dependency_links.txt
+[66.604s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info-0.0.0-py3.10.egg-info/PKG-INFO
+[66.605s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info-0.0.0-py3.10.egg-info/SOURCES.txt
+[66.605s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info
+[66.605s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info/libdofbot_info__rosidl_generator_py.so
+[66.605s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info/dofbot_info_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so
+[66.606s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info/__init__.py
+[66.606s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info/srv
+[66.606s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info/srv/__init__.py
+[66.607s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info/srv/_kinemarics.py
+[66.607s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info/srv/_kinemarics_s.c
+[66.607s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info/_dofbot_info_s.ep.rosidl_typesupport_c.c
+[66.607s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info/_dofbot_info_s.ep.rosidl_typesupport_introspection_c.c
+[66.608s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info/dofbot_info_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so
+[66.608s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info/_dofbot_info_s.ep.rosidl_typesupport_fastrtps_c.c
+[66.608s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info/dofbot_info_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so
+[66.806s] Listing '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info'...
+[66.806s] Compiling '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info/__init__.py'...
+[66.806s] Listing '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info/srv'...
+[66.807s] Compiling '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info/srv/__init__.py'...
+[66.807s] Compiling '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info/srv/_kinemarics.py'...
+[66.829s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info/dofbot_info_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so
+[66.830s] -- Set runtime path of "/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info/dofbot_info_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so" to ""
+[66.830s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info/dofbot_info_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so
+[66.831s] -- Set runtime path of "/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info/dofbot_info_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so" to ""
+[66.831s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info/dofbot_info_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so
+[66.832s] -- Set runtime path of "/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info/dofbot_info_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so" to ""
+[66.833s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/libdofbot_info__rosidl_generator_py.so
+[66.833s] -- Set runtime path of "/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/libdofbot_info__rosidl_generator_py.so" to ""
+[66.834s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/srv/Kinemarics.idl
+[66.834s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/srv/Kinemarics.srv
+[66.834s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/srv/Kinemarics_Request.msg
+[66.835s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/srv/Kinemarics_Response.msg
+[66.835s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/ament_index/resource_index/package_run_dependencies/dofbot_info
+[66.836s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/ament_index/resource_index/parent_prefix_path/dofbot_info
+[66.836s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/environment/ament_prefix_path.sh
+[66.837s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/environment/ament_prefix_path.dsv
+[66.837s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/environment/path.sh
+[66.837s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/environment/path.dsv
+[66.838s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/local_setup.bash
+[66.838s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/local_setup.sh
+[66.838s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/local_setup.zsh
+[66.839s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/local_setup.dsv
+[66.839s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/package.dsv
+[66.839s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/ament_index/resource_index/packages/dofbot_info
+[66.840s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/cmake/export_dofbot_info__rosidl_generator_cExport.cmake
+[66.840s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/cmake/export_dofbot_info__rosidl_generator_cExport-noconfig.cmake
+[66.841s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/cmake/export_dofbot_info__rosidl_typesupport_fastrtps_cExport.cmake
+[66.841s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/cmake/export_dofbot_info__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[66.841s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/cmake/dofbot_info__rosidl_typesupport_introspection_cExport.cmake
+[66.842s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/cmake/dofbot_info__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[66.842s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/cmake/dofbot_info__rosidl_typesupport_cExport.cmake
+[66.843s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/cmake/dofbot_info__rosidl_typesupport_cExport-noconfig.cmake
+[66.843s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/cmake/export_dofbot_info__rosidl_generator_cppExport.cmake
+[66.843s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/cmake/export_dofbot_info__rosidl_typesupport_fastrtps_cppExport.cmake
+[66.844s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/cmake/export_dofbot_info__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[66.844s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/cmake/dofbot_info__rosidl_typesupport_introspection_cppExport.cmake
+[66.845s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/cmake/dofbot_info__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[66.845s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/cmake/dofbot_info__rosidl_typesupport_cppExport.cmake
+[66.845s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/cmake/dofbot_info__rosidl_typesupport_cppExport-noconfig.cmake
+[66.846s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/cmake/export_dofbot_info__rosidl_generator_pyExport.cmake
+[66.846s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/cmake/export_dofbot_info__rosidl_generator_pyExport-noconfig.cmake
+[66.847s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/cmake/rosidl_cmake-extras.cmake
+[66.847s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/cmake/ament_cmake_export_include_directories-extras.cmake
+[66.847s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/cmake/ament_cmake_export_libraries-extras.cmake
+[66.848s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/cmake/ament_cmake_export_targets-extras.cmake
+[66.848s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[66.849s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/cmake/ament_cmake_export_dependencies-extras.cmake
+[66.849s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[66.849s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/cmake/dofbot_infoConfig.cmake
+[66.850s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/cmake/dofbot_infoConfig-version.cmake
+[66.850s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/package.xml
+[66.858s] Invoked command in '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_info' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(ros-arm-env) /usr/bin/cmake --install /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_info

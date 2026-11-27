@@ -1,0 +1,10 @@
+[0.045s] Invoking command in '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_moveit': AMENT_PREFIX_PATH=/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info:/opt/ros/humble CONDA_PROMPT_MODIFIER=(ros-arm-env) LD_LIBRARY_PATH=/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_moveit -- -j3 -l3
+[0.170s] [ 50%] [32mBuilding CXX object CMakeFiles/dofbot_server.dir/src/dofbot_server.cpp.o[0m
+[4.241s] [01m[K/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_moveit/src/dofbot_server.cpp:8:10:[m[K [01;31m[Kfatal error: [m[Kdofbot_info/srv/kinematics.hpp: No such file or directory
+[4.241s]     8 | #include [01;31m[K"dofbot_info/srv/kinematics.hpp"[m[K
+[4.241s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[4.241s] compilation terminated.
+[4.267s] gmake[2]: *** [CMakeFiles/dofbot_server.dir/build.make:76: CMakeFiles/dofbot_server.dir/src/dofbot_server.cpp.o] Error 1
+[4.267s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/dofbot_server.dir/all] Error 2
+[4.267s] gmake: *** [Makefile:146: all] Error 2
+[4.273s] Invoked command in '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_moveit' returned '2': AMENT_PREFIX_PATH=/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info:/opt/ros/humble CONDA_PROMPT_MODIFIER=(ros-arm-env) LD_LIBRARY_PATH=/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_moveit -- -j3 -l3

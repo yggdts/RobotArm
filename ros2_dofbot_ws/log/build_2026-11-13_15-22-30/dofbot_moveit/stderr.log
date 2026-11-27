@@ -1,0 +1,18 @@
+[33mCMake Warning at CMakeLists.txt:27 (add_executable):
+  Cannot generate a safe runtime search path for target dofbot_server because
+  files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libpython3.10.so.1.0] in /usr/lib/aarch64-linux-gnu may be hidden by files in:
+      /root/miniconda3/envs/ros-arm-env/lib
+
+  Some of these libraries may not be found correctly.
+
+[0m
+[01m[K/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_moveit/src/dofbot_server.cpp:7:10:[m[K [01;31m[Kfatal error: [m[Kdofbot_kinematics.h: No such file or directory
+    7 | #include [01;31m[K"dofbot_kinematics.h"[m[K
+      |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+compilation terminated.
+gmake[2]: *** [CMakeFiles/dofbot_server.dir/build.make:76: CMakeFiles/dofbot_server.dir/src/dofbot_server.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/dofbot_server.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

@@ -1,0 +1,58 @@
+[0.045s] Invoking command in '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_moveit': AMENT_PREFIX_PATH=/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info:/opt/ros/humble CONDA_PROMPT_MODIFIER=(ros-arm-env) LD_LIBRARY_PATH=/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_moveit -- -j3 -l3
+[0.169s] [ 50%] [32mBuilding CXX object CMakeFiles/dofbot_server.dir/src/dofbot_server.cpp.o[0m
+[14.957s] [01m[K/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_moveit/src/dofbot_server.cpp:31:45:[m[K [01;31m[Kerror: [m[K‘[01m[KKinematics[m[K’ is not a member of ‘[01m[Kdofbot_info::srv[m[K’; did you mean ‘[01m[KKinemarics[m[K’?
+[14.957s]    31 |     const std::shared_ptr<dofbot_info::srv::[01;31m[KKinematics[m[K::Request> request,
+[14.957s]       |                                             [01;31m[K^~~~~~~~~~[m[K
+[14.958s]       |                                             [32m[KKinemarics[m[K
+[14.958s] [01m[K/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_moveit/src/dofbot_server.cpp:31:64:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[14.958s]    31 |     const std::shared_ptr<dofbot_info::srv::Kinematics::Request[01;31m[K>[m[K request,
+[14.958s]       |                                                                [01;31m[K^[m[K
+[14.959s] [01m[K/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_moveit/src/dofbot_server.cpp:31:45:[m[K [01;31m[Kerror: [m[K‘[01m[KKinematics[m[K’ is not a member of ‘[01m[Kdofbot_info::srv[m[K’; did you mean ‘[01m[KKinemarics[m[K’?
+[14.959s]    31 |     const std::shared_ptr<dofbot_info::srv::[01;31m[KKinematics[m[K::Request> request,
+[14.959s]       |                                             [01;31m[K^~~~~~~~~~[m[K
+[14.959s]       |                                             [32m[KKinemarics[m[K
+[14.960s] [01m[K/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_moveit/src/dofbot_server.cpp:31:64:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[14.960s]    31 |     const std::shared_ptr<dofbot_info::srv::Kinematics::Request[01;31m[K>[m[K request,
+[14.960s]       |                                                                [01;31m[K^[m[K
+[14.960s] [01m[K/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_moveit/src/dofbot_server.cpp:31:45:[m[K [01;31m[Kerror: [m[K‘[01m[KKinematics[m[K’ is not a member of ‘[01m[Kdofbot_info::srv[m[K’; did you mean ‘[01m[KKinemarics[m[K’?
+[14.961s]    31 |     const std::shared_ptr<dofbot_info::srv::[01;31m[KKinematics[m[K::Request> request,
+[14.961s]       |                                             [01;31m[K^~~~~~~~~~[m[K
+[14.961s]       |                                             [32m[KKinemarics[m[K
+[14.961s] [01m[K/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_moveit/src/dofbot_server.cpp:31:64:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[14.961s]    31 |     const std::shared_ptr<dofbot_info::srv::Kinematics::Request[01;31m[K>[m[K request,
+[14.962s]       |                                                                [01;31m[K^[m[K
+[14.962s] [01m[K/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_moveit/src/dofbot_server.cpp:31:11:[m[K [01;31m[Kerror: [m[Kinvalid template-id
+[14.962s]    31 |     const [01;31m[Kstd[m[K::shared_ptr<dofbot_info::srv::Kinematics::Request> request,
+[14.962s]       |           [01;31m[K^~~[m[K
+[14.963s] [01m[K/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_moveit/src/dofbot_server.cpp:31:45:[m[K [01;31m[Kerror: [m[K‘[01m[KKinematics[m[K’ is not a member of ‘[01m[Kdofbot_info::srv[m[K’; did you mean ‘[01m[KKinemarics[m[K’?
+[14.963s]    31 |     const std::shared_ptr<dofbot_info::srv::[01;31m[KKinematics[m[K::Request> request,
+[14.963s]       |                                             [01;31m[K^~~~~~~~~~[m[K
+[14.963s]       |                                             [32m[KKinemarics[m[K
+[14.964s] [01m[K/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_moveit/src/dofbot_server.cpp:31:5:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kconst[m[K’
+[14.964s]    31 |     [01;31m[Kconst[m[K std::shared_ptr<dofbot_info::srv::Kinematics::Request> request,
+[14.964s]       |     [01;31m[K^~~~~[m[K
+[14.964s] [01m[K/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_moveit/src/dofbot_server.cpp:32:39:[m[K [01;31m[Kerror: [m[K‘[01m[KKinematics[m[K’ is not a member of ‘[01m[Kdofbot_info::srv[m[K’; did you mean ‘[01m[KKinemarics[m[K’?
+[14.965s]    32 |     std::shared_ptr<dofbot_info::srv::[01;31m[KKinematics[m[K::Response> response)
+[14.965s]       |                                       [01;31m[K^~~~~~~~~~[m[K
+[14.965s]       |                                       [32m[KKinemarics[m[K
+[14.965s] [01m[K/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_moveit/src/dofbot_server.cpp:32:59:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[14.965s]    32 |     std::shared_ptr<dofbot_info::srv::Kinematics::Response[01;31m[K>[m[K response)
+[14.966s]       |                                                           [01;31m[K^[m[K
+[14.966s] [01m[K/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_moveit/src/dofbot_server.cpp:32:69:[m[K [01;31m[Kerror: [m[Kexpression list treated as compound expression in initializer [[01;31m[K-fpermissive[m[K]
+[14.966s]    32 |     std::shared_ptr<dofbot_info::srv::Kinematics::Response> response[01;31m[K)[m[K
+[14.966s]       |                                                                     [01;31m[K^[m[K
+[14.971s] [01m[K/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_moveit/src/dofbot_server.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[14.971s] [01m[K/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_moveit/src/dofbot_server.cpp:216:39:[m[K [01;31m[Kerror: [m[K‘[01m[KKinematics[m[K’ is not a member of ‘[01m[Kdofbot_info::srv[m[K’; did you mean ‘[01m[KKinemarics[m[K’?
+[14.971s]   216 |     rclcpp::Service<dofbot_info::srv::[01;31m[KKinematics[m[K>::SharedPtr trial_service_ =
+[14.971s]       |                                       [01;31m[K^~~~~~~~~~[m[K
+[14.972s]       |                                       [32m[KKinemarics[m[K
+[14.972s] [01m[K/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_moveit/src/dofbot_server.cpp:216:49:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[14.972s]   216 |     rclcpp::Service<dofbot_info::srv::Kinematics[01;31m[K>[m[K::SharedPtr trial_service_ =
+[14.972s]       |                                                 [01;31m[K^[m[K
+[14.973s] [01m[K/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_moveit/src/dofbot_server.cpp:216:62:[m[K [01;31m[Kerror: [m[Kexpected initializer before ‘[01m[Ktrial_service_[m[K’
+[14.973s]   216 |     rclcpp::Service<dofbot_info::srv::Kinematics>::SharedPtr [01;31m[Ktrial_service_[m[K =
+[14.973s]       |                                                              [01;31m[K^~~~~~~~~~~~~~[m[K
+[19.065s] gmake[2]: *** [CMakeFiles/dofbot_server.dir/build.make:76: CMakeFiles/dofbot_server.dir/src/dofbot_server.cpp.o] Error 1
+[19.065s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/dofbot_server.dir/all] Error 2
+[19.065s] gmake: *** [Makefile:146: all] Error 2
+[19.070s] Invoked command in '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_moveit' returned '2': AMENT_PREFIX_PATH=/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info:/opt/ros/humble CONDA_PROMPT_MODIFIER=(ros-arm-env) LD_LIBRARY_PATH=/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_moveit -- -j3 -l3

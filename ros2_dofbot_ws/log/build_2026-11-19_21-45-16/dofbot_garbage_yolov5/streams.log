@@ -1,0 +1,22 @@
+[2.384s] Invoking command in '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_garbage_yolov5': CONDA_PROMPT_MODIFIER=(ros-arm-env) PYTHONPATH=/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_garbage_yolov5/prefix_override:/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_garbage_yolov5/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py develop --editable --build-directory /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_garbage_yolov5/build --no-deps install_data
+[3.357s] running develop
+[3.358s] /usr/lib/python3/dist-packages/setuptools/command/easy_install.py:158: EasyInstallDeprecationWarning: easy_install command is deprecated. Use build and pip and other standards-based tools.
+[3.358s]   warnings.warn(
+[3.363s] /usr/lib/python3/dist-packages/setuptools/command/install.py:34: SetuptoolsDeprecationWarning: setup.py install is deprecated. Use build and pip and other standards-based tools.
+[3.363s]   warnings.warn(
+[3.590s] /usr/lib/python3/dist-packages/pkg_resources/__init__.py:116: PkgResourcesDeprecationWarning: 1.1build1 is an invalid version and will not be supported in a future release
+[3.590s]   warnings.warn(
+[4.005s] running egg_info
+[4.005s] writing dofbot_garbage_yolov5.egg-info/PKG-INFO
+[4.006s] writing dependency_links to dofbot_garbage_yolov5.egg-info/dependency_links.txt
+[4.006s] writing entry points to dofbot_garbage_yolov5.egg-info/entry_points.txt
+[4.007s] writing requirements to dofbot_garbage_yolov5.egg-info/requires.txt
+[4.007s] writing top-level names to dofbot_garbage_yolov5.egg-info/top_level.txt
+[4.014s] reading manifest file 'dofbot_garbage_yolov5.egg-info/SOURCES.txt'
+[4.017s] writing manifest file 'dofbot_garbage_yolov5.egg-info/SOURCES.txt'
+[4.021s] running build_ext
+[4.022s] Creating /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_garbage_yolov5/lib/python3.10/site-packages/dofbot-garbage-yolov5.egg-link (link to .)
+[4.025s] 
+[4.025s] Installed /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_garbage_yolov5
+[4.026s] running install_data
+[4.157s] Invoked command in '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_garbage_yolov5' returned '0': CONDA_PROMPT_MODIFIER=(ros-arm-env) PYTHONPATH=/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_garbage_yolov5/prefix_override:/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_garbage_yolov5/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py develop --editable --build-directory /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_garbage_yolov5/build --no-deps install_data

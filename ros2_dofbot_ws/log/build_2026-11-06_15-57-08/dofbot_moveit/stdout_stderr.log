@@ -1,0 +1,6 @@
+[31mCMake Error at CMakeLists.txt:86:
+  Parse error.  Expected a newline, got identifier with text
+  "cmake_minimum_required".
+
+[0m
+-- Configuring incomplete, errors occurred!

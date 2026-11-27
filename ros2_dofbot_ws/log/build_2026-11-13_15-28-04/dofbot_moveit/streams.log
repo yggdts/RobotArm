@@ -1,0 +1,41 @@
+[0.045s] Invoking command in '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_moveit': AMENT_PREFIX_PATH=/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info:/opt/ros/humble CONDA_PROMPT_MODIFIER=(ros-arm-env) LD_LIBRARY_PATH=/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_moveit -- -j3 -l3
+[0.147s] [35m[1mConsolidate compiler generated dependencies of target dofbot_server[0m
+[0.199s] [ 50%] [32mBuilding CXX object CMakeFiles/dofbot_server.dir/src/dofbot_server.cpp.o[0m
+[22.783s] [100%] [32m[1mLinking CXX executable dofbot_server[0m
+[26.402s] [100%] Built target dofbot_server
+[26.429s] Invoked command in '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_moveit' returned '0': AMENT_PREFIX_PATH=/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info:/opt/ros/humble CONDA_PROMPT_MODIFIER=(ros-arm-env) LD_LIBRARY_PATH=/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_moveit -- -j3 -l3
+[26.503s] Invoking command in '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_moveit': AMENT_PREFIX_PATH=/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info:/opt/ros/humble CONDA_PROMPT_MODIFIER=(ros-arm-env) LD_LIBRARY_PATH=/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_moveit
+[26.522s] -- Install configuration: ""
+[26.522s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/lib/dofbot_moveit/dofbot_server
+[26.525s] -- Set runtime path of "/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/lib/dofbot_moveit/dofbot_server" to ""
+[26.525s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/ament_index/resource_index/package_run_dependencies/dofbot_moveit
+[26.526s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/ament_index/resource_index/parent_prefix_path/dofbot_moveit
+[26.526s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/dofbot_moveit/environment/ament_prefix_path.sh
+[26.527s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/dofbot_moveit/environment/ament_prefix_path.dsv
+[26.527s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/dofbot_moveit/environment/path.sh
+[26.527s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/dofbot_moveit/environment/path.dsv
+[26.528s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/dofbot_moveit/local_setup.bash
+[26.528s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/dofbot_moveit/local_setup.sh
+[26.528s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/dofbot_moveit/local_setup.zsh
+[26.529s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/dofbot_moveit/local_setup.dsv
+[26.529s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/dofbot_moveit/package.dsv
+[26.530s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/ament_index/resource_index/packages/dofbot_moveit
+[26.530s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/dofbot_moveit/cmake/ament_cmake_export_include_directories-extras.cmake
+[26.530s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/dofbot_moveit/cmake/ament_cmake_export_dependencies-extras.cmake
+[26.531s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/dofbot_moveit/cmake/dofbot_moveitConfig.cmake
+[26.531s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/dofbot_moveit/cmake/dofbot_moveitConfig-version.cmake
+[26.531s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/dofbot_moveit/package.xml
+[26.532s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/dofbot_moveit/launch
+[26.532s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/dofbot_moveit/launch/dofbot_moveit.launch.py
+[26.532s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/dofbot_moveit/rviz
+[26.533s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/dofbot_moveit/rviz/urdf.rviz
+[26.533s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/dofbot_moveit/urdf
+[26.533s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/dofbot_moveit/urdf/dofbot.urdf
+[26.533s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/dofbot_moveit/meshes
+[26.534s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/dofbot_moveit/meshes/base_link.STL
+[26.859s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/dofbot_moveit/meshes/link5.STL
+[27.307s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/dofbot_moveit/meshes/link3.STL
+[28.155s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/dofbot_moveit/meshes/link1.STL
+[29.521s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/dofbot_moveit/meshes/link2.STL
+[30.431s] -- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit/share/dofbot_moveit/meshes/link4.STL
+[32.222s] Invoked command in '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_moveit' returned '0': AMENT_PREFIX_PATH=/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info:/opt/ros/humble CONDA_PROMPT_MODIFIER=(ros-arm-env) LD_LIBRARY_PATH=/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_moveit

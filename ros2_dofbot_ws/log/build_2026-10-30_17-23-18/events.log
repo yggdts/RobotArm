@@ -1,0 +1,909 @@
+[0.000000] (-) TimerEvent: {}
+[0.000815] (dofbot_info) JobQueued: {'identifier': 'dofbot_info', 'dependencies': OrderedDict()}
+[0.001557] (dofbot_info) JobStarted: {'identifier': 'dofbot_info'}
+[0.044136] (dofbot_info) JobProgress: {'identifier': 'dofbot_info', 'progress': 'cmake'}
+[0.044762] (dofbot_info) Command: {'cmd': ['/usr/bin/cmake', '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_info', '-DCMAKE_INSTALL_PREFIX=/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info'], 'cwd': '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_info', 'env': OrderedDict([('CONDA_PROMPT_MODIFIER', '(ros-arm-env)'), ('USER', 'root'), ('SSH_CLIENT', '192.168.137.101 54566 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/user/lib:/user/lib/aarch64-linux-gnu:/user/local/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/root'), ('CONDA_SHLVL', '1'), ('OLDPWD', '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/0/bus'), ('_CE_M', ''), ('COLCON_PREFIX_PATH', '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'root'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm'), ('XDG_SESSION_ID', '1'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/root/miniconda3/envs/ros-arm-env/bin:/root/miniconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/0'), ('DISPLAY', 'localhost:10.0'), ('LANG', 'C.UTF-8'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/root/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('CONDA_DEFAULT_ENV', 'ros-arm-env'), ('PWD', '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_info'), ('CONDA_EXE', '/root/miniconda3/bin/conda'), ('SSH_CONNECTION', '192.168.137.101 54566 192.168.137.100 22'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('CONDA_PREFIX', '/root/miniconda3/envs/ros-arm-env'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.099169] (-) TimerEvent: {}
+[0.199639] (-) TimerEvent: {}
+[0.300082] (-) TimerEvent: {}
+[0.400577] (-) TimerEvent: {}
+[0.501163] (-) TimerEvent: {}
+[0.601634] (-) TimerEvent: {}
+[0.702125] (-) TimerEvent: {}
+[0.802570] (-) TimerEvent: {}
+[0.902985] (-) TimerEvent: {}
+[1.003388] (-) TimerEvent: {}
+[1.103784] (-) TimerEvent: {}
+[1.204187] (-) TimerEvent: {}
+[1.304587] (-) TimerEvent: {}
+[1.404987] (-) TimerEvent: {}
+[1.505383] (-) TimerEvent: {}
+[1.605772] (-) TimerEvent: {}
+[1.706265] (-) TimerEvent: {}
+[1.806656] (-) TimerEvent: {}
+[1.907050] (-) TimerEvent: {}
+[2.007438] (-) TimerEvent: {}
+[2.107893] (-) TimerEvent: {}
+[2.208478] (-) TimerEvent: {}
+[2.309024] (-) TimerEvent: {}
+[2.409563] (-) TimerEvent: {}
+[2.510135] (-) TimerEvent: {}
+[2.610605] (-) TimerEvent: {}
+[2.711103] (-) TimerEvent: {}
+[2.811648] (-) TimerEvent: {}
+[2.912117] (-) TimerEvent: {}
+[3.012573] (-) TimerEvent: {}
+[3.112993] (-) TimerEvent: {}
+[3.213398] (-) TimerEvent: {}
+[3.313788] (-) TimerEvent: {}
+[3.414290] (-) TimerEvent: {}
+[3.514714] (-) TimerEvent: {}
+[3.615114] (-) TimerEvent: {}
+[3.715498] (-) TimerEvent: {}
+[3.815895] (-) TimerEvent: {}
+[3.916299] (-) TimerEvent: {}
+[4.016683] (-) TimerEvent: {}
+[4.117062] (-) TimerEvent: {}
+[4.217444] (-) TimerEvent: {}
+[4.317836] (-) TimerEvent: {}
+[4.418316] (-) TimerEvent: {}
+[4.518692] (-) TimerEvent: {}
+[4.619107] (-) TimerEvent: {}
+[4.719510] (-) TimerEvent: {}
+[4.819919] (-) TimerEvent: {}
+[4.920314] (-) TimerEvent: {}
+[5.020716] (-) TimerEvent: {}
+[5.121117] (-) TimerEvent: {}
+[5.221512] (-) TimerEvent: {}
+[5.321900] (-) TimerEvent: {}
+[5.422371] (-) TimerEvent: {}
+[5.522768] (-) TimerEvent: {}
+[5.623152] (-) TimerEvent: {}
+[5.723542] (-) TimerEvent: {}
+[5.823970] (-) TimerEvent: {}
+[5.924351] (-) TimerEvent: {}
+[6.024734] (-) TimerEvent: {}
+[6.125115] (-) TimerEvent: {}
+[6.225495] (-) TimerEvent: {}
+[6.325876] (-) TimerEvent: {}
+[6.426361] (-) TimerEvent: {}
+[6.526784] (-) TimerEvent: {}
+[6.627251] (-) TimerEvent: {}
+[6.727687] (-) TimerEvent: {}
+[6.828103] (-) TimerEvent: {}
+[6.928513] (-) TimerEvent: {}
+[7.028924] (-) TimerEvent: {}
+[7.129344] (-) TimerEvent: {}
+[7.229792] (-) TimerEvent: {}
+[7.330350] (-) TimerEvent: {}
+[7.430804] (-) TimerEvent: {}
+[7.531268] (-) TimerEvent: {}
+[7.631700] (-) TimerEvent: {}
+[7.732169] (-) TimerEvent: {}
+[7.832582] (-) TimerEvent: {}
+[7.932979] (-) TimerEvent: {}
+[8.033372] (-) TimerEvent: {}
+[8.133766] (-) TimerEvent: {}
+[8.234272] (-) TimerEvent: {}
+[8.334681] (-) TimerEvent: {}
+[8.435084] (-) TimerEvent: {}
+[8.535520] (-) TimerEvent: {}
+[8.635978] (-) TimerEvent: {}
+[8.736392] (-) TimerEvent: {}
+[8.836797] (-) TimerEvent: {}
+[8.937198] (-) TimerEvent: {}
+[9.037630] (-) TimerEvent: {}
+[9.138124] (-) TimerEvent: {}
+[9.238584] (-) TimerEvent: {}
+[9.339104] (-) TimerEvent: {}
+[9.439608] (-) TimerEvent: {}
+[9.540110] (-) TimerEvent: {}
+[9.640646] (-) TimerEvent: {}
+[9.741138] (-) TimerEvent: {}
+[9.841611] (-) TimerEvent: {}
+[9.942137] (-) TimerEvent: {}
+[10.042670] (-) TimerEvent: {}
+[10.124309] (dofbot_info) StdoutLine: {'line': b'-- The C compiler identification is GNU 12.1.0\n'}
+[10.142755] (-) TimerEvent: {}
+[10.243267] (-) TimerEvent: {}
+[10.343811] (-) TimerEvent: {}
+[10.444308] (-) TimerEvent: {}
+[10.544732] (-) TimerEvent: {}
+[10.645141] (-) TimerEvent: {}
+[10.745546] (-) TimerEvent: {}
+[10.845961] (-) TimerEvent: {}
+[10.946374] (-) TimerEvent: {}
+[11.046764] (-) TimerEvent: {}
+[11.147146] (-) TimerEvent: {}
+[11.247529] (-) TimerEvent: {}
+[11.347914] (-) TimerEvent: {}
+[11.448305] (-) TimerEvent: {}
+[11.548714] (-) TimerEvent: {}
+[11.649159] (-) TimerEvent: {}
+[11.749608] (-) TimerEvent: {}
+[11.850051] (-) TimerEvent: {}
+[11.950464] (-) TimerEvent: {}
+[12.050879] (-) TimerEvent: {}
+[12.151302] (-) TimerEvent: {}
+[12.251728] (-) TimerEvent: {}
+[12.352145] (-) TimerEvent: {}
+[12.452553] (-) TimerEvent: {}
+[12.552962] (-) TimerEvent: {}
+[12.653400] (-) TimerEvent: {}
+[12.753846] (-) TimerEvent: {}
+[12.854290] (-) TimerEvent: {}
+[12.954708] (-) TimerEvent: {}
+[13.055112] (-) TimerEvent: {}
+[13.155523] (-) TimerEvent: {}
+[13.255917] (-) TimerEvent: {}
+[13.356318] (-) TimerEvent: {}
+[13.456714] (-) TimerEvent: {}
+[13.557113] (-) TimerEvent: {}
+[13.657515] (-) TimerEvent: {}
+[13.757917] (-) TimerEvent: {}
+[13.858339] (-) TimerEvent: {}
+[13.958735] (-) TimerEvent: {}
+[14.059136] (-) TimerEvent: {}
+[14.159555] (-) TimerEvent: {}
+[14.259974] (-) TimerEvent: {}
+[14.360384] (-) TimerEvent: {}
+[14.460773] (-) TimerEvent: {}
+[14.561151] (-) TimerEvent: {}
+[14.661588] (-) TimerEvent: {}
+[14.761970] (-) TimerEvent: {}
+[14.862351] (-) TimerEvent: {}
+[14.962726] (-) TimerEvent: {}
+[15.063124] (-) TimerEvent: {}
+[15.163537] (-) TimerEvent: {}
+[15.263938] (-) TimerEvent: {}
+[15.364415] (-) TimerEvent: {}
+[15.464887] (-) TimerEvent: {}
+[15.565308] (-) TimerEvent: {}
+[15.665749] (-) TimerEvent: {}
+[15.766230] (-) TimerEvent: {}
+[15.866722] (-) TimerEvent: {}
+[15.967176] (-) TimerEvent: {}
+[16.067625] (-) TimerEvent: {}
+[16.168078] (-) TimerEvent: {}
+[16.268511] (-) TimerEvent: {}
+[16.368946] (-) TimerEvent: {}
+[16.469396] (-) TimerEvent: {}
+[16.569839] (-) TimerEvent: {}
+[16.670315] (-) TimerEvent: {}
+[16.770855] (-) TimerEvent: {}
+[16.805354] (dofbot_info) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 12.1.0\n'}
+[16.870966] (-) TimerEvent: {}
+[16.971507] (-) TimerEvent: {}
+[17.043038] (dofbot_info) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[17.071609] (-) TimerEvent: {}
+[17.172084] (-) TimerEvent: {}
+[17.272607] (-) TimerEvent: {}
+[17.373192] (-) TimerEvent: {}
+[17.473842] (-) TimerEvent: {}
+[17.546786] (dofbot_info) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[17.573928] (-) TimerEvent: {}
+[17.574691] (dofbot_info) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[17.581879] (dofbot_info) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[17.600861] (dofbot_info) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[17.661132] (dofbot_info) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[17.674039] (-) TimerEvent: {}
+[17.774583] (-) TimerEvent: {}
+[17.875284] (-) TimerEvent: {}
+[17.917067] (dofbot_info) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[17.946810] (dofbot_info) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[17.947739] (dofbot_info) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[17.949371] (dofbot_info) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[17.975349] (-) TimerEvent: {}
+[18.044034] (dofbot_info) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.4 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[18.075447] (-) TimerEvent: {}
+[18.175883] (-) TimerEvent: {}
+[18.276379] (-) TimerEvent: {}
+[18.376880] (-) TimerEvent: {}
+[18.477506] (-) TimerEvent: {}
+[18.578157] (-) TimerEvent: {}
+[18.678825] (-) TimerEvent: {}
+[18.779525] (-) TimerEvent: {}
+[18.880207] (-) TimerEvent: {}
+[18.980865] (-) TimerEvent: {}
+[19.002528] (dofbot_info) StdoutLine: {'line': b'-- Found Python3: /root/miniconda3/envs/ros-arm-env/bin/python3.10 (found version "3.10.11") found components: Interpreter \n'}
+[19.080957] (-) TimerEvent: {}
+[19.181499] (-) TimerEvent: {}
+[19.282129] (-) TimerEvent: {}
+[19.382763] (-) TimerEvent: {}
+[19.483375] (-) TimerEvent: {}
+[19.583995] (-) TimerEvent: {}
+[19.684658] (-) TimerEvent: {}
+[19.785127] (-) TimerEvent: {}
+[19.885603] (-) TimerEvent: {}
+[19.986124] (-) TimerEvent: {}
+[20.086573] (-) TimerEvent: {}
+[20.187017] (-) TimerEvent: {}
+[20.287515] (-) TimerEvent: {}
+[20.309017] (dofbot_info) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[20.364411] (dofbot_info) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[20.387608] (-) TimerEvent: {}
+[20.488076] (-) TimerEvent: {}
+[20.491647] (dofbot_info) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.4 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[20.588192] (-) TimerEvent: {}
+[20.688663] (-) TimerEvent: {}
+[20.789140] (-) TimerEvent: {}
+[20.889637] (-) TimerEvent: {}
+[20.990294] (-) TimerEvent: {}
+[21.090832] (-) TimerEvent: {}
+[21.191333] (-) TimerEvent: {}
+[21.291827] (-) TimerEvent: {}
+[21.354466] (dofbot_info) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[21.391924] (-) TimerEvent: {}
+[21.492389] (-) TimerEvent: {}
+[21.592877] (-) TimerEvent: {}
+[21.693373] (-) TimerEvent: {}
+[21.793875] (-) TimerEvent: {}
+[21.894494] (-) TimerEvent: {}
+[21.995041] (-) TimerEvent: {}
+[22.095562] (-) TimerEvent: {}
+[22.196047] (-) TimerEvent: {}
+[22.296645] (-) TimerEvent: {}
+[22.397284] (-) TimerEvent: {}
+[22.497925] (-) TimerEvent: {}
+[22.598635] (-) TimerEvent: {}
+[22.699202] (-) TimerEvent: {}
+[22.799821] (-) TimerEvent: {}
+[22.900488] (-) TimerEvent: {}
+[23.001139] (-) TimerEvent: {}
+[23.101731] (-) TimerEvent: {}
+[23.202427] (-) TimerEvent: {}
+[23.303032] (-) TimerEvent: {}
+[23.403595] (-) TimerEvent: {}
+[23.504226] (-) TimerEvent: {}
+[23.604870] (-) TimerEvent: {}
+[23.705507] (-) TimerEvent: {}
+[23.806336] (-) TimerEvent: {}
+[23.848164] (dofbot_info) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[23.906415] (-) TimerEvent: {}
+[24.006870] (-) TimerEvent: {}
+[24.107305] (-) TimerEvent: {}
+[24.207733] (-) TimerEvent: {}
+[24.308268] (-) TimerEvent: {}
+[24.408841] (-) TimerEvent: {}
+[24.509406] (-) TimerEvent: {}
+[24.610072] (-) TimerEvent: {}
+[24.753765] (-) TimerEvent: {}
+[24.854400] (-) TimerEvent: {}
+[24.871240] (dofbot_info) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[24.954556] (-) TimerEvent: {}
+[25.055206] (-) TimerEvent: {}
+[25.155883] (-) TimerEvent: {}
+[25.256515] (-) TimerEvent: {}
+[25.357161] (-) TimerEvent: {}
+[25.457809] (-) TimerEvent: {}
+[25.558554] (-) TimerEvent: {}
+[25.659211] (-) TimerEvent: {}
+[25.759841] (-) TimerEvent: {}
+[25.828191] (dofbot_info) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[25.859952] (-) TimerEvent: {}
+[25.936862] (dofbot_info) StdoutLine: {'line': b'-- Found PythonInterp: /root/miniconda3/envs/ros-arm-env/bin/python3 (found suitable version "3.10.11", minimum required is "3.6") \n'}
+[25.947542] (dofbot_info) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[25.960037] (-) TimerEvent: {}
+[26.060523] (-) TimerEvent: {}
+[26.077488] (dofbot_info) StdoutLine: {'line': b'-- Found PythonLibs: /root/miniconda3/envs/ros-arm-env/lib/libpython3.10.so (found suitable version "3.10.11", minimum required is "3.5") \n'}
+[26.078122] (dofbot_info) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /root/miniconda3/envs/ros-arm-env/bin/python3\n'}
+[26.078442] (dofbot_info) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /root/miniconda3/envs/ros-arm-env/include/python3.10\n'}
+[26.078709] (dofbot_info) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /root/miniconda3/envs/ros-arm-env/lib/libpython3.10.so\n'}
+[26.160651] (-) TimerEvent: {}
+[26.161921] (dofbot_info) StdoutLine: {'line': b'-- Found PythonExtra: .so  \n'}
+[26.260793] (-) TimerEvent: {}
+[26.361404] (-) TimerEvent: {}
+[26.462027] (-) TimerEvent: {}
+[26.562601] (-) TimerEvent: {}
+[26.663109] (-) TimerEvent: {}
+[26.763543] (-) TimerEvent: {}
+[26.863949] (-) TimerEvent: {}
+[26.964377] (-) TimerEvent: {}
+[27.064795] (-) TimerEvent: {}
+[27.165210] (-) TimerEvent: {}
+[27.265636] (-) TimerEvent: {}
+[27.366052] (-) TimerEvent: {}
+[27.466477] (-) TimerEvent: {}
+[27.566984] (-) TimerEvent: {}
+[27.667525] (-) TimerEvent: {}
+[27.768007] (-) TimerEvent: {}
+[27.868488] (-) TimerEvent: {}
+[27.969072] (-) TimerEvent: {}
+[28.069728] (-) TimerEvent: {}
+[28.170449] (-) TimerEvent: {}
+[28.271000] (-) TimerEvent: {}
+[28.371557] (-) TimerEvent: {}
+[28.472129] (-) TimerEvent: {}
+[28.572664] (-) TimerEvent: {}
+[28.673153] (-) TimerEvent: {}
+[28.773625] (-) TimerEvent: {}
+[28.874281] (-) TimerEvent: {}
+[28.974822] (-) TimerEvent: {}
+[29.075335] (-) TimerEvent: {}
+[29.175875] (-) TimerEvent: {}
+[29.276456] (-) TimerEvent: {}
+[29.376956] (-) TimerEvent: {}
+[29.477406] (-) TimerEvent: {}
+[29.577921] (-) TimerEvent: {}
+[29.678677] (-) TimerEvent: {}
+[29.807298] (-) TimerEvent: {}
+[29.907782] (-) TimerEvent: {}
+[30.008275] (-) TimerEvent: {}
+[30.108737] (-) TimerEvent: {}
+[30.209248] (-) TimerEvent: {}
+[30.309798] (-) TimerEvent: {}
+[30.405879] (dofbot_info) StdoutLine: {'line': b'-- Using numpy include directory: /root/miniconda3/envs/ros-arm-env/lib/python3.10/site-packages/numpy/core/include\n'}
+[30.409895] (-) TimerEvent: {}
+[30.476536] (dofbot_info) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.6 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[30.510027] (-) TimerEvent: {}
+[30.610542] (-) TimerEvent: {}
+[30.711026] (-) TimerEvent: {}
+[30.811517] (-) TimerEvent: {}
+[30.912004] (-) TimerEvent: {}
+[31.012520] (-) TimerEvent: {}
+[31.113027] (-) TimerEvent: {}
+[31.213524] (-) TimerEvent: {}
+[31.314022] (-) TimerEvent: {}
+[31.414496] (-) TimerEvent: {}
+[31.514990] (-) TimerEvent: {}
+[31.525460] (dofbot_info) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[31.567920] (dofbot_info) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[31.603298] (dofbot_info) StdoutLine: {'line': b'-- Configuring done\n'}
+[31.615077] (-) TimerEvent: {}
+[31.715554] (-) TimerEvent: {}
+[31.743532] (dofbot_info) StdoutLine: {'line': b'-- Generating done\n'}
+[31.751396] (dofbot_info) StdoutLine: {'line': b'-- Build files have been written to: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_info\n'}
+[31.771625] (dofbot_info) CommandEnded: {'returncode': 0}
+[31.773267] (dofbot_info) JobProgress: {'identifier': 'dofbot_info', 'progress': 'build'}
+[31.775690] (dofbot_info) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_info', '--', '-j3', '-l3'], 'cwd': '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_info', 'env': OrderedDict([('CONDA_PROMPT_MODIFIER', '(ros-arm-env)'), ('USER', 'root'), ('SSH_CLIENT', '192.168.137.101 54566 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/user/lib:/user/lib/aarch64-linux-gnu:/user/local/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/root'), ('CONDA_SHLVL', '1'), ('OLDPWD', '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/0/bus'), ('_CE_M', ''), ('COLCON_PREFIX_PATH', '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'root'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm'), ('XDG_SESSION_ID', '1'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/root/miniconda3/envs/ros-arm-env/bin:/root/miniconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/0'), ('DISPLAY', 'localhost:10.0'), ('LANG', 'C.UTF-8'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/root/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('CONDA_DEFAULT_ENV', 'ros-arm-env'), ('PWD', '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_info'), ('CONDA_EXE', '/root/miniconda3/bin/conda'), ('SSH_CONNECTION', '192.168.137.101 54566 192.168.137.100 22'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('CONDA_PREFIX', '/root/miniconda3/envs/ros-arm-env'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[31.815737] (-) TimerEvent: {}
+[31.899118] (dofbot_info) StdoutLine: {'line': b'[  3%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[31.915848] (-) TimerEvent: {}
+[32.016474] (-) TimerEvent: {}
+[32.117135] (-) TimerEvent: {}
+[32.217751] (-) TimerEvent: {}
+[32.318481] (-) TimerEvent: {}
+[32.419039] (-) TimerEvent: {}
+[32.519590] (-) TimerEvent: {}
+[32.620152] (-) TimerEvent: {}
+[32.720701] (-) TimerEvent: {}
+[32.821256] (-) TimerEvent: {}
+[32.921802] (-) TimerEvent: {}
+[33.022472] (-) TimerEvent: {}
+[33.123040] (-) TimerEvent: {}
+[33.223573] (-) TimerEvent: {}
+[33.324096] (-) TimerEvent: {}
+[33.424631] (-) TimerEvent: {}
+[33.525203] (-) TimerEvent: {}
+[33.625754] (-) TimerEvent: {}
+[33.726405] (-) TimerEvent: {}
+[33.826931] (-) TimerEvent: {}
+[33.927509] (-) TimerEvent: {}
+[34.028180] (-) TimerEvent: {}
+[34.032398] (dofbot_info) StdoutLine: {'line': b'[  3%] Built target dofbot_info__cpp\n'}
+[34.099225] (dofbot_info) StdoutLine: {'line': b'[  3%] Built target ament_cmake_python_copy_dofbot_info\n'}
+[34.123241] (dofbot_info) StdoutLine: {'line': b'[  6%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[34.128314] (-) TimerEvent: {}
+[34.228891] (-) TimerEvent: {}
+[34.329454] (-) TimerEvent: {}
+[34.429978] (-) TimerEvent: {}
+[34.530513] (-) TimerEvent: {}
+[34.630979] (-) TimerEvent: {}
+[34.731444] (-) TimerEvent: {}
+[34.831979] (-) TimerEvent: {}
+[34.932474] (-) TimerEvent: {}
+[35.032968] (-) TimerEvent: {}
+[35.133422] (-) TimerEvent: {}
+[35.233875] (-) TimerEvent: {}
+[35.334386] (-) TimerEvent: {}
+[35.434848] (-) TimerEvent: {}
+[35.535316] (-) TimerEvent: {}
+[35.635731] (-) TimerEvent: {}
+[35.736166] (-) TimerEvent: {}
+[35.801316] (dofbot_info) StdoutLine: {'line': b'[  9%] \x1b[32mBuilding CXX object CMakeFiles/dofbot_info__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/dofbot_info/srv/detail/dds_fastrtps/kinemarics__type_support.cpp.o\x1b[0m\n'}
+[35.836329] (-) TimerEvent: {}
+[35.936923] (-) TimerEvent: {}
+[36.037421] (-) TimerEvent: {}
+[36.137871] (-) TimerEvent: {}
+[36.238335] (-) TimerEvent: {}
+[36.338759] (-) TimerEvent: {}
+[36.439184] (-) TimerEvent: {}
+[36.539627] (-) TimerEvent: {}
+[36.640067] (-) TimerEvent: {}
+[36.740488] (-) TimerEvent: {}
+[36.840905] (-) TimerEvent: {}
+[36.941351] (-) TimerEvent: {}
+[37.041801] (-) TimerEvent: {}
+[37.142308] (-) TimerEvent: {}
+[37.242789] (-) TimerEvent: {}
+[37.343267] (-) TimerEvent: {}
+[37.443719] (-) TimerEvent: {}
+[37.544168] (-) TimerEvent: {}
+[37.644589] (-) TimerEvent: {}
+[37.745043] (-) TimerEvent: {}
+[37.845550] (-) TimerEvent: {}
+[37.945979] (-) TimerEvent: {}
+[38.046448] (-) TimerEvent: {}
+[38.146851] (-) TimerEvent: {}
+[38.247277] (-) TimerEvent: {}
+[38.347702] (-) TimerEvent: {}
+[38.448100] (-) TimerEvent: {}
+[38.548517] (-) TimerEvent: {}
+[38.648960] (-) TimerEvent: {}
+[38.749393] (-) TimerEvent: {}
+[38.849828] (-) TimerEvent: {}
+[38.950336] (-) TimerEvent: {}
+[39.050781] (-) TimerEvent: {}
+[39.151241] (-) TimerEvent: {}
+[39.251709] (-) TimerEvent: {}
+[39.352239] (-) TimerEvent: {}
+[39.452703] (-) TimerEvent: {}
+[39.553188] (-) TimerEvent: {}
+[39.653858] (-) TimerEvent: {}
+[39.754471] (-) TimerEvent: {}
+[39.855090] (-) TimerEvent: {}
+[39.955698] (-) TimerEvent: {}
+[40.056268] (-) TimerEvent: {}
+[40.156829] (-) TimerEvent: {}
+[40.257408] (-) TimerEvent: {}
+[40.358016] (-) TimerEvent: {}
+[40.458597] (-) TimerEvent: {}
+[40.559173] (-) TimerEvent: {}
+[40.659742] (-) TimerEvent: {}
+[40.760341] (-) TimerEvent: {}
+[40.860955] (-) TimerEvent: {}
+[40.961552] (-) TimerEvent: {}
+[41.062144] (-) TimerEvent: {}
+[41.162717] (-) TimerEvent: {}
+[41.263285] (-) TimerEvent: {}
+[41.363817] (-) TimerEvent: {}
+[41.464343] (-) TimerEvent: {}
+[41.503714] (dofbot_info) StdoutLine: {'line': b'[ 12%] \x1b[32m\x1b[1mLinking CXX shared library libdofbot_info__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[41.564520] (-) TimerEvent: {}
+[41.665150] (-) TimerEvent: {}
+[41.760146] (dofbot_info) StdoutLine: {'line': b'[ 12%] Built target dofbot_info__rosidl_typesupport_fastrtps_cpp\n'}
+[41.765261] (-) TimerEvent: {}
+[41.784398] (dofbot_info) StdoutLine: {'line': b'[ 16%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[41.865462] (-) TimerEvent: {}
+[41.966108] (-) TimerEvent: {}
+[42.066755] (-) TimerEvent: {}
+[42.167363] (-) TimerEvent: {}
+[42.267982] (-) TimerEvent: {}
+[42.368562] (-) TimerEvent: {}
+[42.469113] (-) TimerEvent: {}
+[42.569670] (-) TimerEvent: {}
+[42.670265] (-) TimerEvent: {}
+[42.770771] (-) TimerEvent: {}
+[42.871276] (-) TimerEvent: {}
+[42.971819] (-) TimerEvent: {}
+[43.072344] (-) TimerEvent: {}
+[43.172818] (-) TimerEvent: {}
+[43.273326] (-) TimerEvent: {}
+[43.346180] (dofbot_info) StdoutLine: {'line': b'[ 19%] \x1b[32mBuilding CXX object CMakeFiles/dofbot_info__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/dofbot_info/srv/detail/kinemarics__type_support.cpp.o\x1b[0m\n'}
+[43.373469] (-) TimerEvent: {}
+[43.474134] (-) TimerEvent: {}
+[43.574740] (-) TimerEvent: {}
+[43.675298] (-) TimerEvent: {}
+[43.775831] (-) TimerEvent: {}
+[43.876337] (-) TimerEvent: {}
+[43.976930] (-) TimerEvent: {}
+[44.077516] (-) TimerEvent: {}
+[44.178104] (-) TimerEvent: {}
+[44.278712] (-) TimerEvent: {}
+[44.379336] (-) TimerEvent: {}
+[44.479944] (-) TimerEvent: {}
+[44.580505] (-) TimerEvent: {}
+[44.681122] (-) TimerEvent: {}
+[44.781687] (-) TimerEvent: {}
+[44.882377] (-) TimerEvent: {}
+[44.982992] (-) TimerEvent: {}
+[45.070202] (dofbot_info) StdoutLine: {'line': b'[ 22%] \x1b[32m\x1b[1mLinking CXX shared library libdofbot_info__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[45.083162] (-) TimerEvent: {}
+[45.183836] (-) TimerEvent: {}
+[45.263405] (dofbot_info) StdoutLine: {'line': b'[ 22%] Built target dofbot_info__rosidl_typesupport_introspection_cpp\n'}
+[45.283977] (-) TimerEvent: {}
+[45.287546] (dofbot_info) StdoutLine: {'line': b'[ 25%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[45.384141] (-) TimerEvent: {}
+[45.484807] (-) TimerEvent: {}
+[45.585393] (-) TimerEvent: {}
+[45.686034] (-) TimerEvent: {}
+[45.786587] (-) TimerEvent: {}
+[45.887131] (-) TimerEvent: {}
+[45.987672] (-) TimerEvent: {}
+[46.088183] (-) TimerEvent: {}
+[46.188689] (-) TimerEvent: {}
+[46.289192] (-) TimerEvent: {}
+[46.389703] (-) TimerEvent: {}
+[46.490326] (-) TimerEvent: {}
+[46.590910] (-) TimerEvent: {}
+[46.691553] (-) TimerEvent: {}
+[46.696523] (dofbot_info) StdoutLine: {'line': b'[ 29%] \x1b[32mBuilding CXX object CMakeFiles/dofbot_info__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/dofbot_info/srv/kinemarics__type_support.cpp.o\x1b[0m\n'}
+[46.791723] (-) TimerEvent: {}
+[46.892389] (-) TimerEvent: {}
+[46.993001] (-) TimerEvent: {}
+[47.093586] (-) TimerEvent: {}
+[47.194398] (-) TimerEvent: {}
+[47.295057] (-) TimerEvent: {}
+[47.395711] (-) TimerEvent: {}
+[47.496360] (-) TimerEvent: {}
+[47.596995] (-) TimerEvent: {}
+[47.697622] (-) TimerEvent: {}
+[47.798392] (-) TimerEvent: {}
+[47.899033] (-) TimerEvent: {}
+[47.999686] (-) TimerEvent: {}
+[48.001492] (dofbot_info) StdoutLine: {'line': b'[ 32%] \x1b[32m\x1b[1mLinking CXX shared library libdofbot_info__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[48.099930] (-) TimerEvent: {}
+[48.105024] (dofbot_info) StdoutLine: {'line': b'[ 32%] Built target dofbot_info__rosidl_typesupport_cpp\n'}
+[48.200100] (-) TimerEvent: {}
+[48.300756] (-) TimerEvent: {}
+[48.401405] (-) TimerEvent: {}
+[48.502084] (-) TimerEvent: {}
+[48.602766] (-) TimerEvent: {}
+[48.703440] (-) TimerEvent: {}
+[48.804065] (-) TimerEvent: {}
+[48.904676] (-) TimerEvent: {}
+[49.005264] (-) TimerEvent: {}
+[49.105829] (-) TimerEvent: {}
+[49.206493] (-) TimerEvent: {}
+[49.307104] (-) TimerEvent: {}
+[49.407669] (-) TimerEvent: {}
+[49.508258] (-) TimerEvent: {}
+[49.608855] (-) TimerEvent: {}
+[49.709421] (-) TimerEvent: {}
+[49.810082] (-) TimerEvent: {}
+[49.910729] (-) TimerEvent: {}
+[49.985692] (dofbot_info) StdoutLine: {'line': b'running egg_info\n'}
+[49.988167] (dofbot_info) StdoutLine: {'line': b'creating dofbot_info.egg-info\n'}
+[49.988939] (dofbot_info) StdoutLine: {'line': b'writing dofbot_info.egg-info/PKG-INFO\n'}
+[49.989553] (dofbot_info) StdoutLine: {'line': b'writing dependency_links to dofbot_info.egg-info/dependency_links.txt\n'}
+[49.990283] (dofbot_info) StdoutLine: {'line': b'writing top-level names to dofbot_info.egg-info/top_level.txt\n'}
+[49.991139] (dofbot_info) StdoutLine: {'line': b"writing manifest file 'dofbot_info.egg-info/SOURCES.txt'\n"}
+[50.010811] (-) TimerEvent: {}
+[50.054847] (dofbot_info) StdoutLine: {'line': b"reading manifest file 'dofbot_info.egg-info/SOURCES.txt'\n"}
+[50.057048] (dofbot_info) StdoutLine: {'line': b"writing manifest file 'dofbot_info.egg-info/SOURCES.txt'\n"}
+[50.110966] (-) TimerEvent: {}
+[50.173469] (dofbot_info) StdoutLine: {'line': b'[ 32%] Built target ament_cmake_python_build_dofbot_info_egg\n'}
+[50.197324] (dofbot_info) StdoutLine: {'line': b'[ 35%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[50.211100] (-) TimerEvent: {}
+[50.311698] (-) TimerEvent: {}
+[50.412298] (-) TimerEvent: {}
+[50.512909] (-) TimerEvent: {}
+[50.613481] (-) TimerEvent: {}
+[50.714118] (-) TimerEvent: {}
+[50.814665] (-) TimerEvent: {}
+[50.915197] (-) TimerEvent: {}
+[51.015727] (-) TimerEvent: {}
+[51.116259] (-) TimerEvent: {}
+[51.216763] (-) TimerEvent: {}
+[51.317291] (-) TimerEvent: {}
+[51.417834] (-) TimerEvent: {}
+[51.518444] (-) TimerEvent: {}
+[51.618953] (-) TimerEvent: {}
+[51.719450] (-) TimerEvent: {}
+[51.819980] (-) TimerEvent: {}
+[51.920601] (-) TimerEvent: {}
+[52.013025] (dofbot_info) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding C object CMakeFiles/dofbot_info__rosidl_generator_c.dir/rosidl_generator_c/dofbot_info/srv/detail/kinemarics__functions.c.o\x1b[0m\n'}
+[52.020707] (-) TimerEvent: {}
+[52.121256] (-) TimerEvent: {}
+[52.221853] (-) TimerEvent: {}
+[52.322541] (-) TimerEvent: {}
+[52.423051] (-) TimerEvent: {}
+[52.523604] (-) TimerEvent: {}
+[52.573039] (dofbot_info) StdoutLine: {'line': b'[ 41%] \x1b[32m\x1b[1mLinking C shared library libdofbot_info__rosidl_generator_c.so\x1b[0m\n'}
+[52.623793] (-) TimerEvent: {}
+[52.666247] (dofbot_info) StdoutLine: {'line': b'[ 41%] Built target dofbot_info__rosidl_generator_c\n'}
+[52.690404] (dofbot_info) StdoutLine: {'line': b'[ 45%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[52.723919] (-) TimerEvent: {}
+[52.824561] (-) TimerEvent: {}
+[52.925219] (-) TimerEvent: {}
+[53.025814] (-) TimerEvent: {}
+[53.126485] (-) TimerEvent: {}
+[53.227030] (-) TimerEvent: {}
+[53.327581] (-) TimerEvent: {}
+[53.428115] (-) TimerEvent: {}
+[53.528639] (-) TimerEvent: {}
+[53.629118] (-) TimerEvent: {}
+[53.729601] (-) TimerEvent: {}
+[53.830138] (-) TimerEvent: {}
+[53.930706] (-) TimerEvent: {}
+[54.031220] (-) TimerEvent: {}
+[54.131700] (-) TimerEvent: {}
+[54.232200] (-) TimerEvent: {}
+[54.315613] (dofbot_info) StdoutLine: {'line': b'[ 48%] \x1b[32mBuilding CXX object CMakeFiles/dofbot_info__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/dofbot_info/srv/detail/kinemarics__type_support_c.cpp.o\x1b[0m\n'}
+[54.332327] (-) TimerEvent: {}
+[54.432959] (-) TimerEvent: {}
+[54.533613] (-) TimerEvent: {}
+[54.634368] (-) TimerEvent: {}
+[54.734988] (-) TimerEvent: {}
+[54.835611] (-) TimerEvent: {}
+[54.936300] (-) TimerEvent: {}
+[55.036923] (-) TimerEvent: {}
+[55.137526] (-) TimerEvent: {}
+[55.238189] (-) TimerEvent: {}
+[55.338815] (-) TimerEvent: {}
+[55.439435] (-) TimerEvent: {}
+[55.540069] (-) TimerEvent: {}
+[55.640708] (-) TimerEvent: {}
+[55.741356] (-) TimerEvent: {}
+[55.841964] (-) TimerEvent: {}
+[55.942685] (-) TimerEvent: {}
+[55.979076] (dofbot_info) StdoutLine: {'line': b'[ 51%] \x1b[32m\x1b[1mLinking CXX shared library libdofbot_info__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[56.042852] (-) TimerEvent: {}
+[56.143504] (-) TimerEvent: {}
+[56.206803] (dofbot_info) StdoutLine: {'line': b'[ 51%] Built target dofbot_info__rosidl_typesupport_fastrtps_c\n'}
+[56.231141] (dofbot_info) StdoutLine: {'line': b'[ 54%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[56.243609] (-) TimerEvent: {}
+[56.344145] (-) TimerEvent: {}
+[56.444697] (-) TimerEvent: {}
+[56.545232] (-) TimerEvent: {}
+[56.645700] (-) TimerEvent: {}
+[56.746189] (-) TimerEvent: {}
+[56.846676] (-) TimerEvent: {}
+[56.947129] (-) TimerEvent: {}
+[57.047589] (-) TimerEvent: {}
+[57.148082] (-) TimerEvent: {}
+[57.248535] (-) TimerEvent: {}
+[57.348959] (-) TimerEvent: {}
+[57.449419] (-) TimerEvent: {}
+[57.549942] (-) TimerEvent: {}
+[57.627159] (dofbot_info) StdoutLine: {'line': b'[ 58%] \x1b[32mBuilding CXX object CMakeFiles/dofbot_info__rosidl_typesupport_c.dir/rosidl_typesupport_c/dofbot_info/srv/kinemarics__type_support.cpp.o\x1b[0m\n'}
+[57.650172] (-) TimerEvent: {}
+[57.750819] (-) TimerEvent: {}
+[57.762129] (dofbot_info) StdoutLine: {'line': b'[ 61%] \x1b[32m\x1b[1mLinking CXX shared library libdofbot_info__rosidl_typesupport_c.so\x1b[0m\n'}
+[57.850987] (-) TimerEvent: {}
+[57.865873] (dofbot_info) StdoutLine: {'line': b'[ 61%] Built target dofbot_info__rosidl_typesupport_c\n'}
+[57.890187] (dofbot_info) StdoutLine: {'line': b'[ 64%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[57.951136] (-) TimerEvent: {}
+[58.051813] (-) TimerEvent: {}
+[58.152469] (-) TimerEvent: {}
+[58.253078] (-) TimerEvent: {}
+[58.353654] (-) TimerEvent: {}
+[58.454311] (-) TimerEvent: {}
+[58.554843] (-) TimerEvent: {}
+[58.655366] (-) TimerEvent: {}
+[58.755928] (-) TimerEvent: {}
+[58.856485] (-) TimerEvent: {}
+[58.956982] (-) TimerEvent: {}
+[59.057490] (-) TimerEvent: {}
+[59.158082] (-) TimerEvent: {}
+[59.258638] (-) TimerEvent: {}
+[59.359287] (-) TimerEvent: {}
+[59.433544] (dofbot_info) StdoutLine: {'line': b'[ 67%] \x1b[32mBuilding C object CMakeFiles/dofbot_info__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/dofbot_info/srv/detail/kinemarics__type_support.c.o\x1b[0m\n'}
+[59.459454] (-) TimerEvent: {}
+[59.560089] (-) TimerEvent: {}
+[59.635341] (dofbot_info) StdoutLine: {'line': b'[ 70%] \x1b[32m\x1b[1mLinking C shared library libdofbot_info__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[59.660257] (-) TimerEvent: {}
+[59.708708] (dofbot_info) StdoutLine: {'line': b'[ 70%] Built target dofbot_info__rosidl_typesupport_introspection_c\n'}
+[59.756281] (dofbot_info) StdoutLine: {'line': b'[ 70%] Built target dofbot_info\n'}
+[59.760356] (-) TimerEvent: {}
+[59.804176] (dofbot_info) StdoutLine: {'line': b'[ 74%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[59.860526] (-) TimerEvent: {}
+[59.961241] (-) TimerEvent: {}
+[60.061827] (-) TimerEvent: {}
+[60.162377] (-) TimerEvent: {}
+[60.262961] (-) TimerEvent: {}
+[60.363499] (-) TimerEvent: {}
+[60.464030] (-) TimerEvent: {}
+[60.564572] (-) TimerEvent: {}
+[60.665129] (-) TimerEvent: {}
+[60.765645] (-) TimerEvent: {}
+[60.866162] (-) TimerEvent: {}
+[60.966720] (-) TimerEvent: {}
+[61.067223] (-) TimerEvent: {}
+[61.167656] (-) TimerEvent: {}
+[61.268093] (-) TimerEvent: {}
+[61.368522] (-) TimerEvent: {}
+[61.468953] (-) TimerEvent: {}
+[61.569397] (-) TimerEvent: {}
+[61.669813] (-) TimerEvent: {}
+[61.770299] (-) TimerEvent: {}
+[61.870803] (-) TimerEvent: {}
+[61.971281] (-) TimerEvent: {}
+[62.071715] (-) TimerEvent: {}
+[62.172170] (-) TimerEvent: {}
+[62.272632] (-) TimerEvent: {}
+[62.373099] (-) TimerEvent: {}
+[62.473662] (-) TimerEvent: {}
+[62.492444] (dofbot_info) StdoutLine: {'line': b'[ 74%] Built target dofbot_info__py\n'}
+[62.541133] (dofbot_info) StdoutLine: {'line': b'[ 77%] \x1b[32mBuilding C object CMakeFiles/dofbot_info__rosidl_generator_py.dir/rosidl_generator_py/dofbot_info/srv/_kinemarics_s.c.o\x1b[0m\n'}
+[62.573831] (-) TimerEvent: {}
+[62.674570] (-) TimerEvent: {}
+[62.775099] (-) TimerEvent: {}
+[62.875647] (-) TimerEvent: {}
+[62.976153] (-) TimerEvent: {}
+[63.076667] (-) TimerEvent: {}
+[63.177225] (-) TimerEvent: {}
+[63.277744] (-) TimerEvent: {}
+[63.378350] (-) TimerEvent: {}
+[63.478796] (-) TimerEvent: {}
+[63.579329] (-) TimerEvent: {}
+[63.679903] (-) TimerEvent: {}
+[63.780404] (-) TimerEvent: {}
+[63.880877] (-) TimerEvent: {}
+[63.981436] (-) TimerEvent: {}
+[64.082430] (-) TimerEvent: {}
+[64.182954] (-) TimerEvent: {}
+[64.283426] (-) TimerEvent: {}
+[64.383938] (-) TimerEvent: {}
+[64.484542] (-) TimerEvent: {}
+[64.585136] (-) TimerEvent: {}
+[64.628627] (dofbot_info) StdoutLine: {'line': b'[ 80%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/dofbot_info/libdofbot_info__rosidl_generator_py.so\x1b[0m\n'}
+[64.685311] (-) TimerEvent: {}
+[64.785941] (-) TimerEvent: {}
+[64.855133] (dofbot_info) StdoutLine: {'line': b'[ 80%] Built target dofbot_info__rosidl_generator_py\n'}
+[64.886097] (-) TimerEvent: {}
+[64.937463] (dofbot_info) StdoutLine: {'line': b'[ 83%] \x1b[32mBuilding C object CMakeFiles/dofbot_info__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/dofbot_info/_dofbot_info_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[64.986274] (-) TimerEvent: {}
+[65.086911] (-) TimerEvent: {}
+[65.187501] (-) TimerEvent: {}
+[65.288139] (-) TimerEvent: {}
+[65.328742] (dofbot_info) StdoutLine: {'line': b'[ 87%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/dofbot_info/dofbot_info_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so\x1b[0m\n'}
+[65.388308] (-) TimerEvent: {}
+[65.417153] (dofbot_info) StdoutLine: {'line': b'[ 87%] Built target dofbot_info__rosidl_typesupport_fastrtps_c__pyext\n'}
+[65.465371] (dofbot_info) StdoutLine: {'line': b'[ 90%] \x1b[32mBuilding C object CMakeFiles/dofbot_info__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/dofbot_info/_dofbot_info_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[65.488468] (-) TimerEvent: {}
+[65.589093] (-) TimerEvent: {}
+[65.689702] (-) TimerEvent: {}
+[65.790427] (-) TimerEvent: {}
+[65.822164] (dofbot_info) StdoutLine: {'line': b'[ 93%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/dofbot_info/dofbot_info_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so\x1b[0m\n'}
+[65.890608] (-) TimerEvent: {}
+[65.906213] (dofbot_info) StdoutLine: {'line': b'[ 93%] Built target dofbot_info__rosidl_typesupport_c__pyext\n'}
+[65.954643] (dofbot_info) StdoutLine: {'line': b'[ 96%] \x1b[32mBuilding C object CMakeFiles/dofbot_info__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/dofbot_info/_dofbot_info_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[65.990754] (-) TimerEvent: {}
+[66.091392] (-) TimerEvent: {}
+[66.192021] (-) TimerEvent: {}
+[66.292653] (-) TimerEvent: {}
+[66.315982] (dofbot_info) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/dofbot_info/dofbot_info_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so\x1b[0m\n'}
+[66.392840] (-) TimerEvent: {}
+[66.401767] (dofbot_info) StdoutLine: {'line': b'[100%] Built target dofbot_info__rosidl_typesupport_introspection_c__pyext\n'}
+[66.430388] (dofbot_info) CommandEnded: {'returncode': 0}
+[66.492972] (-) TimerEvent: {}
+[66.541567] (dofbot_info) JobProgress: {'identifier': 'dofbot_info', 'progress': 'install'}
+[66.563293] (dofbot_info) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_info'], 'cwd': '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_info', 'env': OrderedDict([('CONDA_PROMPT_MODIFIER', '(ros-arm-env)'), ('USER', 'root'), ('SSH_CLIENT', '192.168.137.101 54566 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/user/lib:/user/lib/aarch64-linux-gnu:/user/local/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/root'), ('CONDA_SHLVL', '1'), ('OLDPWD', '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/0/bus'), ('_CE_M', ''), ('COLCON_PREFIX_PATH', '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'root'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm'), ('XDG_SESSION_ID', '1'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/root/miniconda3/envs/ros-arm-env/bin:/root/miniconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/0'), ('DISPLAY', 'localhost:10.0'), ('LANG', 'C.UTF-8'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/root/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('CONDA_DEFAULT_ENV', 'ros-arm-env'), ('PWD', '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_info'), ('CONDA_EXE', '/root/miniconda3/bin/conda'), ('SSH_CONNECTION', '192.168.137.101 54566 192.168.137.100 22'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('CONDA_PREFIX', '/root/miniconda3/envs/ros-arm-env'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[66.585188] (dofbot_info) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[66.585802] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/ament_index/resource_index/rosidl_interfaces/dofbot_info\n'}
+[66.586488] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info\n'}
+[66.586815] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/srv\n'}
+[66.587129] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/srv/detail\n'}
+[66.587469] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/srv/detail/kinemarics__struct.h\n'}
+[66.587730] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/srv/detail/kinemarics__functions.c\n'}
+[66.588108] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/srv/detail/kinemarics__functions.h\n'}
+[66.588436] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/srv/detail/kinemarics__type_support.h\n'}
+[66.588783] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/srv/kinemarics.h\n'}
+[66.589041] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/msg\n'}
+[66.589327] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/msg/rosidl_generator_c__visibility_control.h\n'}
+[66.589572] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/environment/library_path.sh\n'}
+[66.589856] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/environment/library_path.dsv\n'}
+[66.590315] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/libdofbot_info__rosidl_generator_c.so\n'}
+[66.590987] (dofbot_info) StdoutLine: {'line': b'-- Set runtime path of "/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/libdofbot_info__rosidl_generator_c.so" to ""\n'}
+[66.591320] (dofbot_info) StdoutLine: {'line': b'-- Up-to-date: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info\n'}
+[66.591646] (dofbot_info) StdoutLine: {'line': b'-- Up-to-date: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/srv\n'}
+[66.591967] (dofbot_info) StdoutLine: {'line': b'-- Up-to-date: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/srv/detail\n'}
+[66.592257] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/srv/detail/kinemarics__rosidl_typesupport_fastrtps_c.h\n'}
+[66.592515] (dofbot_info) StdoutLine: {'line': b'-- Up-to-date: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/msg\n'}
+[66.592756] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[66.592983] (-) TimerEvent: {}
+[66.593350] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/libdofbot_info__rosidl_typesupport_fastrtps_c.so\n'}
+[66.593649] (dofbot_info) StdoutLine: {'line': b'-- Set runtime path of "/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/libdofbot_info__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[66.594046] (dofbot_info) StdoutLine: {'line': b'-- Up-to-date: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info\n'}
+[66.594321] (dofbot_info) StdoutLine: {'line': b'-- Up-to-date: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/srv\n'}
+[66.594618] (dofbot_info) StdoutLine: {'line': b'-- Up-to-date: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/srv/detail\n'}
+[66.594913] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/srv/detail/kinemarics__type_support.c\n'}
+[66.595202] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/srv/detail/kinemarics__rosidl_typesupport_introspection_c.h\n'}
+[66.595491] (dofbot_info) StdoutLine: {'line': b'-- Up-to-date: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/msg\n'}
+[66.595758] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[66.596000] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/libdofbot_info__rosidl_typesupport_introspection_c.so\n'}
+[66.596291] (dofbot_info) StdoutLine: {'line': b'-- Set runtime path of "/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/libdofbot_info__rosidl_typesupport_introspection_c.so" to ""\n'}
+[66.596567] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/libdofbot_info__rosidl_typesupport_c.so\n'}
+[66.597098] (dofbot_info) StdoutLine: {'line': b'-- Set runtime path of "/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/libdofbot_info__rosidl_typesupport_c.so" to ""\n'}
+[66.597379] (dofbot_info) StdoutLine: {'line': b'-- Up-to-date: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info\n'}
+[66.597724] (dofbot_info) StdoutLine: {'line': b'-- Up-to-date: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/srv\n'}
+[66.598034] (dofbot_info) StdoutLine: {'line': b'-- Up-to-date: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/srv/detail\n'}
+[66.598372] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/srv/detail/kinemarics__builder.hpp\n'}
+[66.598676] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/srv/detail/kinemarics__traits.hpp\n'}
+[66.598957] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/srv/detail/kinemarics__struct.hpp\n'}
+[66.599299] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/srv/kinemarics.hpp\n'}
+[66.599594] (dofbot_info) StdoutLine: {'line': b'-- Up-to-date: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info\n'}
+[66.599908] (dofbot_info) StdoutLine: {'line': b'-- Up-to-date: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/srv\n'}
+[66.600147] (dofbot_info) StdoutLine: {'line': b'-- Up-to-date: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/srv/detail\n'}
+[66.600427] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/srv/detail/dds_fastrtps\n'}
+[66.600664] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/srv/detail/kinemarics__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[66.600897] (dofbot_info) StdoutLine: {'line': b'-- Up-to-date: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/msg\n'}
+[66.601190] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[66.601552] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/libdofbot_info__rosidl_typesupport_fastrtps_cpp.so\n'}
+[66.601798] (dofbot_info) StdoutLine: {'line': b'-- Set runtime path of "/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/libdofbot_info__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[66.602103] (dofbot_info) StdoutLine: {'line': b'-- Up-to-date: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info\n'}
+[66.602423] (dofbot_info) StdoutLine: {'line': b'-- Up-to-date: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/srv\n'}
+[66.602670] (dofbot_info) StdoutLine: {'line': b'-- Up-to-date: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/srv/detail\n'}
+[66.602906] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/srv/detail/kinemarics__type_support.cpp\n'}
+[66.603177] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/include/dofbot_info/dofbot_info/srv/detail/kinemarics__rosidl_typesupport_introspection_cpp.hpp\n'}
+[66.603450] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/libdofbot_info__rosidl_typesupport_introspection_cpp.so\n'}
+[66.603681] (dofbot_info) StdoutLine: {'line': b'-- Set runtime path of "/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/libdofbot_info__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[66.603916] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/libdofbot_info__rosidl_typesupport_cpp.so\n'}
+[66.604190] (dofbot_info) StdoutLine: {'line': b'-- Set runtime path of "/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/libdofbot_info__rosidl_typesupport_cpp.so" to ""\n'}
+[66.604468] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/environment/pythonpath.sh\n'}
+[66.604734] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/environment/pythonpath.dsv\n'}
+[66.604995] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info-0.0.0-py3.10.egg-info\n'}
+[66.605295] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info-0.0.0-py3.10.egg-info/top_level.txt\n'}
+[66.605573] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info-0.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[66.605849] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info-0.0.0-py3.10.egg-info/PKG-INFO\n'}
+[66.606257] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info-0.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[66.606557] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info\n'}
+[66.606840] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info/libdofbot_info__rosidl_generator_py.so\n'}
+[66.607135] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info/dofbot_info_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so\n'}
+[66.607431] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info/__init__.py\n'}
+[66.607743] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info/srv\n'}
+[66.608029] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info/srv/__init__.py\n'}
+[66.608304] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info/srv/_kinemarics.py\n'}
+[66.608615] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info/srv/_kinemarics_s.c\n'}
+[66.608905] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info/_dofbot_info_s.ep.rosidl_typesupport_c.c\n'}
+[66.609200] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info/_dofbot_info_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[66.609489] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info/dofbot_info_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so\n'}
+[66.609773] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info/_dofbot_info_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[66.610071] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info/dofbot_info_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so\n'}
+[66.693146] (-) TimerEvent: {}
+[66.793764] (-) TimerEvent: {}
+[66.807205] (dofbot_info) StdoutLine: {'line': b"Listing '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info'...\n"}
+[66.807731] (dofbot_info) StdoutLine: {'line': b"Compiling '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info/__init__.py'...\n"}
+[66.808031] (dofbot_info) StdoutLine: {'line': b"Listing '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info/srv'...\n"}
+[66.808294] (dofbot_info) StdoutLine: {'line': b"Compiling '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info/srv/__init__.py'...\n"}
+[66.808546] (dofbot_info) StdoutLine: {'line': b"Compiling '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info/srv/_kinemarics.py'...\n"}
+[66.830442] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info/dofbot_info_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so\n'}
+[66.831261] (dofbot_info) StdoutLine: {'line': b'-- Set runtime path of "/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info/dofbot_info_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so" to ""\n'}
+[66.831799] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info/dofbot_info_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so\n'}
+[66.832627] (dofbot_info) StdoutLine: {'line': b'-- Set runtime path of "/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info/dofbot_info_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so" to ""\n'}
+[66.833169] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info/dofbot_info_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so\n'}
+[66.833960] (dofbot_info) StdoutLine: {'line': b'-- Set runtime path of "/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages/dofbot_info/dofbot_info_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so" to ""\n'}
+[66.834338] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/libdofbot_info__rosidl_generator_py.so\n'}
+[66.835065] (dofbot_info) StdoutLine: {'line': b'-- Set runtime path of "/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/libdofbot_info__rosidl_generator_py.so" to ""\n'}
+[66.835388] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/srv/Kinemarics.idl\n'}
+[66.835737] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/srv/Kinemarics.srv\n'}
+[66.836087] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/srv/Kinemarics_Request.msg\n'}
+[66.836438] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/srv/Kinemarics_Response.msg\n'}
+[66.836904] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/ament_index/resource_index/package_run_dependencies/dofbot_info\n'}
+[66.837382] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/ament_index/resource_index/parent_prefix_path/dofbot_info\n'}
+[66.837745] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/environment/ament_prefix_path.sh\n'}
+[66.838428] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/environment/ament_prefix_path.dsv\n'}
+[66.838769] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/environment/path.sh\n'}
+[66.839065] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/environment/path.dsv\n'}
+[66.839350] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/local_setup.bash\n'}
+[66.839657] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/local_setup.sh\n'}
+[66.840020] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/local_setup.zsh\n'}
+[66.840362] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/local_setup.dsv\n'}
+[66.840694] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/package.dsv\n'}
+[66.841138] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/ament_index/resource_index/packages/dofbot_info\n'}
+[66.841624] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/cmake/export_dofbot_info__rosidl_generator_cExport.cmake\n'}
+[66.842034] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/cmake/export_dofbot_info__rosidl_generator_cExport-noconfig.cmake\n'}
+[66.842474] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/cmake/export_dofbot_info__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[66.842848] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/cmake/export_dofbot_info__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[66.843255] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/cmake/dofbot_info__rosidl_typesupport_introspection_cExport.cmake\n'}
+[66.843637] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/cmake/dofbot_info__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[66.844069] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/cmake/dofbot_info__rosidl_typesupport_cExport.cmake\n'}
+[66.844442] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/cmake/dofbot_info__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[66.844839] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/cmake/export_dofbot_info__rosidl_generator_cppExport.cmake\n'}
+[66.845239] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/cmake/export_dofbot_info__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[66.845630] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/cmake/export_dofbot_info__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[66.846138] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/cmake/dofbot_info__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[66.846476] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/cmake/dofbot_info__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[66.846873] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/cmake/dofbot_info__rosidl_typesupport_cppExport.cmake\n'}
+[66.847252] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/cmake/dofbot_info__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[66.847661] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/cmake/export_dofbot_info__rosidl_generator_pyExport.cmake\n'}
+[66.848058] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/cmake/export_dofbot_info__rosidl_generator_pyExport-noconfig.cmake\n'}
+[66.848411] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/cmake/rosidl_cmake-extras.cmake\n'}
+[66.848771] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[66.849145] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[66.849590] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[66.849966] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[66.850353] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[66.850679] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[66.850986] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/cmake/dofbot_infoConfig.cmake\n'}
+[66.851296] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/cmake/dofbot_infoConfig-version.cmake\n'}
+[66.851633] (dofbot_info) StdoutLine: {'line': b'-- Installing: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/package.xml\n'}
+[66.857568] (dofbot_info) CommandEnded: {'returncode': 0}
+[66.893851] (-) TimerEvent: {}
+[66.994350] (-) TimerEvent: {}
+[67.095089] (-) TimerEvent: {}
+[67.195835] (-) TimerEvent: {}
+[67.296330] (-) TimerEvent: {}
+[67.375168] (dofbot_info) JobEnded: {'identifier': 'dofbot_info', 'rc': 0}
+[67.377032] (-) EventReactorShutdown: {}

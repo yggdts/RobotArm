@@ -1,0 +1,17 @@
+package.xml
+setup.cfg
+setup.py
+dofbot_garbage_yolov5/__init__.py
+dofbot_garbage_yolov5/det_utils.py
+dofbot_garbage_yolov5/garbage_grap.py
+dofbot_garbage_yolov5/garbage_identify.py
+dofbot_garbage_yolov5/main.py
+dofbot_garbage_yolov5/npu_utils.py
+dofbot_garbage_yolov5.egg-info/PKG-INFO
+dofbot_garbage_yolov5.egg-info/SOURCES.txt
+dofbot_garbage_yolov5.egg-info/dependency_links.txt
+dofbot_garbage_yolov5.egg-info/entry_points.txt
+dofbot_garbage_yolov5.egg-info/requires.txt
+dofbot_garbage_yolov5.egg-info/top_level.txt
+dofbot_garbage_yolov5.egg-info/zip-safe
+resource/dofbot_garbage_yolov5

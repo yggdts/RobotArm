@@ -1,0 +1,162 @@
+[0.000000] (-) TimerEvent: {}
+[0.000837] (-) JobUnselected: {'identifier': 'dofbot_info'}
+[0.001656] (dofbot_moveit) JobQueued: {'identifier': 'dofbot_moveit', 'dependencies': OrderedDict([('dofbot_info', '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info')])}
+[0.002169] (dofbot_moveit) JobStarted: {'identifier': 'dofbot_moveit'}
+[0.040774] (dofbot_moveit) JobProgress: {'identifier': 'dofbot_moveit', 'progress': 'cmake'}
+[0.042782] (dofbot_moveit) Command: {'cmd': ['/usr/bin/cmake', '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_moveit', '-DCMAKE_INSTALL_PREFIX=/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_moveit'], 'cwd': '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_moveit', 'env': OrderedDict([('CONDA_PROMPT_MODIFIER', '(ros-arm-env)'), ('USER', 'root'), ('SSH_CLIENT', '192.168.137.101 59563 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/root'), ('CONDA_SHLVL', '1'), ('OLDPWD', '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/0/bus'), ('_CE_M', ''), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'root'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm'), ('XDG_SESSION_ID', '1'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/root/miniconda3/envs/ros-arm-env/bin:/root/miniconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/0'), ('DISPLAY', 'localhost:10.0'), ('LANG', 'C.UTF-8'), ('AMENT_PREFIX_PATH', '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/root/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('CONDA_DEFAULT_ENV', 'ros-arm-env'), ('PWD', '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/build/dofbot_moveit'), ('CONDA_EXE', '/root/miniconda3/bin/conda'), ('SSH_CONNECTION', '192.168.137.101 59563 192.168.137.100 22'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('CONDA_PREFIX', '/root/miniconda3/envs/ros-arm-env'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info:/opt/ros/humble')]), 'shell': False}
+[0.099182] (-) TimerEvent: {}
+[0.161019] (dofbot_moveit) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.4 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.199300] (-) TimerEvent: {}
+[0.299882] (-) TimerEvent: {}
+[0.400502] (-) TimerEvent: {}
+[0.501164] (-) TimerEvent: {}
+[0.601819] (-) TimerEvent: {}
+[0.702440] (-) TimerEvent: {}
+[0.803044] (-) TimerEvent: {}
+[0.903637] (-) TimerEvent: {}
+[1.004214] (-) TimerEvent: {}
+[1.104781] (-) TimerEvent: {}
+[1.205272] (-) TimerEvent: {}
+[1.305728] (-) TimerEvent: {}
+[1.406146] (-) TimerEvent: {}
+[1.506568] (-) TimerEvent: {}
+[1.607031] (-) TimerEvent: {}
+[1.707481] (-) TimerEvent: {}
+[1.807958] (-) TimerEvent: {}
+[1.908524] (-) TimerEvent: {}
+[2.009123] (-) TimerEvent: {}
+[2.109732] (-) TimerEvent: {}
+[2.210325] (-) TimerEvent: {}
+[2.310867] (-) TimerEvent: {}
+[2.411364] (-) TimerEvent: {}
+[2.511912] (-) TimerEvent: {}
+[2.612499] (-) TimerEvent: {}
+[2.712971] (-) TimerEvent: {}
+[2.813409] (-) TimerEvent: {}
+[2.913829] (-) TimerEvent: {}
+[3.014243] (-) TimerEvent: {}
+[3.114640] (-) TimerEvent: {}
+[3.202253] (dofbot_moveit) StdoutLine: {'line': b'-- Found rclcpp: 16.0.4 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[3.214735] (-) TimerEvent: {}
+[3.315138] (-) TimerEvent: {}
+[3.415571] (-) TimerEvent: {}
+[3.516006] (-) TimerEvent: {}
+[3.616513] (-) TimerEvent: {}
+[3.717060] (-) TimerEvent: {}
+[3.817602] (-) TimerEvent: {}
+[3.918101] (-) TimerEvent: {}
+[4.018601] (-) TimerEvent: {}
+[4.119055] (-) TimerEvent: {}
+[4.184711] (dofbot_moveit) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.4 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[4.219154] (-) TimerEvent: {}
+[4.270259] (dofbot_moveit) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.4 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[4.319256] (-) TimerEvent: {}
+[4.419676] (-) TimerEvent: {}
+[4.520095] (-) TimerEvent: {}
+[4.535422] (dofbot_moveit) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.4 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[4.620210] (-) TimerEvent: {}
+[4.720670] (-) TimerEvent: {}
+[4.782092] (dofbot_moveit) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[4.820768] (-) TimerEvent: {}
+[4.921301] (-) TimerEvent: {}
+[5.021754] (-) TimerEvent: {}
+[5.072010] (dofbot_moveit) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[5.121859] (-) TimerEvent: {}
+[5.222304] (-) TimerEvent: {}
+[5.322744] (-) TimerEvent: {}
+[5.423193] (-) TimerEvent: {}
+[5.523654] (-) TimerEvent: {}
+[5.624105] (-) TimerEvent: {}
+[5.724562] (-) TimerEvent: {}
+[5.825082] (-) TimerEvent: {}
+[5.925550] (-) TimerEvent: {}
+[6.026026] (-) TimerEvent: {}
+[6.123640] (dofbot_moveit) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.1 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[6.126115] (-) TimerEvent: {}
+[6.177918] (dofbot_moveit) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.2 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[6.226223] (-) TimerEvent: {}
+[6.326658] (-) TimerEvent: {}
+[6.427101] (-) TimerEvent: {}
+[6.527556] (-) TimerEvent: {}
+[6.628057] (-) TimerEvent: {}
+[6.728578] (-) TimerEvent: {}
+[6.829237] (-) TimerEvent: {}
+[6.929783] (-) TimerEvent: {}
+[7.030347] (-) TimerEvent: {}
+[7.130885] (-) TimerEvent: {}
+[7.231505] (-) TimerEvent: {}
+[7.274357] (dofbot_moveit) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[7.331604] (-) TimerEvent: {}
+[7.432097] (-) TimerEvent: {}
+[7.532579] (-) TimerEvent: {}
+[7.633207] (-) TimerEvent: {}
+[7.733728] (-) TimerEvent: {}
+[7.834220] (-) TimerEvent: {}
+[7.934709] (-) TimerEvent: {}
+[8.035191] (-) TimerEvent: {}
+[8.135651] (-) TimerEvent: {}
+[8.236126] (-) TimerEvent: {}
+[8.336597] (-) TimerEvent: {}
+[8.437228] (-) TimerEvent: {}
+[8.537700] (-) TimerEvent: {}
+[8.638157] (-) TimerEvent: {}
+[8.738663] (-) TimerEvent: {}
+[8.839183] (-) TimerEvent: {}
+[8.939735] (-) TimerEvent: {}
+[9.007209] (dofbot_moveit) StdoutLine: {'line': b'-- Found kdl_parser: 2.6.4 (/opt/ros/humble/share/kdl_parser/cmake)\n'}
+[9.039823] (-) TimerEvent: {}
+[9.140276] (-) TimerEvent: {}
+[9.191826] (dofbot_moveit) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)\n'}
+[9.240381] (-) TimerEvent: {}
+[9.287310] (dofbot_moveit) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[9.340489] (-) TimerEvent: {}
+[9.357418] (dofbot_moveit) StdoutLine: {'line': b'-- Found dofbot_info: 0.0.0 (/home/HwHiAiUser/RobotArm/ros2_dofbot_ws/install/dofbot_info/share/dofbot_info/cmake)\n'}
+[9.440623] (-) TimerEvent: {}
+[9.478981] (dofbot_moveit) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.6 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[9.540773] (-) TimerEvent: {}
+[9.641492] (-) TimerEvent: {}
+[9.742095] (-) TimerEvent: {}
+[9.842670] (-) TimerEvent: {}
+[9.943219] (-) TimerEvent: {}
+[10.043798] (-) TimerEvent: {}
+[10.144462] (-) TimerEvent: {}
+[10.245278] (-) TimerEvent: {}
+[10.345936] (-) TimerEvent: {}
+[10.446550] (-) TimerEvent: {}
+[10.547152] (-) TimerEvent: {}
+[10.647781] (-) TimerEvent: {}
+[10.748330] (-) TimerEvent: {}
+[10.848790] (-) TimerEvent: {}
+[10.949254] (-) TimerEvent: {}
+[11.049721] (-) TimerEvent: {}
+[11.150220] (-) TimerEvent: {}
+[11.179301] (dofbot_moveit) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[11.179930] (dofbot_moveit) StdoutLine: {'line': b'-- Configured cppcheck include dirs: /home/HwHiAiUser/RobotArm/ros2_dofbot_ws/src/dofbot_moveit/include/dofbot_moveit\n'}
+[11.180291] (dofbot_moveit) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[11.198304] (dofbot_moveit) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[11.211118] (dofbot_moveit) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[11.231517] (dofbot_moveit) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[11.250304] (-) TimerEvent: {}
+[11.253921] (dofbot_moveit) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[11.254253] (dofbot_moveit) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[11.260737] (dofbot_moveit) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[11.306044] (dofbot_moveit) StdoutLine: {'line': b'-- Configuring done\n'}
+[11.350405] (-) TimerEvent: {}
+[11.370999] (dofbot_moveit) StderrLine: {'line': b'\x1b[31mCMake Error at CMakeLists.txt:28 (add_executable):\n'}
+[11.371424] (dofbot_moveit) StderrLine: {'line': b'  Cannot find source file:\n'}
+[11.371695] (dofbot_moveit) StderrLine: {'line': b'\n'}
+[11.371939] (dofbot_moveit) StderrLine: {'line': b'    src/dofbot_server.cpp\n'}
+[11.372173] (dofbot_moveit) StderrLine: {'line': b'\n'}
+[11.372398] (dofbot_moveit) StderrLine: {'line': b'  Tried extensions .c .C .c++ .cc .cpp .cxx .cu .mpp .m .M .mm .ixx .cppm .h\n'}
+[11.372626] (dofbot_moveit) StderrLine: {'line': b'  .hh .h++ .hm .hpp .hxx .in .txx .f .F .for .f77 .f90 .f95 .f03 .hip .ispc\n'}
+[11.372852] (dofbot_moveit) StderrLine: {'line': b'\n'}
+[11.373125] (dofbot_moveit) StderrLine: {'line': b'\x1b[0m\n'}
+[11.392010] (dofbot_moveit) StderrLine: {'line': b'\x1b[31mCMake Error at CMakeLists.txt:28 (add_executable):\n'}
+[11.392309] (dofbot_moveit) StderrLine: {'line': b'  No SOURCES given to target: dofbot_server\n'}
+[11.392557] (dofbot_moveit) StderrLine: {'line': b'\n'}
+[11.392791] (dofbot_moveit) StderrLine: {'line': b'\x1b[0m\n'}
+[11.393073] (dofbot_moveit) StderrLine: {'line': b'\x1b[0mCMake Generate step failed.  Build files cannot be regenerated correctly.\x1b[0m\n'}
+[11.415656] (dofbot_moveit) CommandEnded: {'returncode': 1}
+[11.452478] (-) TimerEvent: {}
+[11.486936] (dofbot_moveit) JobEnded: {'identifier': 'dofbot_moveit', 'rc': 1}
+[11.498104] (-) EventReactorShutdown: {}

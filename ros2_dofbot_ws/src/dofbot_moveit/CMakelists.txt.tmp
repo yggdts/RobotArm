@@ -1,0 +1,85 @@
+
+cmake_minimum_required(VERSION 3.8)
+project(dofbot_moveit)
+
+if(CMAKE_COMPILER_IS_GNUCXX OR CMAKE_CXX_COMPILER_ID MATCHES "Clang")
+  add_compile_options(-Wall -Wextra -Wpedantic)
+endif()
+
+# 查找依赖包
+find_package(ament_cmake REQUIRED)
+find_package(rclcpp REQUIRED)
+find_package(kdl_parser REQUIRED)
+find_package(dofbot_info REQUIRED)
+
+# 设置依赖变量
+set(dependencies
+  rclcpp
+  kdl_parser
+  dofbot_info
+)
+
+# 设置库名称
+set(library_name dofbot_kinematics)
+
+# 添加头文件目录
+include_directories(
+  include/${PROJECT_NAME}
+)
+
+# 导入老师提供的动态库
+add_library(${library_name} SHARED IMPORTED)
+
+set_target_properties(${library_name} PROPERTIES
+  IMPORTED_LOCATION
+  "${CMAKE_CURRENT_SOURCE_DIR}/lib/libdofbot_kinematics.so"
+)
+
+# 编译并链接服务端程序
+add_executable(dofbot_server src/dofbot_server.cpp)
+
+target_link_libraries(dofbot_server
+  dofbot_kinematics
+)
+
+ament_target_dependencies(dofbot_server
+  ${dependencies}
+)
+
+# 安装动态库
+install(FILES
+  lib/libdofbot_kinematics.so
+  DESTINATION lib
+)
+
+# 安装服务端程序
+install(TARGETS dofbot_server
+  DESTINATION lib/${PROJECT_NAME}
+)
+
+# 导出头文件目录
+ament_export_include_directories(include)
+
+# 导出依赖
+ament_export_dependencies(${dependencies})
+
+ament_package()
+
+# 安装 launch 文件夹
+install(DIRECTORY launch
+  DESTINATION share/${PROJECT_NAME}
+)
+
+# 安装 rviz 文件夹
+install(DIRECTORY rviz
+  DESTINATION share/${PROJECT_NAME}
+)
+
+# 安装 urdf 文件夹
+install(DIRECTORY urdf
+  DESTINATION share/${PROJECT_NAME}
+)
+
+# 安装 meshes 文件夹
+install(DIRECTORY meshes
+  DESTINATION share/${PROJECT_NAME}
