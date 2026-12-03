@@ -7,7 +7,7 @@ they are NOT a hardware emergency stop. Keep a physical E-stop available.
 
 Keys: s one, d all, 1 all, 2 red, 3 blue, 4 green, 5 yellow, x pause,
       r resume, q quit. Voice: exact "启动" starts SORT_ALL.
-Gesture interface is reserved but DISABLED until a verified recognizer exists.
+Web dashboard: / ; manual gripper commands use the same task dispatcher.
 """
 
 import argparse
@@ -34,11 +34,12 @@ from pathlib import Path
 import cv2 as cv
 import numpy as np
 
-ROOT = Path("/home/HwHiAiUser/RobotArm")
+ROOT = Path(os.environ.get("ROBOTARM_ROOT", "/home/HwHiAiUser/RobotArm"))
 PKG = Path(__file__).resolve().parent
 SPEECH = ROOT / "speech_recognition"
 WINDOW = "DOFBOT Smart Sorting"
 COLORS = ("Blue", "Green", "Red", "Yellow")
+MANUAL = {"GRIP_CLOSE", "GRIP_OPEN"}
 KEY_INTENTS = {"1": "SORT_ALL", "2": "SORT_RED", "3": "SORT_BLUE",
                "4": "SORT_GREEN", "5": "SORT_YELLOW"}
 INTENTS = {
@@ -264,6 +265,9 @@ class Runtime:
         self.status = "STARTING"
         self.detections = {}
         self.last_voice = ""
+        self.mic_state = "NOT_STARTED"
+        self.voice_enabled = False
+        self.voice_epoch = 0
         self.last_result = ""
         self.frame_jpg = b""
         self.busy = False
@@ -310,13 +314,17 @@ class Runtime:
     def pause_tasks(self):
         with self.lock:
             self.accepting = False
+            self.voice_epoch += 1
             self.cancel_queue_only()
         self.log("CONTROL", "New tasks paused; running servo motion NOT interrupted")
 
     def resume_tasks(self):
         with self.lock:
+            if self.busy:
+                return False
             self.accepting = True
         self.log("CONTROL", "New tasks resumed")
+        return True
 
     def cancel_queue_only(self):
         while True:
@@ -326,7 +334,7 @@ class Runtime:
                 break
 
     def enqueue(self, intent, source):
-        if intent not in ("SORT_ONE", "SORT_ALL", *INTENTS):
+        if intent not in ("SORT_ONE", "SORT_ALL", *INTENTS, *MANUAL):
             return False, "Invalid command"
         with self.lock:
             if not self.accepting:
@@ -340,10 +348,53 @@ class Runtime:
         self.log("COMMAND", "{} via {}".format(intent, source))
         return True, "Accepted"
 
-    def submit_gesture(self, gesture_number):
-        """Future hook only: no hand detector is active in this release."""
-        self.log("GESTURE", "Gesture disabled (not implemented)", input=gesture_number)
-        return False, "Gesture recognition not implemented"
+    def set_voice(self, enabled):
+        with self.lock:
+            if enabled and self.mic_state != "AVAILABLE":
+                return False
+            self.voice_enabled = bool(enabled)
+            self.voice_epoch += 1
+        self.log("VOICE", "Voice commands enabled" if enabled else "Voice commands disabled")
+        return True
+
+    def claim_task(self):
+        with self.lock:
+            if not self.accepting or self.busy:
+                return None
+            try:
+                task = self.commands.get_nowait()
+            except queue.Empty:
+                return None
+            self.busy = True
+            return task
+
+    def manual_task(self, intent, source):
+        try:
+            with self.lock:
+                if not self.accepting:
+                    self.last_result = "Paused before gripper command"
+                    return
+            self.set_status("MOVING GRIPPER")
+            driver = self.detector.grap_move
+            if not driver._move_lock.acquire(blocking=False):
+                raise RuntimeError("Arm motion lock busy")
+            try:
+                angle = driver.grap_joint if intent == "GRIP_CLOSE" else driver.open_joint
+                driver._write_servo(6, angle, 500)
+            finally:
+                driver._move_lock.release()
+            self.last_result = ("Gripper command returned (physical result unverified)"
+                                if self.args.real else "Gripper preview only")
+            self.log("MANUAL", self.last_result, intent=intent, source=source)
+        except Exception as exc:
+            self.last_result = "ERROR: " + str(exc)
+            self.log("ERROR", self.last_result)
+            self.pause_tasks()
+        finally:
+            with self.lock:
+                self.busy = False
+                self.cancel_queue_only()
+                self.status = "READY" if self.accepting else "PAUSED"
 
     def snapshot(self):
         with self.lock:
@@ -353,6 +404,12 @@ class Runtime:
                 "detections": dict(self.detections),
                 "last_voice": self.last_voice, "last_result": self.last_result,
                 "gesture_enabled": False,
+                "capabilities": {"gripper": True, "voice_switch": True},
+                "mic_state": self.mic_state, "voice_enabled": self.voice_enabled,
+                "queued": not self.commands.empty(),
+                "camera_available": bool(self.frame_jpg),
+                "driver_initialized": bool(self.detector is not None and
+                    (not self.args.real or getattr(self.detector, "arm", None) is not None)),
                 "logs": list(self.recent_logs)[-60:],
                 "records": list(self.recent_records)[-40:],
             }
@@ -374,8 +431,9 @@ class Runtime:
         self.camera = cv.VideoCapture(self.args.camera)
         if not self.camera.isOpened():
             raise RuntimeError("Cannot open camera %s" % self.args.camera)
-        cv.namedWindow(WINDOW, cv.WINDOW_NORMAL)
-        print("Camera window opened", flush=True)
+        if not self.args.headless:
+            cv.namedWindow(WINDOW, cv.WINDOW_NORMAL)
+        print("Camera opened", flush=True)
 
     def vision_tick(self, status="READY"):
         ok, frame = self.camera.read()
@@ -395,6 +453,8 @@ class Runtime:
             ok_jpg, jpg = cv.imencode(".jpg", image, [cv.IMWRITE_JPEG_QUALITY, 75])
             if ok_jpg:
                 self.frame_jpg = jpg.tobytes()
+        if self.args.headless:
+            return detections, None
         cv.imshow(WINDOW, image)
         k = cv.waitKey(1) & 255
         if k in [ord(x) for x in "sdqxr12345"]:
@@ -484,9 +544,13 @@ class Runtime:
                     try:
                         # Original garbage_grap can swallow internal exceptions.
                         # A return is not evidence that the object was actually grabbed.
-                        self.detector.garbage_grap({color: p}, self.xy)
-                        self.record_grasp(intent, source, color, p, "motion_returned_unverified", round_id)
-                        results.append("%s: motion returned" % color)
+                        returned = self.detector.garbage_grap({color: p}, self.xy)
+                        outcome = "motion_returned_unverified" if returned else "motion_failed"
+                        self.record_grasp(intent, source, color, p, outcome, round_id)
+                        results.append("%s: %s" % (color, outcome))
+                        if not returned:
+                            self.pause_tasks()
+                            break
                     except Exception as exc:
                         self.record_grasp(intent, source, color, p,
                                           "motion_error: " + str(exc), round_id)
@@ -512,7 +576,8 @@ class Runtime:
     def close(self):
         if self.camera:
             self.camera.release()
-        cv.destroyAllWindows()
+        if not self.args.headless:
+            cv.destroyAllWindows()
         if self.detector:
             if hasattr(self.detector, "close"):
                 self.detector.close()
@@ -529,7 +594,7 @@ class Runtime:
 
 
 def make_server(runtime, host, port, token, cors_origin=""):
-    """Atlas API only. PC frontend is hosted separately, not by this process.
+    """Serve a same-origin dashboard and authenticated API.
 
     Use --api-host 127.0.0.1 with SSH forwarding for production.
     CORS is opt-in for development frontends on another origin.
@@ -540,7 +605,7 @@ def make_server(runtime, host, port, token, cors_origin=""):
 
         def authorized(self):
             received = self.headers.get("X-Control-Token", "")
-            return secrets.compare_digest(received, token)
+            return secrets.compare_digest(received.encode("utf-8"), token.encode("utf-8"))
 
         def origin_allowed(self):
             origin = self.headers.get("Origin", "")
@@ -581,6 +646,14 @@ def make_server(runtime, host, port, token, cors_origin=""):
                          "application/json; charset=utf-8")
 
         def do_GET(self):
+            if self.path in ("/", "/index.html"):
+                try:
+                    data = (PKG / "dashboard.html").read_bytes()
+                except OSError:
+                    self.json(503, {"error": "dashboard.html missing"})
+                    return
+                self.respond(200, data, "text/html; charset=utf-8")
+                return
             if not self.authorized():
                 self.json(401, {"error": "unauthorized"})
                 return
@@ -622,11 +695,16 @@ def make_server(runtime, host, port, token, cors_origin=""):
                 runtime.pause_tasks()
                 self.json(200, {"ok": True, "message": "New tasks paused; NOT emergency stop"})
             elif self.path == "/api/resume":
-                runtime.resume_tasks()
-                self.json(200, {"ok": True, "message": "New tasks enabled"})
+                ok = runtime.resume_tasks()
+                self.json(200 if ok else 409, {"ok": ok, "message": "Resumed" if ok else "Wait for current task to return"})
             elif self.path == "/api/gesture":
-                ok, msg = runtime.submit_gesture(data.get("number"))
-                self.json(501, {"ok": ok, "message": msg})
+                self.json(501, {"ok": False, "message": "Gesture recognition not implemented"})
+            elif self.path == "/api/voice":
+                if type(data.get("enabled")) is not bool:
+                    self.json(400, {"error": "enabled must be boolean"})
+                    return
+                ok = runtime.set_voice(data["enabled"])
+                self.json(200 if ok else 409, {"ok": ok, "message": "Voice setting updated" if ok else "Microphone unavailable"})
             else:
                 self.json(404, {"error": "not found"})
 
@@ -642,6 +720,7 @@ def main():
     ap.add_argument("--real", action="store_true",
                     help="Enable supervised real sorting directly, without a/YES")
     ap.add_argument("--camera", type=int, default=0)
+    ap.add_argument("--headless", action="store_true", help="No local OpenCV window")
     ap.add_argument("--no-mic", action="store_true")
     ap.add_argument("--mic-device", default="plughw:0,0")
     ap.add_argument("--mic-threshold", type=float, default=400)
@@ -662,7 +741,7 @@ def main():
     print("DOFBOT |", "REAL - supervised" if args.real else "PREVIEW", flush=True)
     print("Keys: s one; d/1 all; 2 red; 3 blue; 4 green; 5 yellow; x pause; r resume; q exit",
           flush=True)
-    print("Voice: exact 启动 -> SORT_ALL", flush=True)
+    print("Voice commands disabled until enabled in dashboard", flush=True)
 
     runtime = Runtime(args)
     console = Console()
@@ -675,7 +754,17 @@ def main():
                                  args.api_token, args.cors_origin)
         if not args.no_mic:
             mic = Microphone(args.mic_device, args.mic_threshold, args.mic_noise_ratio)
-            mic.start()
+            try:
+                mic.start()
+                mic.pause()
+                runtime.mic_state = "AVAILABLE"
+            except Exception as exc:
+                mic.stop()
+                mic = None
+                runtime.mic_state = "ERROR"
+                runtime.log("MIC", str(exc))
+        else:
+            runtime.mic_state = "DISABLED"
         console.start()
         runtime.set_status("READY")
         runtime.log("SYSTEM", "READY")
@@ -703,8 +792,19 @@ def main():
                 runtime.log("MIC", "Disabled: " + mic.error)
                 mic.stop()
                 mic = None
+                runtime.mic_state = "ERROR"
+                runtime.set_voice(False)
 
-            if mic and not runtime.busy:
+            if mic:
+                with runtime.lock:
+                    listen = runtime.voice_enabled and runtime.accepting and not runtime.busy and runtime.commands.empty()
+                    voice_epoch = runtime.voice_epoch
+                if listen and mic.paused.is_set():
+                    mic.resume()
+                elif not listen and not mic.paused.is_set():
+                    mic.pause()
+
+            if mic and listen:
                 audio = mic.pop()
                 if audio is not None:
                     mic.pause()
@@ -713,78 +813,52 @@ def main():
                         transcript = str(recognized.get("text", "")).replace(" ", "").strip()
                         runtime.last_voice = transcript
                         runtime.log("VOICE", "Heard: " + (transcript or "<empty>"))
-                        # Only the wake/action word "启动" triggers ALL;
-                        # never map UNKNOWN or "分类" alone into movement.
-                        # Avoid "不要启动", "停止启动", etc.
-                        # Voice command mapping
                         voice_commands = {
-                            "启动": "SORT_ALL",
-                            "启动分类": "SORT_ALL",
-                            "开始分类": "SORT_ALL",
-                            "开始垃圾分类": "SORT_ALL",
+                            "启动": "SORT_ALL", "启动分类": "SORT_ALL",
+                            "开始分类": "SORT_ALL", "开始垃圾分类": "SORT_ALL",
                             "全部分类": "SORT_ALL",
-                        
-                            "红色": "SORT_RED",
-                            "红色分类": "SORT_RED",
-                        
-                            "蓝色": "SORT_BLUE",
-                            "蓝色分类": "SORT_BLUE",
-                        
-                            "绿色": "SORT_GREEN",
-                            "绿色分类": "SORT_GREEN",
-                        
-                            "黄色": "SORT_YELLOW",
-                            "黄色分类": "SORT_YELLOW",
+                            "红色": "SORT_RED", "红色分类": "SORT_RED",
+                            "蓝色": "SORT_BLUE", "蓝色分类": "SORT_BLUE",
+                            "绿色": "SORT_GREEN", "绿色分类": "SORT_GREEN",
+                            "黄色": "SORT_YELLOW", "黄色分类": "SORT_YELLOW",
                         }
-                        
                         intent = voice_commands.get(transcript)
-                        
-                        # Compatible with the existing WeNet intent parser.
-                        if intent is None:
-                            parsed_intent = recognized.get("intent")
-                        
-                            if (
-                                recognized.get("valid", False)
-                                and parsed_intent in (
-                                    "SORT_ALL",
-                                    "SORT_RED",
-                                    "SORT_BLUE",
-                                    "SORT_GREEN",
-                                    "SORT_YELLOW",
-                                )
-                            ):
-                                intent = parsed_intent
-                        
-                        if intent is not None:
-                            ok, msg = runtime.enqueue(intent, "voice")
-                            runtime.log("VOICE", intent + ": " + msg)
-                        else:
-                            runtime.log("VOICE", "Ignored: " + transcript)
+                        with runtime.lock:
+                            if runtime.voice_enabled and runtime.voice_epoch == voice_epoch and runtime.accepting:
+                                if transcript in ("暂停", "停止", "停止分类"):
+                                    runtime.pause_tasks()
+                                elif intent:
+                                    ok, msg = runtime.enqueue(intent, "voice")
+                                    runtime.log("VOICE", intent + ": " + msg)
+                                else:
+                                    runtime.log("VOICE", "Ignored: " + transcript)
+                            else:
+                                runtime.log("VOICE", "Ignored: voice disabled or paused")
                     except Exception as exc:
                         runtime.log("ERROR", "Voice: " + str(exc))
                     finally:
-                        mic.resume()
+                        mic.pause()
 
-            try:
-                intent, source = runtime.commands.get_nowait()
-            except queue.Empty:
+            task = runtime.claim_task()
+            if task is None:
                 continue
-            with runtime.lock:
-                allowed = runtime.accepting
-            if not allowed:
-                continue
+            intent, source = task
             if mic:
                 mic.pause()
             console.clear()
             try:
-                runtime.do_task(intent, source)
+                if intent in MANUAL:
+                    runtime.manual_task(intent, source)
+                else:
+                    runtime.do_task(intent, source)
             finally:
                 time.sleep(0.6)
                 if mic:
-                    mic.resume()
+                    mic.pause()
                 console.clear()
-                for _ in range(3):
-                    cv.waitKey(1)
+                if not args.headless:
+                    for _ in range(3):
+                        cv.waitKey(1)
     except KeyboardInterrupt:
         runtime.log("SYSTEM", "Keyboard interrupt")
     except Exception as exc:
