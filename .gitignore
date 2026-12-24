@@ -1,0 +1,6 @@
+
+# Windows simulation
+__pycache__/
+*.pyc
+simulation_logs/
+*.lnk
