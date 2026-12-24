@@ -32,7 +32,7 @@ flowchart TD
 | CORS 允许来源 | `http://127.0.0.1:8080` |
 | API 鉴权头 | `X-Control-Token` |
 | 音频设备（已联调配置） | `plughw:0,0` |
-| 音量触发阈值 | `200` |
+| 音量触发阈值（此前运行示例） | `400`，按现场噪声调整 |
 | 环境噪声倍率 | `1.3` |
 
 ## 3. 目录与运行环境
@@ -116,7 +116,7 @@ ros2 node list
 ros2 service list -t
 ```
 
-确认运动学服务已运行且无异常。保持终端 A 开启。
+确认 `trial_service` 存在、类型匹配且无异常（例如运行 `ros2 service list | grep trial_service`）。保持终端 A 开启。
 
 ### 4.2 Atlas：配置 Python 后端（终端 B）
 
@@ -137,7 +137,13 @@ echo
 export DOFBOT_API_TOKEN
 ```
 
-不要使用空令牌；不要将真实令牌写入 README、HTML 或 Git 仓库。若重新设置令牌，网页需同步输入新值。
+如果设备已在 `/home/HwHiAiUser/RobotArm/config/api_token.txt` 安全保存令牌，也可以改用：
+
+```bash
+export DOFBOT_API_TOKEN="$(cat /home/HwHiAiUser/RobotArm/config/api_token.txt)"
+```
+
+该文件需由设备管理员事先创建，并确认内容至少 16 个字符。不要使用空令牌；不要将真实令牌写入 README、HTML 或 Git 仓库。若重新设置令牌，网页需同步输入新值。
 
 #### 预览模式（首次运行与功能联调推荐）
 
@@ -148,7 +154,7 @@ python3 -u -m dofbot_garbage_yolov5.smart_main \
   --api-port 8765 \
   --cors-origin http://127.0.0.1:8080 \
   --api-token "$DOFBOT_API_TOKEN" \
-  --mic-threshold 200 \
+  --mic-threshold 400 \
   --mic-noise-ratio 1.3
 ```
 
@@ -179,7 +185,7 @@ python3 -u -m dofbot_garbage_yolov5.smart_main \
   --api-port 8765 \
   --cors-origin http://127.0.0.1:8080 \
   --api-token "$DOFBOT_API_TOKEN" \
-  --mic-threshold 200 \
+  --mic-threshold 400 \
   --mic-noise-ratio 1.3
 ```
 
@@ -263,7 +269,7 @@ Invoke-RestMethod -Uri "http://127.0.0.1:8765/api/voice" -Headers $headers -Time
 Remove-Variable token,headers
 ```
 
-新版后端已知具有状态查询、语音记录查询及语音开关功能；未取得当前完整源码，语音开关请求体与其他 API 的精确契约需对照 `smart_main.py` 和 `dashboard.html` 补充。
+已核对此前提供的支持网页语音开关版本 `smart_main.py`：`POST /api/voice` 使用 JSON 请求体 `{"enabled": true}` 或 `{"enabled": false}`；`POST /api/command` 使用 `{"intent":"SORT_BLUE"}` 等已支持的指令。两种请求均需要 `X-Control-Token`。具体接口能力应以 Atlas 当前部署的 `smart_main.py` 为准，旧版后端可能缺少语音开关。
 
 ## 5. 功能测试与使用
 
@@ -310,7 +316,29 @@ Recognized text: 蓝色
 
 如摄像头未发现蓝色方块，可能出现 `No matching blocks`，不代表语音识别失败。关闭网页语音指令后，应验证新语音不会触发任务；它不保证停止已经执行的动作，也不一定物理断开麦克风。
 
-### 5.3 验收清单
+
+
+### 5.3 视觉帧数与边缘目标补偿（新版代码同步说明）
+
+**以下属于已讨论的目标配置，不代表 GitHub 当前文件已更新。** 在提交对应 Python 文件并完成语法、预览及单目标验证后，才能把状态改为“已实现”。
+
+- 初筛：`sample(self, intent, frames=5, min_hits=3, locked_color=None)`，5 帧中至少 3 帧识别到目标颜色。
+- 稳定判断：`stable_position()` 使用 `deque(maxlen=5)` 且 `if len(recent) == 5`；保留原有坐标变化阈值 `0.003`。
+- 处理顺序：识别到命令 → 5 帧初筛 → 5 帧稳定坐标判断 → 运动学求解 → 抓取。稳定判断遇到目标丢失、坐标跳变会重新累计，因此并非固定恰好 10 帧。
+- 普通完整方块：沿用 YOLOv5 检测框的红色中心点。
+- 边缘截断方块：对检测框缺失部分作几何估计，以蓝点表示修正中心；之前实验版本的增强系数为 `1.30`。
+- 画框外蓝点：实验版本允许超出 640×480 画框的有效坐标继续进行换算，但不能由此推断机械臂位置、路径或碰撞风险已验证。估计失败或非有限坐标不能执行抓取。
+
+对应更新文件：
+
+```text
+ros2_dofbot_ws/src/dofbot_garbage_yolov5/dofbot_garbage_yolov5/smart_main.py
+ros2_dofbot_ws/src/dofbot_garbage_yolov5/dofbot_garbage_yolov5/garbage_identify.py
+```
+
+**请勿仅凭 README 将旧版 `garbage_identify.py` 视为已支持蓝点实机抓取。** 旧版使用检测框几何中心，没有边缘补全逻辑。实机启用前应先确认 Atlas 正在运行的源文件与提交版本一致。
+
+### 5.4 验收清单
 
 | 编号 | 测试项 | 通过标准 |
 |---|---|---|
@@ -346,6 +374,10 @@ T11–T13 仅在安全条件满足且前置测试通过后进行。此表是验�
 | 识别有文字但未执行 | 检查严格口令匹配、暂停状态及目标 |
 | 检测结果 `{}` | 视觉未检测到目标，不是语音日志 |
 | `preview_only` | 正处于预览模式 |
+| `No matching blocks` | 检查指令颜色、初筛命中数及视觉输出；缩短帧数可能增加漏检 |
+| `target_timeout` | 目标未在规定时间内达到连续稳定判断要求 |
+| 边缘目标蓝点异常 | 检查几何补全、坐标标定及真实抓取区域，不要把蓝点预览当作已验证的抓取位置 |
+| `Set DOFBOT_API_TOKEN` | 设置长度至少 16 字符的 Token，或独立使用 `--api-port 0` 关闭 Web API |
 | `I2C error` | 停止真实测试，检查供电、线缆及驱动；不要继续发送舵机指令 |
 | 夹爪按钮灰色 | 当前后端可能未实现独立夹爪控制接口 |
 
@@ -364,7 +396,7 @@ arecord -D plughw:0,0 -f S16_LE -r 16000 -c 1 -d 5 -t wav /tmp/mic_test.wav
 /home/HwHiAiUser/RobotArm/speech_recognition/live_command.wav
 ```
 
-手动录音清晰、自动录音异常时优先检查触发和截断逻辑；两者清晰但识别为空时检查 WeNet。当前参数 200 / 1.3 是之前使用的联调配置，不保证适合其他设备。
+手动录音清晰、自动录音异常时优先检查触发和截断逻辑；两者清晰但识别为空时检查 WeNet。当前示例参数 400 / 1.3 是此前运行使用的配置，不保证适合其他设备。
 
 ## 7. 正常关闭系统
 
@@ -373,156 +405,3 @@ arecord -D plughw:0,0 -f S16_LE -r 16000 -c 1 -d 5 -t wav /tmp/mic_test.wav
 3. 在 Atlas 后端终端 B 按 `Ctrl+C`。
 4. 停止 Windows SSH 隧道、网页服务器。
 5. 在不再需要机械臂服务时停止 ROS 2 节点，按设备操作规程安全断电。
-
-
-
-## Atlas 后端运行说明
-
-### 1. 运行环境
-
-硬件：
-- Atlas 200I DK A2
-- DOFBOT 六自由度机械臂
-- USB 摄像头
-- USB 麦克风（语音模式使用）
-
-软件：
-- Python 3
-- ROS 2
-- Ascend CANN / ACL
-- YOLOv5 OM 模型
-- WeNet 离线语音识别
-
-本项目的后端运行在 Atlas 开发板上，
-Web 前端通过 HTTP API 与后端通信。
-
-### 2. 激活运行环境
-
-在 Atlas 终端中：
-
-```bash
-conda activate ros-arm-env
-
-cd /home/HwHiAiUser/RobotArm/ros2_dofbot_ws
-
-source install/setup.bash
-```
-
-如果 ROS 2 逆运动学服务尚未启动，
-需要先启动提供 trial_service 的节点。
-
-检查服务：
-
-```bash
-ros2 service list | grep trial_service
-```
-
-### 3. 设置 API Token
-
-Web API 默认使用 8765 端口。
-
-建议使用一个已经保存好的 Token：
-
-```bash
-export DOFBOT_API_TOKEN="$(cat /home/HwHiAiUser/RobotArm/config/api_token.txt)"
-```
-
-如果是首次配置，先生成 Token 并安全保存。
-Token 长度至少为 16 个字符。
-
-不要把真实 Token 提交到 GitHub。
-
-### 4. 启动后端（预览模式）
-
-```bash
-python3 -u -m dofbot_garbage_yolov5.smart_main \
-  --no-mic
-```
-
-不添加 --real 时，默认是预览模式，
-不会执行真实机械臂抓取动作。
-
-### 5. 启动真实机械臂（不启用语音）
-
-```bash
-python3 -u -m dofbot_garbage_yolov5.smart_main \
-  --real \
-  --no-mic
-```
-
-### 6. 启动真实机械臂（启用语音）
-
-```bash
-python3 -u -m dofbot_garbage_yolov5.smart_main \
-  --real \
-  --mic-threshold 400 \
-  --mic-noise-ratio 1.3
-```
-
-在支持网页语音开关的后端版本中，
-还需要通过前端主动启用语音识别。
-
-### 7. API 连接
-
-后端默认监听：
-
-http://127.0.0.1:8765
-
-状态接口：
-
-GET /api/status
-
-其他主要接口：
-- GET /api/snapshot.jpg
-- GET /api/voice
-- GET /api/logs
-- GET /api/records
-- POST /api/command
-- POST /api/pause
-- POST /api/resume
-- POST /api/voice
-
-请求需要携带 X-Control-Token 请求头。
-
-注意：127.0.0.1 是 Atlas 本机地址。
-从电脑访问时，需要 SSH 端口转发，
-或者在可信局域网内进行相应网络配置。
-
-### 8. 关闭 Web API 的独立运行模式
-
-如果不需要网页控制：
-
-```bash
-python3 -u -m dofbot_garbage_yolov5.smart_main \
-  --real \
-  --no-mic \
-  --api-port 0
-```
-
-该模式不需要设置 API Token。
-
-### 9. 键盘控制
-
-| 按键 | 操作 |
-|---|---|
-| s | 分拣一个目标 |
-| d / 1 | 分拣全部颜色 |
-| 2 | 红色 |
-| 3 | 蓝色 |
-| 4 | 绿色 |
-| 5 | 黄色 |
-| x | 暂停接收后续任务 |
-| r | 恢复接收任务 |
-| q | 退出程序 |
-
-### 10. 安全说明
-
---real 会允许真实机械臂运动，并可能执行
-启动时的初始化动作。
-
-运行前应确认机械臂标定、工作空间、
-障碍物和运动路径符合实机要求。
-
-软件中的暂停操作不能作为硬件急停。
-必须确保物理急停可用。
-```
