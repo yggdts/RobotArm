@@ -373,3 +373,156 @@ arecord -D plughw:0,0 -f S16_LE -r 16000 -c 1 -d 5 -t wav /tmp/mic_test.wav
 3. 在 Atlas 后端终端 B 按 `Ctrl+C`。
 4. 停止 Windows SSH 隧道、网页服务器。
 5. 在不再需要机械臂服务时停止 ROS 2 节点，按设备操作规程安全断电。
+
+
+
+## Atlas 后端运行说明
+
+### 1. 运行环境
+
+硬件：
+- Atlas 200I DK A2
+- DOFBOT 六自由度机械臂
+- USB 摄像头
+- USB 麦克风（语音模式使用）
+
+软件：
+- Python 3
+- ROS 2
+- Ascend CANN / ACL
+- YOLOv5 OM 模型
+- WeNet 离线语音识别
+
+本项目的后端运行在 Atlas 开发板上，
+Web 前端通过 HTTP API 与后端通信。
+
+### 2. 激活运行环境
+
+在 Atlas 终端中：
+
+```bash
+conda activate ros-arm-env
+
+cd /home/HwHiAiUser/RobotArm/ros2_dofbot_ws
+
+source install/setup.bash
+```
+
+如果 ROS 2 逆运动学服务尚未启动，
+需要先启动提供 trial_service 的节点。
+
+检查服务：
+
+```bash
+ros2 service list | grep trial_service
+```
+
+### 3. 设置 API Token
+
+Web API 默认使用 8765 端口。
+
+建议使用一个已经保存好的 Token：
+
+```bash
+export DOFBOT_API_TOKEN="$(cat /home/HwHiAiUser/RobotArm/config/api_token.txt)"
+```
+
+如果是首次配置，先生成 Token 并安全保存。
+Token 长度至少为 16 个字符。
+
+不要把真实 Token 提交到 GitHub。
+
+### 4. 启动后端（预览模式）
+
+```bash
+python3 -u -m dofbot_garbage_yolov5.smart_main \
+  --no-mic
+```
+
+不添加 --real 时，默认是预览模式，
+不会执行真实机械臂抓取动作。
+
+### 5. 启动真实机械臂（不启用语音）
+
+```bash
+python3 -u -m dofbot_garbage_yolov5.smart_main \
+  --real \
+  --no-mic
+```
+
+### 6. 启动真实机械臂（启用语音）
+
+```bash
+python3 -u -m dofbot_garbage_yolov5.smart_main \
+  --real \
+  --mic-threshold 400 \
+  --mic-noise-ratio 1.3
+```
+
+在支持网页语音开关的后端版本中，
+还需要通过前端主动启用语音识别。
+
+### 7. API 连接
+
+后端默认监听：
+
+http://127.0.0.1:8765
+
+状态接口：
+
+GET /api/status
+
+其他主要接口：
+- GET /api/snapshot.jpg
+- GET /api/voice
+- GET /api/logs
+- GET /api/records
+- POST /api/command
+- POST /api/pause
+- POST /api/resume
+- POST /api/voice
+
+请求需要携带 X-Control-Token 请求头。
+
+注意：127.0.0.1 是 Atlas 本机地址。
+从电脑访问时，需要 SSH 端口转发，
+或者在可信局域网内进行相应网络配置。
+
+### 8. 关闭 Web API 的独立运行模式
+
+如果不需要网页控制：
+
+```bash
+python3 -u -m dofbot_garbage_yolov5.smart_main \
+  --real \
+  --no-mic \
+  --api-port 0
+```
+
+该模式不需要设置 API Token。
+
+### 9. 键盘控制
+
+| 按键 | 操作 |
+|---|---|
+| s | 分拣一个目标 |
+| d / 1 | 分拣全部颜色 |
+| 2 | 红色 |
+| 3 | 蓝色 |
+| 4 | 绿色 |
+| 5 | 黄色 |
+| x | 暂停接收后续任务 |
+| r | 恢复接收任务 |
+| q | 退出程序 |
+
+### 10. 安全说明
+
+--real 会允许真实机械臂运动，并可能执行
+启动时的初始化动作。
+
+运行前应确认机械臂标定、工作空间、
+障碍物和运动路径符合实机要求。
+
+软件中的暂停操作不能作为硬件急停。
+必须确保物理急停可用。
+```
