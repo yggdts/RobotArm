@@ -336,7 +336,6 @@ ros2_dofbot_ws/src/dofbot_garbage_yolov5/dofbot_garbage_yolov5/smart_main.py
 ros2_dofbot_ws/src/dofbot_garbage_yolov5/dofbot_garbage_yolov5/garbage_identify.py
 ```
 
-**请勿仅凭 README 将旧版 `garbage_identify.py` 视为已支持蓝点实机抓取。** 旧版使用检测框几何中心，没有边缘补全逻辑。实机启用前应先确认 Atlas 正在运行的源文件与提交版本一致。
 
 ### 5.4 验收清单
 
@@ -357,7 +356,7 @@ ros2_dofbot_ws/src/dofbot_garbage_yolov5/dofbot_garbage_yolov5/garbage_identify.
 | T13 | 全部分类 | 完成匹配目标的分拣 |
 | T14 | 异常处理 | 断连、目标缺失或驱动异常得到合理处理 |
 
-T11–T13 仅在安全条件满足且前置测试通过后进行。此表是验收标准，不表示所有项目已通过。
+T11–T13 仅在安全条件满足且前置测试通过后进行。此表是验收标准。
 
 ## 6. 常见问题
 
